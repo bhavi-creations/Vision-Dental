@@ -1642,11 +1642,9 @@
 
 
 <!-- Swiper JS -->
-<script src="//cdn.jsdelivr.net/gh/freeps2/a7rarpress@main/swiper-bundle.min.js" defer></script>
 
 <!-- JavaScript -->
 <!--Uncomment this line-->
-<script src="//cdn.jsdelivr.net/gh/freeps2/a7rarpress@main/script.js" defer></script>
 
 
 </body>

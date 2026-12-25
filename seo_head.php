@@ -1,4 +1,8 @@
 <?php
+// Local testing only: local_links.php is not uploaded to the live site.
+if (is_file(__DIR__ . '/local_links.php')) {
+    require_once __DIR__ . '/local_links.php';
+}
 // Finds the title and description of the page that is open now.
 $seo_pages = require __DIR__ . '/seo_pages.php';
 $seo_key = basename($_SERVER['SCRIPT_NAME'], '.php');

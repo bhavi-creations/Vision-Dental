@@ -104,8 +104,8 @@ if (isset($canonical_override) && !empty($canonical_override)) {
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/css/style.css" rel="stylesheet">
-  <link href="assets/css/style1.css" rel="stylesheet">
+  <link href="assets/css/style.css?v=2" rel="stylesheet">
+  <link href="assets/css/style1.css?v=2" rel="stylesheet">
 
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
