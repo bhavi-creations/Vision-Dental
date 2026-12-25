@@ -1,6 +1,14 @@
 <?php
-include './db.connection/db_connection.php';
+header('X-Robots-Tag: noindex, nofollow');
+
+// Only a logged-in admin can see this page (session set by admin/includes/login_handler.php)
 session_start();
+if (empty($_SESSION['user_id'])) {
+    header('Location: admin/public/login.php');
+    exit;
+}
+
+include './db.connection/db_connection.php';
 
 // ===============================
 // Page & IP
@@ -144,7 +152,7 @@ $cities = $conn->query("
 <html>
 
 <head>
-    <title>Srinivasa Multispeciality Dental Hospital</title>
+    <title>Vision MultiSpeciality Dental Hospital</title>
     
     <link rel="stylesheet" href="visitor-analytics.css">
 </head>

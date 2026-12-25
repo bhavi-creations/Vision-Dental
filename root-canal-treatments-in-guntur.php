@@ -20,8 +20,8 @@ include 'header.php';
             <p class="abP">"Receive expert root canal treatment at our dental hospital for effective pain relief and tooth preservation."</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Root Canal Treatment in Guntur 
-            </h2>
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Root Canal Treatment in Guntur 
+            </h1>
             <p class="poetsen_font1">
               Vision Multi Speciality Dental Hospital in Guntur is renowned for providing high-quality
               root canal treatments. With a team of experienced dental professionals and state-of-the-art
@@ -30,7 +30,7 @@ include 'header.php';
               <br> This article aims to provide insights into root canal treatments, explain why they are
               necessary, highlight their benefits, and address common questions related to this procedure.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -112,7 +112,6 @@ include 'header.php';
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

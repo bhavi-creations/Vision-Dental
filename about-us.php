@@ -8,8 +8,8 @@
     <div class="container">
       <div class="row servSect">
         <div class="abot mt-5">
-          <h4 class="abh4">About Vision Dental – <br>
-            Best Dental Clinic In Guntur</h4>
+          <h1 class="abh4">About Vision Dental – <br>
+            Best Dental Clinic In Guntur</h1>
           <p class="abP">"Welcome to Vision Dental, where advanced dental care meets compassionate service to give you a healthy, confident smile."</p>
         </div>
         <div class="col-md-6 dr_content_padding  order-1 order-md-1">
@@ -36,7 +36,7 @@
             creating confident smiles. Trust us for all your dental needs and experience the highest 
             standard of dental excellence. -->
 
-            Whether you need routine dental check-ups, cavity and  <a href="root-canal-treatments-in-guntur.php">root canal treatments</a> ,     <a href="dentalbraces-treatments-in-guntur.php">braces</a>    ,  <a href="dental-implants-treatments-in-guntur.php"> implants</a>    ,   or    <a href="smile-makeover-treatments-in-guntur.php"> smile makeovers</a>, our focus is on delivering safe, precise, and compassionate care for every patient.
+            Whether you need routine dental check-ups, cavity and  <a href="/root-canal-treatments-in-guntur">root canal treatments</a> ,     <a href="/dentalbraces-treatments-in-guntur">braces</a>    ,  <a href="/dental-implants-treatments-in-guntur"> implants</a>    ,   or    <a href="/smile-makeover-treatments-in-guntur"> smile makeovers</a>, our focus is on delivering safe, precise, and compassionate care for every patient.
 
 
 
@@ -68,7 +68,7 @@
             products to our patients.</p>
         </div>
         <div class="col-md-5   mt-5">
-          <img src="assets/img/about/a2.png" class="img-fluid dr_img_padding abouter" alt="">
+          <img src="assets/img/about/a2.png" class="img-fluid dr_img_padding abouter" alt="" loading="lazy">
         </div>
         <div class="col-md-7 dr_content_padding   ">
           <h5 class="poetsen_font11">Dr. Abhilash <span class="spanabout"> (Founder & Chief Doctor, Vision Multispeciality Dental Hospital, Guntur)</span></h5>
@@ -117,13 +117,13 @@
       </div>
       <div class="row imgGap mt-5">
         <div class="col-md-3"></div>
-        <div class="col-md-6 someabout"> <img src="assets/img/about/a3.png" class="img-fluid dr_img_paddinger" alt="">
+        <div class="col-md-6 someabout"> <img src="assets/img/about/a3.png" class="img-fluid dr_img_paddinger" alt="" loading="lazy">
         </div>
         <div class="col-md-3"></div>
       </div>
       <div class="row servSect mt-2">
         <div class="col-md-5   mt-5">
-          <img src="assets/img/about/a4.png" class="img-fluid dr_img_padding abouter" alt="">
+          <img src="assets/img/about/a4.png" class="img-fluid dr_img_padding abouter" alt="" loading="lazy">
         </div>
         <div class="col-md-7 dr_content_padding   ">
           <h5 class="poetsen_font11">Dr. Lathasree <span class="spanabout">( Co-Founder & Senior Dentist, Vision Multispeciality Dental Hospital, Guntur )</span></h5>
@@ -213,7 +213,6 @@
 <script src="assets/vendor/aos/aos.js"></script>
 <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 <script src="assets/vendor/php-email-form/validate.js"></script>
 
 <script src="assets/js/main.js"></script>

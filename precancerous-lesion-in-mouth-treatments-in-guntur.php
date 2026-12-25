@@ -20,12 +20,12 @@ include 'header.php';
             <p class="abP">A precancerous lesion in the mouth is an abnormal tissue change that may precede oral cancer, requiring monitoring and potential treatment to prevent progression.</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Precancerous Lesion Treatment in Guntur
-            </h2>
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Precancerous Lesion Treatment in Guntur
+            </h1>
             <p class="poetsen_font1">
               Precancerous lesions in the mouth are abnormal changes in the oral tissues that have the potential to develop into oral cancer if left untreated. These lesions, often identified during routine dental examinations at Vision Dentals in Guntur, may appear as white or red patches, sores that do not heal, or unusual growths on the gums, tongue, or inside the cheeks. Factors such as tobacco use, excessive alcohol consumption, and certain viral infections, such as human papillomavirus (HPV), can increase the risk of these lesions. Early detection and treatment are crucial for preventing progression to oral cancer. At Vision Dentals, our expert team employs advanced diagnostic techniques, including biopsies and imaging, to assess the nature of these lesions. We provide targeted treatment options and ongoing monitoring to address precancerous conditions effectively, ensuring the best possible outcomes and safeguarding your oral health. By seeking timely care for precancerous lesions in Guntur, you benefit from expert evaluation and comprehensive management that helps prevent serious complications and supports overall oral well-being.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -100,7 +100,6 @@ include 'header.php';
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

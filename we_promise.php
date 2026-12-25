@@ -3,6 +3,7 @@
 
 
 <main id="main">
+    <h1 class="visually-hidden">Our Promise to Patients</h1>
 
 
 
@@ -310,7 +311,7 @@
                         </div>
                     </div>
                     <div class=" d-flex justify-content-center align-items-center ">
-                        <img src="./assets/img/logo_we_promise.png" alt="" class="img-fluid d-lg-none">
+                        <img src="./assets/img/logo_we_promise.png" alt="" class="img-fluid d-lg-none" loading="lazy">
                         <!-- <img src="assets/img/about/a11.png" class="img-fluid dr_img_padding abouter" alt="" style="border-radius: 4px;"> -->
                     </div>
                 </div>
@@ -338,7 +339,6 @@
 <script src="assets/vendor/aos/aos.js"></script>
 <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 <script src="assets/vendor/php-email-form/validate.js"></script>
 
 <script src="assets/js/main.js"></script>

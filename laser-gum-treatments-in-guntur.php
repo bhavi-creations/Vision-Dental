@@ -12,15 +12,15 @@
             <p class="abP">Laser and gum therapy uses advanced laser technology to treat gum disease, reduce inflammation, and promote healing with minimal discomfort and recovery time.</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Laser and Gum Therapy in
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Laser and Gum Therapy in
 
               <br>
               Guntur
-            </h2>
+            </h1>
             <p class="poetsen_font1">
               Laser and gum therapy at Vision Dentals in Guntur represents a modern approach to treating various gum conditions with precision and minimal discomfort. Laser therapy utilizes focused light beams to target and treat infected or damaged gum tissue, offering a less invasive alternative to traditional gum surgery. This advanced technology allows for precise removal of infected tissue, promotes faster healing, and reduces bleeding and post-treatment discomfort. Gum therapy, including scaling and root planning, addresses issues such as gum disease, gingivitis, and periodontitis by thoroughly cleaning and smoothing the tooth surfaces beneath the gumline. Combining laser technology with comprehensive gum therapy ensures effective treatment of gum infections while preserving healthy tissue and enhancing overall gum health. By choosing laser and gum therapy at our dental hospital in Guntur, you benefit from state-of-the-art treatment options that improve oral health, reduce recovery time, and enhance your overall dental experience.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -92,7 +92,6 @@
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

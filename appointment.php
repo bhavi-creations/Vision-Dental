@@ -30,7 +30,7 @@
      <div class="container appointment_bg" style="  background-color: #E7F3FE80;">
 
        <div class="section-title text-center">
-         <h2 class=" pt-5 mb-4 contct_text">Free Consultation </h2>
+         <h1 class="h2 pt-5 mb-4 contct_text">Free Consultation </h1>
        </div>
 
 
@@ -178,7 +178,6 @@
  <script src="assets/vendor/aos/aos.js"></script>
  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
- <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
  <script src="assets/vendor/php-email-form/validate.js"></script>
 
  <script src="assets/js/main.js"></script>

@@ -22,8 +22,8 @@ include 'header.php';
             <p class="abP">Tooth extraction is the removal of a tooth from its socket in the jawbone, typically due to damage, decay, or crowding.</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Wisdom Tooth Removal in Guntur
-            </h2>
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Wisdom Tooth Removal in Guntur
+            </h1>
             <p class="poetsen_font1">
               Tooth extraction at Vision Dentals in Guntur is a carefully considered procedure used to remove teeth that are beyond repair or are causing significant dental issues. This procedure may be necessary for a variety of reasons, including severe tooth decay, advanced gum disease, overcrowding, or impacted wisdom teeth. Our experienced team at Vision Dentals uses state-of-the-art techniques and local anesthesia to ensure that the extraction process is as comfortable and efficient as possible. Following the extraction, we provide comprehensive care and guidance to facilitate proper healing and minimize discomfort. Tooth extraction can help alleviate pain, prevent the spread of infection, and create space for orthodontic treatments or other dental procedures. By choosing tooth extraction at our dental hospital in Guntur, you benefit from expert care and advanced methods designed to ensure a smooth and successful recovery, ultimately contributing to better overall oral health and comfort.
             </p>
@@ -99,7 +99,6 @@ include 'header.php';
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

@@ -1,18 +1,65 @@
 RewriteEngine On
 
+# --- Vision Dental redirects. Put just below "RewriteEngine On", above all other rules ---
+
+# 1. One website address (www to non-www)
+RewriteCond %{HTTP_HOST} ^www\.visiondentalguntur\.com$ [NC]
+RewriteRule ^ https://visiondentalguntur.com%{REQUEST_URI} [R=301,L]
+
+# 2. Old blog pages (with spam comments) to the clean blog pages
+RewriteCond %{QUERY_STRING} (?:^|&)id=([0-9]+)(?:&|$)
+RewriteRule ^service_detsils(?:\.php)?/?$ /fullblog?id=%1 [R=301,L]
+RewriteRule ^service_detsils/([0-9]+)/?$ /fullblog?id=$1 [R=301,L]
+RewriteRule ^service_detsils(?:\.php)?/?$ /blogs [R=301,L]
+
+# 3. Blog addresses that now give error 500
+RewriteRule ^fullblog/([0-9]+)/?$ /fullblog?id=$1 [R=301,L]
+
+# 4. Old page addresses to the current pages
+RewriteRule ^(?:root|root-canal-treatments)(?:\.php|\.html)?/?$ /root-canal-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:tooth|wisdom-tooth-removel-treatments)(?:\.php|\.html)?/?$ /wisdom-tooth-removel-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:jaw|jaw-pain-correction-treatments)(?:\.php|\.html)?/?$ /jaw-pain-correction-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:dentures|dentures-treatments)(?:\.php|\.html)?/?$ /dentaldentures-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:crowns)(?:\.php|\.html)?/?$ /dentalcrown-bridge-treatment-in-guntur [R=301,L]
+RewriteRule ^(?:implants|dental-implants-treatments)(?:\.php|\.html)?/?$ /dental-implants-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:invisalign|invisalign-treatments|invisalignaligners_clearaligners_treatment-in-guntur)(?:\.php|\.html)?/?$ /invisalignaligners-clearaligners-treatment-in-guntur [R=301,L]
+RewriteRule ^(?:aligners|clear-aligners-treatment)(?:\.php|\.html)?/?$ /clear-aligners-treatment-in-guntur [R=301,L]
+RewriteRule ^(?:braces|braces-treatments)(?:\.php|\.html)?/?$ /dentalbraces-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:teeth|teeth-alignment-treatments)(?:\.php|\.html)?/?$ /teeth-alignment-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:cosmetic|laminate-veneers-treatments)(?:\.php|\.html)?/?$ /laminate-veneers-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:smile|smile-designing-treatments)(?:\.php|\.html)?/?$ /smile-designing-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:gum|gum-depigmentation-treatments)(?:\.php|\.html)?/?$ /gum-depigmentation-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:laserTooth|laser-assisted-teeth-cleaning-treatments)(?:\.php|\.html)?/?$ /laser-assisted-teeth-cleaning-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:laserTeeth|laser-teeth-whitening-treatments)(?:\.php|\.html)?/?$ /laser-teeth-whitening-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:laserGum)(?:\.php|\.html)?/?$ /laser-gum-surgeries-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:laser-gum-treatments)(?:\.php|\.html)?/?$ /laser-gum-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:laserCrown|laser-crown-lengthening-treatments)(?:\.php|\.html)?/?$ /laser-crown-lengthening-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:mouth|mouth-ulcers-treatments)(?:\.php|\.html)?/?$ /mouth-ulcers-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:lasion|precancerous-lesion-in-mouth-treatments)(?:\.php|\.html)?/?$ /precancerous-lesion-in-mouth-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:pediatric|pediatric-dentist-treatments)(?:\.php|\.html)?/?$ /pediatric-dentist-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:paedodontist)(?:\.php|\.html)?/?$ /paedodontist-doctors-treatments-in-guntur [R=301,L]
+RewriteRule ^(?:laser|treatment)(?:\.php|\.html)?/?$ /treatment-in-vision-multispeciality-dental-hospital [R=301,L]
+RewriteRule ^(?:about)(?:\.php|\.html)?/?$ /about-us [R=301,L]
+RewriteRule ^(?:gallery)(?:\.php|\.html)?/?$ /smile-gallery [R=301,L]
+RewriteRule ^(?:dental_clinic_in_brodipeta_guntur)(?:\.php|\.html)?/?$ /dental-clinic-in-brodipeta-guntur [R=301,L]
+RewriteRule ^(?:appointment-for-vision-multispeciality-dental-hospital)(?:\.php|\.html)?/?$ /appointment [R=301,L]
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteCond %{THE_REQUEST} \s/index(?:\.php)?[\s?]
+RewriteRule ^index(?:\.php)?$ / [R=301,L]
+RewriteRule "^Bleeding gums/?$" /laser-gum-treatments-in-guntur [R=301,L]
+
+# 5. A slash at the end now gives error 500
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+# --- end of Vision Dental redirects ---
+
 # Skip admin folder
 RewriteRule ^admin/ - [L]
 
 # Redirect old .php URLs to clean URLs
 RewriteCond %{THE_REQUEST} \s/([^.]+)\.php(?:\?([^\s]*))? [NC]
 RewriteRule ^ %1 [R=301,L]
-
-# Redirect old blog/detail query URLs to clean URLs
-RewriteCond %{QUERY_STRING} (^|&)id=([0-9]+) [NC]
-RewriteRule ^fullblog\.php$ /fullblog/%2? [R=301,L]
-
-RewriteCond %{QUERY_STRING} (^|&)id=([0-9]+) [NC]
-RewriteRule ^service_detsils\.php$ /service_detsils/%2? [R=301,L]
 
 # Rewrite clean blog URLs like /fullblog/104 -> /fullblog.php?id=104
 RewriteRule ^fullblog/([0-9]+)/?$ fullblog.php?id=$1 [L,QSA]
@@ -22,3 +69,9 @@ RewriteRule ^service_detsils/([0-9]+)/?$ service_detsils.php?id=$1 [L,QSA]
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}\.php -f
 RewriteRule ^([a-zA-Z0-9_-]+)/?$ $1.php [L]
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

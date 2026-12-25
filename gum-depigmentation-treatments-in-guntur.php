@@ -20,12 +20,12 @@ include 'header.php';
                         <p class="abP">Gum depigmentation is a cosmetic procedure that removes dark spots or discoloration from the gums to achieve a more even and aesthetically pleasing appearance.</p>
                     </div>
                     <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-                        <h2 class="dr_welcome_text1 mt-4 mb-4">Gum Depigmentation in Guntur
-                        </h2>
+                        <h1 class="dr_welcome_text1 mt-4 mb-4">Gum Depigmentation in Guntur
+                        </h1>
                         <p class="poetsen_font1">
                         Gum Depigmentation in Guntur is a specialized cosmetic procedure designed to address and reduce the dark pigmentation on the gums, enhancing the overall appearance of your smile. This treatment is ideal for individuals with naturally dark or unevenly pigmented gums caused by factors such as smoking, certain medications, or genetic predispositions. The procedure involves using advanced techniques, including laser therapy or chemical treatments, to remove or lighten the pigmented areas on the gum tissue. Laser gum depigmentation is particularly effective, as it targets the melanin responsible for the discoloration with precision, promoting the regeneration of healthier, more evenly colored gum tissue. The treatment is minimally invasive and generally involves a quick recovery period, with patients often experiencing improved aesthetics and enhanced confidence in their smile. By opting for gum depigmentation in Guntur, you benefit from cutting-edge technology and expert care that helps achieve a more attractive and uniform gum color, contributing to a more vibrant and pleasing smile. 
                         </p>
-                        <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+                        <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
                     </div>
 
@@ -103,7 +103,6 @@ include 'header.php';
     <script src="assets/vendor/aos/aos.js"></script>
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
     <script src="assets/vendor/php-email-form/validate.js"></script>
 
     <script src="assets/js/main.js"></script>

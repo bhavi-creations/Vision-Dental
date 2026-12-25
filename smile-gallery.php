@@ -24,7 +24,7 @@ $result = $conn->query($query);
   <section class="sectionForm  ">
     <div class="container">
       <div class="abotu mt-5">
-        <h4 class="abh4">Smile Gallery</h4>
+        <h1 class="abh4">Smile Gallery</h1>
         <p class="abP">"Explore our smile gallery to see the exceptional transformations achieved by our skilled team."</p>
       </div>
       <div class="row servSect">
@@ -42,16 +42,16 @@ $result = $conn->query($query);
         <div class="col-md-2"></div>
 
       </div>
-      <img src="assets/img/about/i3.png" alt="" class="img-fluid iimage2">
-      <img src="assets/img/about/i4.png" alt="" class="img-fluid iimage3">
+      <img src="assets/img/about/i3.png" alt="" class="img-fluid iimage2" loading="lazy">
+      <img src="assets/img/about/i4.png" alt="" class="img-fluid iimage3" loading="lazy">
       <div class="row servSecttt ">
 
-        <div class="col-md-4"> <img src="assets/img/about/g3 (1).png" alt="" class="img-fluid main_img_three">
+        <div class="col-md-4"> <img src="assets/img/about/g3 (1).png" alt="" class="img-fluid main_img_three" loading="lazy">
         </div>
         <div class="col-md-4">
-          <img src="assets/img/about/g4.png" alt="" class="img-fluid main_img_center">
+          <img src="assets/img/about/g4.png" alt="" class="img-fluid main_img_center" loading="lazy">
         </div>
-        <div class="col-md-4"> <img src="assets/img/about/g5.png" alt="" class="img-fluid main_img_four">
+        <div class="col-md-4"> <img src="assets/img/about/g5.png" alt="" class="img-fluid main_img_four" loading="lazy">
         </div>
 
 
@@ -60,12 +60,12 @@ $result = $conn->query($query);
       <div class="row servSecttttt mt-4">
 
 
-        <div class="col-md-2"> <img src="assets/img/about/i5.png" alt="" class="img-fluid iimage4">
-          <img src="assets/img/about/i6.png" alt="" class="  iimage5">
+        <div class="col-md-2"> <img src="assets/img/about/i5.png" alt="" class="img-fluid iimage4" loading="lazy">
+          <img src="assets/img/about/i6.png" alt="" class="  iimage5" loading="lazy">
         </div>
-        <div class="col-md-4"> <img src="assets/img/about/g6.png" alt="" class="img-fluid main_img_five ">
+        <div class="col-md-4"> <img src="assets/img/about/g6.png" alt="" class="img-fluid main_img_five " loading="lazy">
         </div>
-        <div class="col-md-4"> <img src="assets/img/about/g7.png" alt="" class="img-fluid main_img_six">
+        <div class="col-md-4"> <img src="assets/img/about/g7.png" alt="" class="img-fluid main_img_six" loading="lazy">
         </div>
         <div class="col-md-2"></div>
       </div>
@@ -84,7 +84,7 @@ $result = $conn->query($query);
           <div class="col-lg-4 col-md-6 col-12 d-flex justify-content-center">
             <div class="gallery-card">
               <img src="admin/uploads/gallery/<?php echo $row['image']; ?>"
-                alt="<?php echo htmlspecialchars($row['title']); ?>">
+                alt="<?php echo htmlspecialchars($row['title']); ?>" loading="lazy">
               <div class="gallery-title">
                 <?php echo htmlspecialchars($row['title']); ?>
               </div>
@@ -111,7 +111,6 @@ $result = $conn->query($query);
 <script src="assets/vendor/aos/aos.js"></script>
 <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 <script src="assets/vendor/php-email-form/validate.js"></script>
 
 <script src="assets/js/main.js"></script>

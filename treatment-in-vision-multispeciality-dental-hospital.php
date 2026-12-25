@@ -8,13 +8,13 @@
       <div class="container">
         <div class="row servSect  ">
           <div class="abot mt-5 mb-5">
-            <h4 class="abh4">Our Treatments
-            </h4>
+            <h1 class="abh4">Our Treatments
+            </h1>
             <p class="abP">"Welcome to Vision Dental, where advanced dental care meets compassionate service to give you a healthy, confident smile."</p>
 
           </div>
           <div class="col-md-3 mt-5">
-            <a href="root-canal-treatments-in-guntur.php">
+            <a href="/root-canal-treatments-in-guntur">
               <div class="cardB">
                 <img src="assets/img/treat/0.png" alt="" class="imggg1">
                 <div class="card__content">
@@ -27,7 +27,7 @@
 
           </div>
           <div class="col-md-3 mt-5">
-            <a href="dentalbraces-treatments-in-guntur.php">
+            <a href="/dentalbraces-treatments-in-guntur">
               <div class="cardB">
                 <img src="assets/img/treat/23.png" alt="" class="imggg2">
                 <div class="card__content">
@@ -43,7 +43,7 @@
 
           </div>
           <div class="col-md-3 mt-5">
-            <a href="pediatric-dentist-treatments-in-guntur.php">
+            <a href="/pediatric-dentist-treatments-in-guntur">
               <div class="cardB">
                 <img src="assets/img/treat/3.png" alt="" class="imggg3">
                 <div class="card__content">
@@ -64,7 +64,7 @@
 
           </div>
           <div class="col-md-3 mt-5">
-            <a href="paedodontist-doctors-treatments-in-guntur.php">
+            <a href="/paedodontist-doctors-treatments-in-guntur">
               <div class="cardB">
                 <img src="assets/img/treat/8.png" alt="" class="imggg4">
                 <div class="card__content">
@@ -89,9 +89,9 @@
                 <div class="row mt-5"> -->
           <div class="col-md-3 mt-5">
 
-            <a href="clear-aligners-treatment-in-guntur.php">
+            <a href="/clear-aligners-treatment-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/16.png" alt="" class="imggg5">
+                <img src="assets/img/treat/16.png" alt="" class="imggg5" loading="lazy">
                 <div class="card__content">
                   <p class="card__title">Clear Aligners</p>
                   <p class="card__description">Clear aligners are transparent, removable orthodontic devices used to straighten teeth and correct alignment discreetly without the need for traditional braces.
@@ -109,9 +109,9 @@
             </a>
           </div>
           <div class="col-md-3 mt-5">
-            <a href="laminate-veneers-treatments-in-guntur.php">
+            <a href="/laminate-veneers-treatments-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/17.png" alt="" class="imggg6">
+                <img src="assets/img/treat/17.png" alt="" class="imggg6" loading="lazy">
                 <div class="card__content">
                   <p class="card__title"> Laminate Veneers</p>
                   <p class="card__description">Revitalize Your Smile with Custom Laminate Veneers.
@@ -129,9 +129,9 @@
             </a>
           </div>
           <div class="col-md-3 mt-5">
-            <a href="dentalcrown-bridge-treatment-in-guntur.php">
+            <a href="/dentalcrown-bridge-treatment-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/9.png" alt="" class="imggg7">
+                <img src="assets/img/treat/9.png" alt="" class="imggg7" loading="lazy">
                 <div class="card__content">
                   <p class="card__title">Crowns and Bridges</p>
                   <p class="card__description">Crowns and bridges are dental restorations used to replace missing teeth and restore damaged teeth, improving function, appearance, and stability.
@@ -149,9 +149,9 @@
             </a>
           </div>
           <div class="col-md-3 mt-5">
-            <a href="dental-implants-treatments-in-guntur.php">
+            <a href="/dental-implants-treatments-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/22.png" alt="" class="imggg8">
+                <img src="assets/img/treat/22.png" alt="" class="imggg8" loading="lazy">
                 <div class="card__content">
                   <p class="card__title">Dental Implants</p>
                   <p class="card__description">Dental implants are artificial tooth roots surgically placed into the jawbone to support replacement teeth, providing a permanent solution for missing teeth.
@@ -171,9 +171,9 @@
           <!-- </div>
                 <div class="row mt-5"> -->
           <div class="col-md-3 mt-5">
-            <a href="dentaldentures-treatments-in-guntur.php">
+            <a href="/dentaldentures-treatments-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/21.png" alt="" class="imggg9">
+                <img src="assets/img/treat/21.png" alt="" class="imggg9" loading="lazy">
 
                 <div class="card__content">
                   <p class="card__title">Dentures Treatments</p>
@@ -192,9 +192,9 @@
             </a>
           </div>
           <div class="col-md-3 mt-5">
-            <a href="invisalignaligners-clearaligners-treatment-in-guntur.php">
+            <a href="/invisalignaligners-clearaligners-treatment-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/11.png" alt="" class="imggg9">
+                <img src="assets/img/treat/11.png" alt="" class="imggg9" loading="lazy">
 
                 <div class="card__content">
                   <p class="card__title">Invisalign</p>
@@ -207,9 +207,9 @@
             </a>
           </div>
           <div class="col-md-3 mt-5">
-            <a href="jaw-pain-correction-treatments-in-guntur.php">
+            <a href="/jaw-pain-correction-treatments-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/24.png" alt="" class="imggg10">
+                <img src="assets/img/treat/24.png" alt="" class="imggg10" loading="lazy">
 
                 <div class="card__content">
                   <p class="card__title">Jaw Corrective</p>
@@ -221,9 +221,9 @@
             </a>
           </div>
           <div class="col-md-3 mt-5">
-            <a href="laser-gum-treatments-in-guntur.php">
+            <a href="/laser-gum-treatments-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/5.png" alt="" class="imggg11">
+                <img src="assets/img/treat/5.png" alt="" class="imggg11" loading="lazy">
 
                 <div class="card__content">
                   <p class="card__title">Laser and Gum Therapy</p>
@@ -237,9 +237,9 @@
           <!-- </div>
                 <div class="row mt-5"> -->
           <div class="col-md-3 mt-5">
-            <a href="smile-designing-treatments-in-guntur.php">
+            <a href="/smile-designing-treatments-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/15.png" alt="" class="imggg12">
+                <img src="assets/img/treat/15.png" alt="" class="imggg12" loading="lazy">
 
                 <div class="card__content">
                   <p class="card__title">Smile Designing</p>
@@ -251,9 +251,9 @@
             </a>
           </div>
           <div class="col-md-3 mt-5">
-            <a href="smile-makeover-treatments-in-guntur.php">
+            <a href="/smile-makeover-treatments-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/12.png" alt="" class="imggg12">
+                <img src="assets/img/treat/12.png" alt="" class="imggg12" loading="lazy">
 
                 <div class="card__content">
                   <p class="card__title">Smile Makeover</p>
@@ -268,9 +268,9 @@
             </a>
           </div>
           <div class="col-md-3 mt-5">
-            <a href="teeth-alignment-treatments-in-guntur.php">
+            <a href="/teeth-alignment-treatments-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/13.png" alt="" class="imggg13">
+                <img src="assets/img/treat/13.png" alt="" class="imggg13" loading="lazy">
 
                 <div class="card__content">
                   <p class="card__title">Teeth Alignment</p>
@@ -282,9 +282,9 @@
             </a>
           </div>
           <div class="col-md-3 mt-5">
-            <a href="wisdom-tooth-removel-treatments-in-guntur.php">
+            <a href="/wisdom-tooth-removel-treatments-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/20.png" alt="" class="imggg14">
+                <img src="assets/img/treat/20.png" alt="" class="imggg14" loading="lazy">
 
                 <div class="card__content">
                   <p class="card__title">Tooth Extraction</p>
@@ -298,9 +298,9 @@
           <!-- </div>
                 <div class="row mt-5"> -->
           <div class="col-md-3 mt-5">
-            <a href="laser-assisted-teeth-cleaning-treatments-in-guntur.php">
+            <a href="/laser-assisted-teeth-cleaning-treatments-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/6.png" alt="" class="imggg15">
+                <img src="assets/img/treat/6.png" alt="" class="imggg15" loading="lazy">
 
                 <div class="card__content">
                   <p class="card__title">Laser Tooth Cleaning</p>
@@ -312,9 +312,9 @@
             </a>
           </div>
           <div class="col-md-3 mt-5">
-            <a href="gum-depigmentation-treatments-in-guntur.php">
+            <a href="/gum-depigmentation-treatments-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/19.png" alt="" class="imggg16">
+                <img src="assets/img/treat/19.png" alt="" class="imggg16" loading="lazy">
 
                 <div class="card__content">
                   <p class="card__title">Gum Depigmentation</p>
@@ -326,9 +326,9 @@
             </a>
           </div>
           <div class="col-md-3 mt-5">
-            <a href="laser-teeth-whitening-treatments-in-guntur.php">
+            <a href="/laser-teeth-whitening-treatments-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/14.png" alt="" class="imggg17">
+                <img src="assets/img/treat/14.png" alt="" class="imggg17" loading="lazy">
 
                 <div class="card__content">
                   <p class="card__title">Laser Teeth Whitening</p>
@@ -340,9 +340,9 @@
             </a>
           </div>
           <div class="col-md-3 mt-5">
-            <a href="laser-gum-surgeries-treatments-in-guntur.php">
+            <a href="/laser-gum-surgeries-treatments-in-guntur">
               <div class="cardB">
-                <img src="assets/img/treat/25.png" alt="" class="imggg17">
+                <img src="assets/img/treat/25.png" alt="" class="imggg17" loading="lazy">
 
                 <div class="card__content">
                   <p class="card__title">Laser Gum Surgery</p>
@@ -356,9 +356,9 @@
           <!-- </div> -->
           <div class="row   tret">
             <div class="col-md-3 mt-5">
-              <a href="mouth-ulcers-treatments-in-guntur.php">
+              <a href="/mouth-ulcers-treatments-in-guntur">
                 <div class="cardB">
-                  <img src="assets/img/treat/26.png" alt="" class="imggg17">
+                  <img src="assets/img/treat/26.png" alt="" class="imggg17" loading="lazy">
 
                   <div class="card__content">
                     <p class="card__title">Mouth Ulcers</p>
@@ -370,9 +370,9 @@
               </a>
             </div>
             <div class="col-md-3 mt-5">
-              <a href="precancerous-lesion-in-mouth-treatments-in-guntur.php">
+              <a href="/precancerous-lesion-in-mouth-treatments-in-guntur">
                 <div class="cardB">
-                  <img src="assets/img/treat/18.png" alt="" class="imggg18">
+                  <img src="assets/img/treat/18.png" alt="" class="imggg18" loading="lazy">
 
                   <div class="card__content">
                     <p class="card__title">Precancerous Lesion in Mouth</p>
@@ -384,9 +384,9 @@
               </a>
             </div>
             <div class="col-md-3 mt-5">
-              <a href="laser-crown-lengthening-treatments-in-guntur.php">
+              <a href="/laser-crown-lengthening-treatments-in-guntur">
                 <div class="cardB">
-                  <img src="assets/img/treat/10.png" alt="" class="imggg19">
+                  <img src="assets/img/treat/10.png" alt="" class="imggg19" loading="lazy">
 
                   <div class="card__content">
                     <p class="card__title">Laser Crown Lengthening</p>
@@ -443,7 +443,6 @@
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

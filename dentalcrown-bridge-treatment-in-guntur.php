@@ -23,12 +23,12 @@ include 'header.php';
             <p class="abP">Crowns and bridges are dental restorations used to replace missing teeth and restore damaged teeth, improving function, appearance, and stability.</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Dental Crowns & Bridges in Guntur
-            </h2>
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Dental Crowns & Bridges in Guntur
+            </h1>
             <p class="poetsen_font1">
              Dental Crowns & Bridges in Guntur are essential dental restorations used to restore the function and appearance of damaged or missing teeth. At Vision Dentals in Guntur, crowns are custom-made caps that cover and protect a damaged tooth, providing strength and improving its shape and size. They are ideal for teeth that are heavily decayed, cracked, or weakened, and can be crafted from various materials, including porcelain, metal, or a combination of both, to blend seamlessly with your natural teeth. Bridges, on the other hand, are used to replace one or more missing teeth by anchoring artificial teeth to the adjacent healthy teeth or dental implants. A bridge is composed of one or more artificial teeth (pontics) supported by crowns placed on the neighboring teeth or implants. Both crowns and bridges enhance the functionality of your bite, restore your ability to chew and speak properly, and improve the overall aesthetic of your smile. By choosing crowns and bridges in Guntur, you benefit from expert care and high-quality restorations that help maintain your oral health and boost your confidence with a natural-looking and durable solution.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -96,7 +96,6 @@ include 'header.php';
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

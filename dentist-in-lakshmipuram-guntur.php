@@ -156,7 +156,7 @@
                     Vision Multispeciality Dental Hospital is your local destination for comprehensive dental care. Our experienced professionals provide personalised treatment with modern technology.
                 </p>
                 <div class="d-flex flex-wrap gap-3">
-                    <a href="tel:#" class="vision_cta_btn"><i class="fas fa-phone-alt me-2"></i> Call Now to Book</a>
+                    <a href="tel:+919391457072" class="vision_cta_btn"><i class="fas fa-phone-alt me-2"></i> Call Now to Book</a>
                 </div>
             </div>
             <div class="col-lg-6 mt-5 mt-lg-0">

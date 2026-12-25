@@ -22,7 +22,7 @@ include 'header.php';
             <p class="abP">"A pediatric dentist specializes in the dental care of children, focusing on their unique oral health needs and providing a child-friendly environment."</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Pediatric Dentist in Guntur</h2>
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Pediatric Dentist in Guntur</h1>
 
             <!-- <h2 class="dr_welcome_text1 mt-4 mb-4">Children Dental Hospital in Guntur | <br> Best Pediatric Dentist</h2> -->
 
@@ -33,7 +33,7 @@ include 'header.php';
               <br>
               Prevention is better than cure, which is why we offer comprehensive preventive care at our dental hospital in Guntur, including regular cleanings, fluoride treatments, and dental sealants to protect your child’s teeth from cavities and decay. We also provide personalized advice on maintaining oral hygiene at home. Routine cleanings and exams are essential for monitoring your child’s dental development, and our hygienists are specifically trained to work with children, ensuring their teeth and gums remain healthy and strong.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -102,7 +102,6 @@ include 'header.php';
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

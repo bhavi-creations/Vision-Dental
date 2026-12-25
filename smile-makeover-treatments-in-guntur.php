@@ -13,15 +13,15 @@
             <p class="abP">A smile makeover involves a combination of cosmetic dental procedures to transform and enhance the overall appearance of a person's smile.</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Smile Makeover in
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Smile Makeover in
 
 
               Guntur
-            </h2>
+            </h1>
             <p class="poetsen_font1">
               A smile makeover at Vision Dentals in Guntur is a transformative cosmetic dental procedure designed to enhance the overall appearance of your smile through a combination of advanced treatments tailored to your unique needs and goals. This comprehensive approach addresses various aesthetic concerns, such as teeth discoloration, misalignment, gaps, and worn or damaged teeth, to create a harmonious and beautiful smile. A smile makeover typically involves a combination of procedures, including teeth whitening, dental veneers, bonding, crowns, and orthodontics, all carefully selected to achieve the desired results. Our expert team uses state-of-the-art technology and digital imaging to plan and visualize the outcome, ensuring that each treatment complements your facial features and dental structure. The result is a radiant, confident smile that not only enhances your appearance but also boosts your self-esteem. By choosing a smile makeover at our dental hospital in Guntur, you benefit from personalized care and cutting-edge techniques that deliver a stunning, customized smile and improve your overall dental health.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -95,7 +95,6 @@
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

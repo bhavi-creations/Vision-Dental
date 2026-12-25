@@ -8,6 +8,7 @@ if ($blog_id <= 0 && isset($GLOBALS['__URL_PARAMS']) && !empty($GLOBALS['__URL_P
 }
 
 if ($blog_id <= 0) {
+    http_response_code(404);
     echo "Invalid Blog ID";
     exit;
 }
@@ -40,8 +41,13 @@ $stmt->bind_result(
     $section1_image,
     $service
 );
-$stmt->fetch();
+$blog_found = $stmt->fetch();
 $stmt->close();
+
+if (!$blog_found) {
+    http_response_code(404);
+    exit('Page not found');
+}
 
 // ---------------------------------------------
 // FETCH LIKE / DISLIKE COUNTS
@@ -63,11 +69,11 @@ $conn->close();
 ?>
 
 <?php
-$page_title = !empty($title) ? htmlspecialchars($title) . ' | Vision Dental Hospital' : 'Dental Blog | Vision Dental Hospital';
-$page_description = !empty($main_content) ? substr(strip_tags($main_content), 0, 160) : 'Read this dental care article from Vision Dental Hospital in Guntur.';
+$page_title = !empty($title) ? $title : 'Dental Blog | Vision Dental Hospital';
+$page_description = !empty($main_content) ? $main_content : 'Read this dental care article from Vision Dental Hospital in Guntur.';
 $page_keywords = !empty($service) ? htmlspecialchars($service) . ', dental care, Vision Dental Hospital' : 'dental care article, Vision Dental Hospital, dental treatments';
 $meta_robots = 'index,follow';
-$canonical_override = !empty($blog_id) ? 'https://visiondentalguntur.com/fullblog/' . $blog_id : 'https://visiondentalguntur.com/blogs';
+$canonical_override = !empty($blog_id) ? 'https://visiondentalguntur.com/fullblog?id=' . $blog_id : 'https://visiondentalguntur.com/blogs';
 include 'header.php';
 ?>
 
@@ -152,10 +158,10 @@ include 'header.php';
 
 
         <!-- Title -->
-        <h4 class="blog-title text-center mt-5" style="color:#283779; font-weight:800;">
+        <h1 class="h4 blog-title text-center mt-5" style="color:#283779; font-weight:800;">
             <span id="title-en"><?php echo $title; ?></span>
             <span id="title-te" style="display:none;"><?php echo $telugu_title; ?></span>
-        </h4>
+        </h1>
 
         <!-- Contents -->
         <div class="main-content " style="text-align:justify;">
@@ -191,7 +197,7 @@ include 'header.php';
     <div class="container">
         <div class="blogs_side my-5">
             <div class="side-bar">
-                <h1 class="d-flex justify-content-center my-3">LATEST BLOGS</h1>
+                <h2 class="h1 d-flex justify-content-center my-3">LATEST BLOGS</h2>
                 <div class="swiper blog-swiper">
                     <div class="swiper-wrapper">
                         <?php
@@ -214,9 +220,9 @@ include 'header.php';
                                 <div class='custom-card background_sidebar text-center' 
                                     style='width:100%; max-width:400px; height:350px; display:flex; flex-direction:column; justify-content:flex-start; align-items:center; padding:10px; border-radius:8px; box-shadow:0px 2px 10px rgba(0,0,0,0.1);'>
                                     <div style='flex:1; display:flex; align-items:center; justify-content:center; width:100%; overflow:hidden;'>
-                                        <img src='{$sidebar_image_path}' class='img-fluid' style='width:100%; height:100%; object-fit:cover;' alt='Blog Image'>
+                                        <img src='{$sidebar_image_path}' class='img-fluid' style='width:100%; height:100%; object-fit:cover;' alt='Blog Image' loading='lazy'>
                                     </div>
-                                    <a href='fullblog.php?id={$row['id']}'>
+                                    <a href='/fullblog?id={$row['id']}'>
                                         <p class='blog-card-text mt-2'>{$title_short}</p>
                                     </a>
                                 </div>

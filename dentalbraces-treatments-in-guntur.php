@@ -22,12 +22,12 @@ include 'header.php';
             <p class="abP">"Transform your smile with our advanced braces for precise teeth alignment and enhanced confidence."</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Braces Treatment in Guntur
-            </h2>
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Braces Treatment in Guntur
+            </h1>
             <p class="poetsen_font1">
               Transform your smile with our expert orthodontic treatments at Vision Multispeciality Dental Hospital, recognized as the best dental hospital in Guntur. Our customised braces ensure precise teeth alignment, boosting confidence and oral health. If you’re searching for the best braces for teeth alignment near you, our clinic offers top-notch care and treatment, ensuring the best results.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -94,7 +94,6 @@ include 'header.php';
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

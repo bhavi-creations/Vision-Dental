@@ -427,8 +427,8 @@
           <h1 class="hero-title mb-4">Your Trusted<br><span>Dental Care</span><br>Partner in Guntur</h1>
           <p class="hero-subtitle mb-5">Vision Multispeciality Dental Hospital brings advanced dental care, experienced specialists, and a patient-first experience — all within easy reach from Brodipet.</p>
           <div class="d-flex flex-wrap gap-3">
-            <a href="appointment.php" class="btn btn-book"><i class="bi bi-telephone-fill me-2"></i>Book Appointment</a>
-            <a href="treatment-in-vision-multispeciality-dental-hospital.php" class="btn btn-outline-hero">Explore Treatments</a>
+            <a href="/appointment" class="btn btn-book"><i class="bi bi-telephone-fill me-2"></i>Book Appointment</a>
+            <a href="/treatment-in-vision-multispeciality-dental-hospital" class="btn btn-outline-hero">Explore Treatments</a>
           </div>
         </div>
         <div class="col-lg-5 fade-up delay-2">
@@ -538,7 +538,7 @@
       </div>
       <div class="row g-3">
         <div class="col-md-6 col-lg-4">
-          <a href="dental-implants-treatments-in-guntur.php">
+          <a href="/dental-implants-treatments-in-guntur">
             <div class="treatment-item">
               <div class="treatment-num">01</div>
               <div>
@@ -549,7 +549,7 @@
           </a>
         </div>
         <div class="col-md-6 col-lg-4">
-          <a href="root-canal-treatments-in-guntur.php">
+          <a href="/root-canal-treatments-in-guntur">
             <div class="treatment-item">
               <div class="treatment-num">02</div>
               <div>
@@ -560,7 +560,7 @@
           </a>
         </div>
         <div class="col-md-6 col-lg-4">
-          <a href="wisdom-tooth-removel-treatments-in-guntur.php">
+          <a href="/wisdom-tooth-removel-treatments-in-guntur">
             <div class="treatment-item">
               <div class="treatment-num">03</div>
               <div>
@@ -572,7 +572,7 @@
         </div>
         <div class="col-md-6 col-lg-4">
           <div class="treatment-item">
-            <a href="dentalbraces-treatments-in-guntur.php">
+            <a href="/dentalbraces-treatments-in-guntur">
               <div class="treatment-num">04</div>
               <div>
                 <h6>Braces & Aligners</h6>
@@ -584,7 +584,7 @@
         <div class="col-md-6 col-lg-4">
           <div class="treatment-item">
             <div class="treatment-num">05</div>
-            <a href="smile-designing-treatments-in-guntur.php">
+            <a href="/smile-designing-treatments-in-guntur">
               <div>
                 <h6>Smile Designing</h6>
                 <p>Cosmetic dentistry tailored to your facial features for a naturally beautiful smile makeover.</p>
@@ -593,7 +593,7 @@
           </div>
         </div>
         <div class="col-md-6 col-lg-4">
-          <a href="pediatric-dentist-treatments-in-guntur.php">
+          <a href="/pediatric-dentist-treatments-in-guntur">
             <div class="treatment-item">
               <div class="treatment-num">06</div>
               <div>
@@ -687,7 +687,7 @@
       <p class="mb-5">Book your appointment today — early scheduling recommended for faster consultation.</p>
       <div class="d-flex flex-wrap justify-content-center gap-3">
         <a href="tel:+91 93914 57072" class="btn btn-book d-inline-flex align-items-center gap-2" style="font-size:1rem;padding:16px 36px;"><i class="bi bi-telephone-fill"></i> Call Now to Book</a>
-        <a href="treatment-in-vision-multispeciality-dental-hospital.php" class="btn btn-outline-hero d-inline-flex align-items-center gap-2" style="font-size:1rem;padding:16px 32px;"><i class="bi bi-grid-fill"></i> View All Treatments</a>
+        <a href="/treatment-in-vision-multispeciality-dental-hospital" class="btn btn-outline-hero d-inline-flex align-items-center gap-2" style="font-size:1rem;padding:16px 32px;"><i class="bi bi-grid-fill"></i> View All Treatments</a>
       </div>
       <p class="mt-4" style="color:rgba(0, 0, 0, 0.6);font-size:.85rem;">📍 Serving Brodipet, Arundelpet, Old Guntur & surrounding areas</p>
     </div>

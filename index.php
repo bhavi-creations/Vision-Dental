@@ -69,8 +69,8 @@
         <p class="banner_para">Vision Multispeciality Dental Hospital in Guntur offers expert dental care with advanced technology and a patient-first approach.</p>
 
         <div class="d-flex">
-          <button class="banner_contact_us"><a href="contact-us-vision-multispeciality-dental-hospital.php" style="color:#fff">Contact us</a> </button>
-          <button class="banner_read_more"><a href="about-us.php" style="color:black">Read more</a></button>
+          <button class="banner_contact_us"><a href="/contact-us-vision-multispeciality-dental-hospital" style="color:#fff">Contact us</a> </button>
+          <button class="banner_read_more"><a href="/about-us" style="color:black">Read more</a></button>
 
         </div>
 
@@ -99,8 +99,8 @@
         <p class="banner_para">Looking for the best dental clinic in Guntur? Vision Dental provides expert care with advanced technology. We are a leading dental hospital in Guntur specializing in painless root canals, dental implants, and braces. Our specialist team ensures a patient-first approach for all your dental needs. Visit us in Guntur for a healthy, confident smile today.</p>
 
         <div class="d-flex">
-          <button class="banner_contact_us"><a href="contact-us-vision-multispeciality-dental-hospital.php" style="color:#fff">Contact us</a> </button>
-          <button class="banner_read_more"><a href="about-us.php" style="color:black">Read more</a></button>
+          <button class="banner_contact_us"><a href="/contact-us-vision-multispeciality-dental-hospital" style="color:#fff">Contact us</a> </button>
+          <button class="banner_read_more"><a href="/about-us" style="color:black">Read more</a></button>
 
         </div>
 
@@ -141,11 +141,11 @@
         <image href="assets/img/vision/appoit_icon.png" class="teeth_icon" />
 
 
-        <text class="teeth_heading" x="50%" y="30%" text-anchor="middle" fill="#333" dy=".3em"><a href="appointment.php"> Online Appointment </a> </text>
+        <text class="teeth_heading" x="50%" y="30%" text-anchor="middle" fill="#333" dy=".3em"><a href="/appointment"> Online Appointment </a> </text>
 
-        <text class="teeth_first_para_card" x="50%" y="45%" text-anchor="middle" fill="#333" dy=".3em"><a href="appointment.php"> Vision Multispeciality Dental </a> </text>
+        <text class="teeth_first_para_card" x="50%" y="45%" text-anchor="middle" fill="#333" dy=".3em"><a href="/appointment"> Vision Multispeciality Dental </a> </text>
 
-        <text class="teeth_sub_heading" x="50%" y="60%" text-anchor="middle" fill="#333" dy=".3em"><a href="appointment.php"> Make a appointment </a></text>
+        <text class="teeth_sub_heading" x="50%" y="60%" text-anchor="middle" fill="#333" dy=".3em"><a href="/appointment"> Make a appointment </a></text>
 
         <defs>
           <filter id="filter0_d_122_1295" x="0.400002" y="0.982377" width="430.2" height="430.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
@@ -173,11 +173,11 @@
         <image href="assets/img/vision/emergrncy_icon.png" class="teeth_icon" />
 
 
-        <text class="teeth_heading" x="50%" y="30%" text-anchor="middle" fill="#333" dy=".3em"> <a href="contact-us-vision-multispeciality-dental-hospital.php"> Emergency Call</a></text>
-        <text class="teeth_first_para_card" x="50%" y="40%" text-anchor="middle" fill="#333" dy=".3em"> <a href="contact-us-vision-multispeciality-dental-hospital.php"> Vision Multispeciality Dental </a></text>
+        <text class="teeth_heading" x="50%" y="30%" text-anchor="middle" fill="#333" dy=".3em"> <a href="/contact-us-vision-multispeciality-dental-hospital"> Emergency Call</a></text>
+        <text class="teeth_first_para_card" x="50%" y="40%" text-anchor="middle" fill="#333" dy=".3em"> <a href="/contact-us-vision-multispeciality-dental-hospital"> Vision Multispeciality Dental </a></text>
         >
-        <text class="teeth_para_card" x="50%" y="50%" text-anchor="middle" fill="#2B93B8" dy=".3em"> <a href="contact-us-vision-multispeciality-dental-hospital.php"> +919391457072</a></text>
-        <text class="teeth_sub_heading" x="50%" y="60%" text-anchor="middle" fill="#333" dy=".3em"> <a href="contact-us-vision-multispeciality-dental-hospital.php"> Contact Us</a></text>
+        <text class="teeth_para_card" x="50%" y="50%" text-anchor="middle" fill="#2B93B8" dy=".3em"> <a href="/contact-us-vision-multispeciality-dental-hospital"> +919391457072</a></text>
+        <text class="teeth_sub_heading" x="50%" y="60%" text-anchor="middle" fill="#333" dy=".3em"> <a href="/contact-us-vision-multispeciality-dental-hospital"> Contact Us</a></text>
         >
 
         <defs>
@@ -205,11 +205,11 @@
         <image href="assets/img/vision/doc_icon.png" class="teeth_icon" />
 
 
-        <text class="teeth_heading" x="50%" y="30%" text-anchor="middle" fill="#333" dy=".3em"><a href="about-us.php"> Our Doctors </a></text>
+        <text class="teeth_heading" x="50%" y="30%" text-anchor="middle" fill="#333" dy=".3em"><a href="/about-us"> Our Doctors </a></text>
 
-        <text class="teeth_first_para_card" x="50%" y="45%" text-anchor="middle" fill="#333" dy=".3em"> <a href="about-us.php"> Vision Multispeciality Dental </a></text>
+        <text class="teeth_first_para_card" x="50%" y="45%" text-anchor="middle" fill="#333" dy=".3em"> <a href="/about-us"> Vision Multispeciality Dental </a></text>
 
-        <text class="teeth_sub_heading" x="50%" y="60%" text-anchor="middle" fill="#333" dy=".3em"><a href="about-us.php"> Doctors </a></text>
+        <text class="teeth_sub_heading" x="50%" y="60%" text-anchor="middle" fill="#333" dy=".3em"><a href="/about-us"> Doctors </a></text>
 
 
         <defs>
@@ -265,14 +265,14 @@
         <p class="doc_para_text">Vision Multispecialty Dental Hospital is the top-rated dental hospital in Guntur. Led by Dr. Abhilash, an expert dentist in Guntur with 8+ years of experience, we specialize in painless dental implants, laser dentistry, and full mouth rehabilitation. For those seeking a "dentist near me in Guntur," we provide advanced level care and the best dental treatments.
           <a href="https://visionmultispecialtydental.blogspot.com/2025/11/dr-abhilash-vision-multi-speciality.html" target="_blank"> Dr. Abhilash</a> is renowned for his expertise in implant surgeries, laser photomedicines, and full mouth rehabilitations.
         </p>
-        <button class="read_more_btn_vision"><a href="about-us.php" style="color: white;"> Read More</a></button>
+        <button class="read_more_btn_vision"><a href="/about-us" style="color: white;"> Read More</a></button>
       </div> -->
 
       <div class="col-md-6 d-flex flex-column justify-content-center align-items-start">
 
-        <h1 class="doc_head_text ">
+        <h2 class="doc_head_text ">
           Vision Multispeciality Dental Hospital Dentist In Guntur
-        </h1>
+        </h2>
 
         <p class="doc_para_text">
           Vision Multispecialty Dental Hospital is the top-rated dental hospital in Guntur. Led by Dr. Abhilash, an expert dentist in Guntur with 8+ years of experience, we specialize in painless dental implants, laser dentistry, and full mouth rehabilitation. For those seeking a "dentist near me in Guntur," we provide advanced level care and the best dental treatments.
@@ -281,7 +281,7 @@
         </p>
 
         <button class="read_more_btn_vision">
-          <a href="about-us.php" style="color: white; text-decoration: none;">Read More</a>
+          <a href="/about-us" style="color: white; text-decoration: none;">Read More</a>
         </button>
 
 </div>
@@ -293,9 +293,9 @@
 <section>
   <div class="container text-center testmonials_section_space">
     <div class="row  d-flex fex-row justify-content-center">
-      <h1 class="test_cont_head">What We Do for Your Teeth</h1>
+      <h2 class="test_cont_head">What We Do for Your Teeth</h2>
       <p class="test_cont_para">The mouth is the gateway to a person’soverall health.</p>
-      <button class="list_cont_btn"> <a href="treatment-in-vision-multispeciality-dental-hospital.php" style="text-decoration: none; color:#fff">List Of all Services</a></button>
+      <button class="list_cont_btn"> <a href="/treatment-in-vision-multispeciality-dental-hospital" style="text-decoration: none; color:#fff">List Of all Services</a></button>
     </div>
   </div>
 
@@ -313,7 +313,7 @@
                 <p class="custom-description">Surgical placement of artificial tooth roots</p>
               </div>
 
-              <a href="dental-implants-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More</button></a>
+              <a href="/dental-implants-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More</button></a>
 
             </div>
             <div class="col-6">
@@ -331,7 +331,7 @@
                 <p class="custom-description">Cosmetic treatment to enhance the whiteness of teeth</p>
               </div>
 
-              <a href="laser-teeth-whitening-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button">Read More</button></a>
+              <a href="/laser-teeth-whitening-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button">Read More</button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/mam_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -348,7 +348,7 @@
                 <p class="custom-description">Restorative procedures to repair cavities and damaged teeth</p>
 
               </div>
-              <a href="teeth-alignment-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button">Read More </button></a>
+              <a href="/teeth-alignment-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button">Read More </button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/sir_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -364,7 +364,7 @@
                   Canal</h2>
                 <p class="custom-description">Effective root canal treatment to save your tooth</p>
               </div>
-              <a href="root-canal-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More</button></a>
+              <a href="/root-canal-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More</button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/mam_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -381,7 +381,7 @@
                   Braces</h2>
                 <p class="custom-description">Transform your smile with our expert teeth braces</p>
               </div>
-              <a href="dentalbraces-treatments-in-guntur.php" class="service_btn_readmore"><button class="custom-button"> Read More </button></a>
+              <a href="/dentalbraces-treatments-in-guntur" class="service_btn_readmore"><button class="custom-button"> Read More </button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/sir_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -398,7 +398,7 @@
                 <p class="custom-description">Specialized care for children’s dental health and comfort</p>
 
               </div>
-              <a href="pediatric-dentist-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button">Read More </button></a>
+              <a href="/pediatric-dentist-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button">Read More </button></a>
             </div>
             <div class="col-6">
 
@@ -420,7 +420,7 @@
                   Aligners</h2>
                 <p class="custom-description">Clear aligners straighten teeth discreetly and comfortably without braces</p>
               </div>
-              <a href="clear-aligners-treatment-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
+              <a href="/clear-aligners-treatment-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/sir_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -437,7 +437,7 @@
                   Dentistry</h2>
                 <p class="custom-description">Laminate Veneers offers personalized treatments to enhance and perfect your smile</p>
               </div>
-              <a href="laminate-veneers-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
+              <a href="/laminate-veneers-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/mam_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -454,7 +454,7 @@
                 <p class="custom-description">Crowns and bridges restore function and enhance dental aesthetics</p>
 
               </div>
-              <a href="dentalcrown-bridge-treatment-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
+              <a href="/dentalcrown-bridge-treatment-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
             </div>
             <div class="col-6">
 
@@ -476,7 +476,7 @@
                 </h2>
                 <p class="custom-description">Comfortable and natural-looking dentures for restored confidence</p>
               </div>
-              <a href="dentaldentures-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More</button></a>
+              <a href="/dentaldentures-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More</button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/mam_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -493,7 +493,7 @@
                   Invisalign</h2>
                 <p class="custom-description">Invisalign uses clear aligners to straighten teeth discreetly and effectively</p>
               </div>
-              <a href="invisalignaligners-clearaligners-treatment-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
+              <a href="/invisalignaligners-clearaligners-treatment-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/sir_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -511,7 +511,7 @@
                 <p class="custom-description">Effective jaw corrective treatments for improved function and alignment</p>
 
               </div>
-              <a href="jaw-pain-correction-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
+              <a href="/jaw-pain-correction-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
             </div>
             <div class="col-6">
 
@@ -531,7 +531,7 @@
                   & Gum</h2>
                 <p class="custom-description">Advanced laser treatments for healthier gums and precision</p>
               </div>
-              <a href="laser-gum-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
+              <a href="/laser-gum-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/sir_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -548,7 +548,7 @@
                   Designing</h2>
                 <p class="custom-description">Custom smile designing for a radiant, confident appearance</p>
               </div>
-              <a href="smile-designing-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
+              <a href="/smile-designing-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/mam_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -566,7 +566,7 @@
                 <p class="custom-description">Complete smile makeover for a stunning, confident transformation</p>
 
               </div>
-              <a href="smile-makeover-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
+              <a href="/smile-makeover-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
             </div>
             <div class="col-6">
 
@@ -586,7 +586,7 @@
                   Alignment</h2>
                 <p class="custom-description">Achieve perfect teeth alignment with advanced orthodontic solutions</p>
               </div>
-              <a href="teeth-alignment-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More</button></a>
+              <a href="/teeth-alignment-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More</button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/mam_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -603,7 +603,7 @@
                   Extraction</h2>
                 <p class="custom-description">Safe and efficient tooth extraction for optimal oral health</p>
               </div>
-              <a href="wisdom-tooth-removel-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button">Read More </button></a>
+              <a href="/wisdom-tooth-removel-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button">Read More </button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/sir_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -621,7 +621,7 @@
                 <p class="custom-description">Thorough tooth cleaning for a healthier, brighter smile</p>
 
               </div>
-              <a href="laser-assisted-teeth-cleaning-treatments-in-guntur.php" class="service_btn_readmore"><button class="custom-button"> Read More</button></a>
+              <a href="/laser-assisted-teeth-cleaning-treatments-in-guntur" class="service_btn_readmore"><button class="custom-button"> Read More</button></a>
             </div>
             <div class="col-6">
 
@@ -641,7 +641,7 @@
                   Gum Depigment</h2>
                 <p class="custom-description">Brighten your smile with effective gum depigmentation treatment</p>
               </div>
-              <a href="gum-depigmentation-treatments-in-guntur.php" class="service_btn_readmore"><button class="custom-button"> Read More </button></a>
+              <a href="/gum-depigmentation-treatments-in-guntur" class="service_btn_readmore"><button class="custom-button"> Read More </button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/sir_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -658,7 +658,7 @@
                   Gum Surgery</h2>
                 <p class="custom-description">Gum surgery treats gum disease, reduces pain, and promotes healing</p>
               </div>
-              <a href="laser-gum-surgeries-treatments-in-guntur.php" class="service_btn_readmore"><button class="custom-button"> Read More</button></a>
+              <a href="/laser-gum-surgeries-treatments-in-guntur" class="service_btn_readmore"><button class="custom-button"> Read More</button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/mam_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -676,7 +676,7 @@
                 <p class="custom-description">Mouth ulcers cause discomfort, pain, and need effective treatment options</p>
 
               </div>
-              <a href="mouth-ulcers-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More</button></a>
+              <a href="/mouth-ulcers-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More</button></a>
             </div>
             <div class="col-6">
 
@@ -696,7 +696,7 @@
                   Lesion</h2>
                 <p class="custom-description">Precancerous lesions require early detection and prompt treatment</p>
               </div>
-              <a href="precancerous-lesion-in-mouth-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More</button></a>
+              <a href="/precancerous-lesion-in-mouth-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More</button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/mam_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -713,7 +713,7 @@
                   Crown Lengthening</h2>
                 <p class="custom-description">Laser crown lengthening enhances tooth visibility and gum health</p>
               </div>
-              <a href="laser-crown-lengthening-treatments-in-guntur.php" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
+              <a href="/laser-crown-lengthening-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More </button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/sir_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -783,7 +783,7 @@
     <div class="col-md-4 col-12 d-flex justify-content-center">
       <div class="vdh-feature-box">
 
-        <h1 class="vdh-title display-6">Vision dental offers you</h1>
+        <h2 class="vdh-title display-6">Vision dental offers you</h2>
 
 
 
@@ -832,12 +832,12 @@
   <div class="container why_choose_container">
     <div class="row">
       <div class="col-md-5">
-        <h1 class="why_choose_head">Why Choose 
+        <h2 class="why_choose_head">Why Choose 
           Vision Multi speciality
-          Dental</h1>
+          Dental</h2>
         <p class="why_choose_para">"Experience world-class care at Vision Dental, the best dental clinic in Guntur. Led by expert specialists, our dental hospital in Guntur offers everything from painless root canals to cosmetic dentistry and braces. Searching for a trusted dentist in Guntur? Visit us for advanced technology and patient-first treatments tailored to your smile."</p>
         <!-- <p class="why_choose_para">"We provide a full range of dental services—from routine check-ups to advanced treatments—all conveniently available under one roof. At our trusted dental clinic in Guntur, our experienced team is committed to delivering personalized care tailored to your individual needs. Whether you're seeking preventive care, cosmetic improvements, or restorative dentistry, we’re here to support you every step of the way on your journey to better oral health. Visit one of Guntur’s top-rated dentists and experience the quality care you deserve"</p> -->
-        <button class="view_all_buttton"><a href="equipment-in-vision-multispeciality-dental-hospital-in-guntur.php" style="color: #fff;">View all</a> </button>
+        <button class="view_all_buttton"><a href="/equipment-in-vision-multispeciality-dental-hospital-in-guntur" style="color: #fff;">View all</a> </button>
       </div>
       <div class="col-md-7">
         <img src="assets/img/vision/group chair.png" class="img-fluid group_chair_img" alt="" loading="lazy" decoding="async">
@@ -850,9 +850,9 @@
 <section>
   <div class="container text-center testmonials_section_space">
     <div class="row  d-flex fex-row justify-content-center">
-      <h1 class="test_cont_head">Our Patients Testimonials</h1>
+      <h2 class="test_cont_head">Our Patients Testimonials</h2>
       <p class="test_cont_para">The mouth is the gateway to a person’soverall health.</p>
-      <button class="test_cont_btn"> <a href="reviews-testimonials.php" style="text-decoration: none; color:#fff">View all</a></button>
+      <button class="test_cont_btn"> <a href="/reviews-testimonials" style="text-decoration: none; color:#fff">View all</a></button>
     </div>
   </div>
 
@@ -993,10 +993,10 @@
         <!-- <h1 class="head_tag_doc_mam">For Best Dentist in Guntur
           and <span class="doc_span_text">Top Dental Care In
             Guntur</span> Solutions, Enroll With Us Now.</h1> -->
-        <h1 class="head_tag_doc_mam">Best Dentist in Guntur at Vision Multispeciality.
+        <h2 class="head_tag_doc_mam">Best Dentist in Guntur at Vision Multispeciality.
           <span class="doc_span_text"> For Top Dental Care in Guntur,
           </span>visit our expert dental hospital.
-        </h1>
+        </h2>
         <p class="call_text_bg_green">Call - +91 9391 457072</p>
 
 
@@ -1161,7 +1161,7 @@
           echo "<p class='card-text'>" . substr($main_content, 0, 90) . "...</p>";
 
           // Link to full blog post
-          echo "<a href='fullblog.php?id={$blog_id}' class='btn btn-primary'>Read more</a>";
+          echo "<a href='/fullblog?id={$blog_id}' class='btn btn-primary'>Read more</a>";
 
           echo "</div>"; // End card body
           echo "</div>"; // End card
@@ -1179,14 +1179,14 @@
 
 
       <div class="mt-5 d-none d-md-block">
-        <a href="blogs.php" style="text-decoration: none;">
+        <a href="/blogs" style="text-decoration: none;">
           <p class="view_more_btn mb-5 d-flex flex-row justify-content-start">View More<i
               class="fa-solid fa-arrow-right mt-1"></i></p>
         </a>
       </div>
 
       <div class="d-flex flex-row justify-content-center mt-4">
-        <a href="blogs.php" style="text-decoration: none;">
+        <a href="/blogs" style="text-decoration: none;">
           <p class="view_more_btn d-md-none">View More<i class="fa-solid fa-arrow-right"></i></p>
         </a>
       </div>
@@ -1412,7 +1412,7 @@
 <section>
   <div class="container">
 
-    <h1 class="text-center">Frequently Ask Question (FAQ)</h1>
+    <h2 class="h1 text-center">Frequently Asked Questions (FAQ)</h2>
     <div class="row">
       <div class="col-12 col-md-6">
         <div class="accordion">
@@ -1635,7 +1635,6 @@
 <script src="assets/vendor/aos/aos.js" defer></script>
 <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
 <script src="assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-<script src="assets/vendor/swiper/swiper-bundle.min.js" defer></script>
 <script src="assets/vendor/php-email-form/validate.js" defer></script>
 
 <!-- Template Main JS File -->

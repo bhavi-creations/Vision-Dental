@@ -134,7 +134,7 @@
                     <p class="text-muted mb-4">
                         Vision Multispeciality Dental Hospital provides comprehensive dental care with advanced technology and a patient-first approach. We serve families looking for safe, comfortable, and affordable dental treatment.
                     </p>
-                    <a href="tel:#" class="oldguntur_btn"><i class="fas fa-calendar-check me-2"></i> Book Your Appointment</a>
+                    <a href="tel:+919391457072" class="oldguntur_btn"><i class="fas fa-calendar-check me-2"></i> Book Your Appointment</a>
                 </div>
                 <div class="col-lg-5 text-center mt-4 mt-lg-0">
                     <img src="./assets/img/old_guntur.png" alt="Old Guntur Dental Care" class="img-fluid rounded-4">
@@ -149,7 +149,7 @@
             </div>
 
             <div class="col-md-4">
-                <a href="dental-implants-treatments-in-guntur.php">
+                <a href="/dental-implants-treatments-in-guntur">
                     <div class="oldguntur_service_box text-center">
                         <!-- <i class="fas fa-tooth oldguntur_icon"></i> -->
                         <h5 class="fw-bold">Dental Implants</h5>
@@ -162,7 +162,7 @@
             <!-- [Image of dental implant structure] -->
 
             <div class="col-md-4">
-                <a href="root-canal-treatments-in-guntur.php">
+                <a href="/root-canal-treatments-in-guntur">
                     <div class="oldguntur_service_box text-center">
                         <!-- <i class="fas fa-file-medical-alt oldguntur_icon"></i> -->
                         <h5 class="fw-bold">Root Canal (RCT)</h5>
@@ -175,7 +175,7 @@
             <!-- [Image of stages of root canal treatment] -->
 
             <div class="col-md-4">
-                <a href="dentalbraces-treatments-in-guntur.php">
+                <a href="/dentalbraces-treatments-in-guntur">
                     <div class="oldguntur_service_box text-center">
                         <!-- <i class="fas fa-teeth-smile oldguntur_icon"></i> -->
                         <h5 class="fw-bold">Braces & Aligners</h5>

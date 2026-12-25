@@ -7,7 +7,7 @@
   <section>
     <div class="container">
       <div class="abot mt-5">
-        <h4 class="abh4">Our Dental equipment</h4>
+        <h1 class="abh4">Our Dental equipment</h1>
         <p class="abP">"With the latest dental technology and advanced equipment, we provide precise, effective, and comfortable care for every patient."</p>
       </div>
       <div class="row">
@@ -40,7 +40,7 @@
         </div>
         <div class="col-md-6">
           <img src="assets/img/vision/cbct.png" alt="" class="equipment-img img-fluid">
-          <img src="assets/img/vision/dental_x_ray.png" alt="" class="equipment-img img-fluid">
+          <img src="assets/img/vision/dental_x_ray.png" alt="" class="equipment-img img-fluid" loading="lazy">
 
 
         </div>
@@ -60,7 +60,7 @@
       <div class="row">
 
       <div class="col-md-6 d-flex justify-content-center align-items-center">
-          <img src="assets/img/vision/laser.png" alt="" class="chair_image img-fluid">
+          <img src="assets/img/vision/laser.png" alt="" class="chair_image img-fluid" loading="lazy">
         </div>
         <div class="col-md-6">
 
@@ -127,7 +127,7 @@
         </div>
         <div class="col-md-6 d-flex justify-content-center align-items-center">
 
-          <img src="assets/img/vision/sterlization.png" alt="" class="equipment-img img-fluid">
+          <img src="assets/img/vision/sterlization.png" alt="" class="equipment-img img-fluid" loading="lazy">
 
         </div>
       </div>
@@ -141,7 +141,7 @@
 
       <div class="col-md-6">
 
-          <img src="assets/img/vision/3d intra.png" alt="" class="equipment-img img-fluid">
+          <img src="assets/img/vision/3d intra.png" alt="" class="equipment-img img-fluid" loading="lazy">
 
         </div>
         <div class="col-md-6">
@@ -190,7 +190,6 @@
 <script src="assets/vendor/aos/aos.js"></script>
 <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 <script src="assets/vendor/php-email-form/validate.js"></script>
 
 <script src="assets/js/main.js"></script>

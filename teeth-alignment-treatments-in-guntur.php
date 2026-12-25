@@ -13,15 +13,15 @@
             <p class="abP">Teeth alignment involves correcting the position of teeth to achieve a straighter, more even smile and improve bite function.</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Achieving Perfect Teeth Alignment in
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Achieving Perfect Teeth Alignment in
 
 
               Guntur
-            </h2>
+            </h1>
             <p class="poetsen_font1">
               Teeth alignment at Vision Dentals in Guntur is a crucial aspect of achieving a well-balanced and functional smile. Properly aligned teeth not only enhance the aesthetic appeal of your smile but also contribute to overall oral health and comfort. Misaligned teeth can lead to various issues, including difficulties with chewing, speaking, and maintaining proper oral hygiene. At our dental hospital, we offer a range of solutions to address misalignment, including traditional braces, clear aligners like Invisalign, and other orthodontic treatments. Our expert team uses advanced diagnostic tools and customized treatment plans to ensure precise adjustments and effective results. By focusing on teeth alignment, we aim to correct bite issues, improve the symmetry of your smile, and enhance your overall dental function. Choosing teeth alignment treatments in Guntur provides you with expert care and cutting-edge technology, helping you achieve a straighter, healthier smile with long-lasting benefits.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -98,7 +98,6 @@
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

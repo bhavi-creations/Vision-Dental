@@ -5,135 +5,131 @@
             <div class="row">
 
                 <div class="col-6 col-md-4 col-lg-2 order-1 order-md-0 order-lg-0">
-                    <h1 class="foot_head">Quicklinks</h1>
+                    <div class="foot_head mb-2">Quicklinks</div>
 
                     <ul>
                         <li class="foot_para">
                             <a href="https://visiondentalguntur.com/" style="color: #fff">Home</a>
                         </li>
                         <li class="foot_para">
-                            <a href="about-us.php" style="color: #fff">About us</a>
+                            <a href="/about-us" style="color: #fff">About us</a>
                         </li>
                         <li class="foot_para">
-                            <a href="reviews-testimonials.php" style="color: #fff">Reviews</a>
+                            <a href="/reviews-testimonials" style="color: #fff">Reviews</a>
                         </li>
                         <li class="foot_para">
-                            <a href="blogs.php" style="color: #fff">Blog</a>
+                            <a href="/blogs" style="color: #fff">Blog</a>
                         </li>
                         <li class="foot_para">
-                            <a href="smile-gallery.php" style="color: #fff">Smile Gallery</a>
+                            <a href="/smile-gallery" style="color: #fff">Smile Gallery</a>
                         </li>
                         <li class="foot_para">
-                            <a href="contact-us-vision-multispeciality-dental-hospital.php" style="color: #fff">Contact Us</a>
+                            <a href="/contact-us-vision-multispeciality-dental-hospital" style="color: #fff">Contact Us</a>
                         </li>
                         <li class="foot_para">
-                            <a href="equipment-in-vision-multispeciality-dental-hospital-in-guntur.php" style="color: #fff">Equipment </a>
+                            <a href="/equipment-in-vision-multispeciality-dental-hospital-in-guntur" style="color: #fff">Equipment </a>
                         </li>
 
                         <li class="foot_para">
                             <a href="https://g.co/kgs/YQpLG4o" target="_blank" style="color: #fff">GMB </a>
                         </li>
-                        <p class="foot_para">
-                            <a href="https://www.dentistlistings.org/" target="_blank" style="color: #fff"> </a>
-                            <!-- <a href='https://www.dentistlistings.org/' style="">Dentist Listings</a>/ -->
-                        </p>
                     </ul>
                 </div>
 
                 <div class="col-6 col-md-4 col-lg-2 order-4  order-md-3  order-lg-1">
-                    <h1 class="foot_head">Treatments</h1>
+                    <div class="foot_head mb-2">Treatments</div>
                     <ul>
                         <li class="foot_para">
-                            <a href="root-canal-treatments-in-guntur.php" style="color: #fff">Root Canal </a>
+                            <a href="/root-canal-treatments-in-guntur" style="color: #fff">Root Canal </a>
                         </li>
                         <li class="foot_para">
-                            <a href="dentalbraces-treatments-in-guntur.php" style="color: #fff"> Teeth Braces </a>
+                            <a href="/dentalbraces-treatments-in-guntur" style="color: #fff"> Teeth Braces </a>
                         </li>
                         <li class="foot_para">
-                            <a href="pediatric-dentist-treatments-in-guntur.php" style="color: #fff">Pediatric Dentist</a>
+                            <a href="/pediatric-dentist-treatments-in-guntur" style="color: #fff">Pediatric Dentist</a>
                         </li>
                         <li class="foot_para">
-                            <a href="paedodontist-doctors-treatments-in-guntur.php" style="color: #fff">Paedodontist Doctors</a>
+                            <a href="/paedodontist-doctors-treatments-in-guntur" style="color: #fff">Paedodontist Doctors</a>
                         </li>
                         <li class="foot_para">
-                            <a href="clear-aligners-treatment-in-guntur.php" style="color: #fff">Clear Aligners</a>
+                            <a href="/clear-aligners-treatment-in-guntur" style="color: #fff">Clear Aligners</a>
                         </li>
                         <li class="foot_para">
-                            <a href="laminate-veneers-treatments-in-guntur.php" style="color: #fff">Laminate Veneers</a>
+                            <a href="/laminate-veneers-treatments-in-guntur" style="color: #fff">Laminate Veneers</a>
                         </li>
                         <li class="foot_para">
-                            <a href="dentalcrown-bridge-treatment-in-guntur.php" style="color: #fff">Crowns & Bridges</a>
+                            <a href="/dentalcrown-bridge-treatment-in-guntur" style="color: #fff">Crowns & Bridges</a>
                         </li>
                         <li class="foot_para">
-                            <a href="dental-implants-treatments-in-guntur.php" style="color: #fff">Dental Implants</a>
+                            <a href="/dental-implants-treatments-in-guntur" style="color: #fff">Dental Implants</a>
                         </li>
                     </ul>
                 </div>
 
                 <div class="col-6 col-md-4 col-lg-2 d-none d-md-block  order-md-4  order-lg-2">
-                    <h1 class="foot_head">Treatments</h1>
+                    <div class="foot_head mb-2">Treatments</div>
                     <ul>
                         <li class="foot_para">
-                            <a href="dentaldentures-treatments-in-guntur.php" style="color: #fff">Dentures Treatment
+                            <a href="/dentaldentures-treatments-in-guntur" style="color: #fff">Dentures Treatment
                             </a>
                         </li>
                         <li class="foot_para">
-                            <a href="invisalignaligners-clearaligners-treatment-in-guntur.php" style="color: #fff"> Invisalign </a>
+                            <a href="/invisalignaligners-clearaligners-treatment-in-guntur" style="color: #fff"> Invisalign </a>
                         </li>
                         <li class="foot_para">
-                            <a href="jaw-pain-correction-treatments-in-guntur.php" style="color: #fff">Jaw Corrective</a>
+                            <a href="/jaw-pain-correction-treatments-in-guntur" style="color: #fff">Jaw Corrective</a>
                         </li>
                         <li class="foot_para">
-                            <a href="laser-gum-treatments-in-guntur.php" style="color: #fff">Laser & Gum</a>
+                            <a href="/laser-gum-treatments-in-guntur" style="color: #fff">Laser & Gum</a>
                         </li>
                         <li class="foot_para">
-                            <a href="smile-designing-treatments-in-guntur.php" style="color: #fff">Smile Designing</a>
+                            <a href="/smile-designing-treatments-in-guntur" style="color: #fff">Smile Designing</a>
                         </li>
                         <li class="foot_para">
-                            <a href="smile-makeover-treatments-in-guntur.php" style="color: #fff">Smile Makeover</a>
+                            <a href="/smile-makeover-treatments-in-guntur" style="color: #fff">Smile Makeover</a>
                         </li>
                         <li class="foot_para">
-                            <a href="teeth-alignment-treatments-in-guntur.php" style="color: #fff">Teeth Alignment</a>
+                            <a href="/teeth-alignment-treatments-in-guntur" style="color: #fff">Teeth Alignment</a>
                         </li>
                         <li class="foot_para">
-                            <a href="wisdom-tooth-removel-treatments-in-guntur.php" style="color: #fff">Tooth Extraction </a>
+                            <a href="/wisdom-tooth-removel-treatments-in-guntur" style="color: #fff">Tooth Extraction </a>
                         </li>
                     </ul>
                 </div>
 
                 <div class="col-6 col-md-4  col-lg-2  order-3  order-md-5  order-lg-3">
-                    <h1 class="foot_head">Treatments</h1>
+                    <div class="foot_head mb-2">Treatments</div>
                     <ul>
                         <li class="foot_para">
-                            <a href="laser-assisted-teeth-cleaning-treatments-in-guntur.php" style="color: #fff">
+                            <a href="/laser-assisted-teeth-cleaning-treatments-in-guntur" style="color: #fff">
                                 Tooth Cleaning
                             </a>
                         </li>
                         <li class="foot_para">
-                            <a href="gum-depigmentation-treatments-in-guntur.php" style="color: #fff">Gum Depigment</a>
+                            <a href="/gum-depigmentation-treatments-in-guntur" style="color: #fff">Gum Depigment</a>
                         </li>
                         <li class="foot_para">
-                            <a href="laser-teeth-whitening-treatments-in-guntur.php" style="color: #fff">
+                            <a href="/laser-teeth-whitening-treatments-in-guntur" style="color: #fff">
                                 Teeth Whitening</a>
                         </li>
                         <li class="foot_para">
-                            <a href="laser-gum-surgeries-treatments-in-guntur.php" style="color: #fff">Laser Gum Surgery</a>
+                            <a href="/laser-gum-surgeries-treatments-in-guntur" style="color: #fff">Laser Gum Surgery</a>
                         </li>
                         <li class="foot_para">
-                            <a href="mouth-ulcers-treatments-in-guntur.php" style="color: #fff">Mouth Ulcers</a>
+                            <a href="/mouth-ulcers-treatments-in-guntur" style="color: #fff">Mouth Ulcers</a>
                         </li>
                         <li class="foot_para">
-                            <a href="precancerous-lesion-in-mouth-treatments-in-guntur.php" style="color: #fff">Precancerous Lesion</a>
+                            <a href="/precancerous-lesion-in-mouth-treatments-in-guntur" style="color: #fff">Precancerous Lesion</a>
                         </li>
                         <li class="foot_para">
-                            <a href="laser-crown-lengthening-treatments-in-guntur.php" style="color: #fff">Laser Crown Lengthening</a>
+                            <a href="/laser-crown-lengthening-treatments-in-guntur" style="color: #fff">Laser Crown Lengthening</a>
                         </li>
                     </ul>
                 </div>
 
 
                 <!-- <div class="col-6 col-md-2 col-lg-2 py-2   order-1 order-md-2 order-lg-1">
-                      <h1 class="foot_head">Services</h1>
+                      <div class="foot_head mb-2">Services</div>
 
                       <ul>
                           <li class="foot_para"><a href="smile" style="color: #fff;">Smile Designing</a></li>
@@ -146,13 +142,19 @@
                   </div> -->
 
                 <div class="col-6 col-md-4 col-lg-2 order-2  order-md-1  order-lg-4">
-                    <h1 class="foot_head">Clinic Hours</h1>
+                    <div class="foot_head mb-2">Clinic Hours</div>
                     <ul>
                         <li class="foot_para">
                             <a href="" style="color: #fff">Monday To Saturday</a>
                         </li>
                         <li class="foot_para" style="list-style-type: none">
-                            <a href="" style="color: #fff"> 09.30 AM 9.00 PM</a>
+                            <a href="" style="color: #fff">9:30 AM to 9:30 PM</a>
+                        </li>
+                        <li class="foot_para">
+                            <a href="" style="color: #fff">Sunday</a>
+                        </li>
+                        <li class="foot_para" style="list-style-type: none">
+                            <a href="" style="color: #fff">9:30 AM to 2:00 PM</a>
                         </li>
 
                         <div class="d-flex social_meadia">
@@ -198,7 +200,7 @@
                 </div>
 
                 <div class="col-12 col-md-4 col-lg-2  d-none  d-md-block  order-md-2  order-lg-5">
-                    <h1 class="foot_head">Contact</h1>
+                    <div class="foot_head mb-2">Contact</div>
                     <p class="foot_para_last">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
@@ -210,7 +212,7 @@
                                 d="M7 0C4.1055 0 1.75 2.37183 1.75 5.28792C1.75 9.43133 6.5065 13.7095 6.70892 13.8892C6.79233 13.9632 6.89617 14 7 14C7.10383 14 7.20767 13.9633 7.29108 13.8898C7.4935 13.7095 12.25 9.43133 12.25 5.28792C12.25 2.37183 9.8945 0 7 0ZM7 8.16667C5.39175 8.16667 4.08333 6.85825 4.08333 5.25C4.08333 3.64175 5.39175 2.33333 7 2.33333C8.60825 2.33333 9.91667 3.64175 9.91667 5.25C9.91667 6.85825 8.60825 8.16667 7 8.16667Z"
                                 fill="white" />
                         </svg>
-                        Ngo’s Colony Main Road, Corner, 5th Line, opposite prudhvi prisitine, Venkata Ramana Colony, Guntur, Andhra Pradesh 522004
+                        Ngo’s Colony Main Road, Corner, 5th Line, opposite Prudhvi Pristine, Venkata Ramana Colony, Guntur, Andhra Pradesh 522004
                     </p>
                     <p class="foot_para_last">
                         <svg
@@ -259,7 +261,7 @@
                 </div>
 
                 <div class="col-12 col-md-2  order-5  d-md-none "  >
-                    <h1 class="foot_head">Contact</h1>
+                    <div class="foot_head mb-2">Contact</div>
                     <p class="foot_para_last">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
@@ -271,7 +273,7 @@
                                 d="M7 0C4.1055 0 1.75 2.37183 1.75 5.28792C1.75 9.43133 6.5065 13.7095 6.70892 13.8892C6.79233 13.9632 6.89617 14 7 14C7.10383 14 7.20767 13.9633 7.29108 13.8898C7.4935 13.7095 12.25 9.43133 12.25 5.28792C12.25 2.37183 9.8945 0 7 0ZM7 8.16667C5.39175 8.16667 4.08333 6.85825 4.08333 5.25C4.08333 3.64175 5.39175 2.33333 7 2.33333C8.60825 2.33333 9.91667 3.64175 9.91667 5.25C9.91667 6.85825 8.60825 8.16667 7 8.16667Z"
                                 fill="white" />
                         </svg>
-                        Ngo’s Colony Main Road, Corner, 5th Line, opposite prudhvi prisitine, Venkata Ramana Colony, Guntur, Andhra Pradesh 522004
+                        Ngo’s Colony Main Road, Corner, 5th Line, opposite Prudhvi Pristine, Venkata Ramana Colony, Guntur, Andhra Pradesh 522004
 
                     </p>
                     <p class="foot_para_last">
@@ -328,7 +330,7 @@
                 <img
                     src="assets/img/vision/footer_base.png"
                     class="img-fluid footer_img_last_base"
-                    alt="" />
+                    alt="" loading="lazy" />
             </div>
         </div>
     </div>
@@ -342,11 +344,11 @@
                     <div class="footer-widget__copyright-info info-direction">
                         <p class="last_text">
                             <a
-                                href="terms.php"
+                                href="/terms"
                                 style="text-decoration: none; color: #ffffff">Terms & conditions
                             </a>
                             <a
-                                href="privacy.php"
+                                href="/privacy"
                                 style="text-decoration: none; color: #ffffff">
                                 Privacy & policy</a>
                         </p>
@@ -369,7 +371,7 @@
                             <img
                                 src="assets/img/bhavi_logo/Bhavi_Branding_Stamp.png"
                                 class="img-fluid brand_image"
-                                alt="bhavi creations stamp logo" />
+                                alt="bhavi creations stamp logo" loading="lazy" />
                         </a>
                     </div>
                 </div>

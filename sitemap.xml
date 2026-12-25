@@ -1,211 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <url>
-        <loc>https://visiondentalguntur.com/</loc>
-        <changefreq>weekly</changefreq>
-        <priority>1.0</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/about-us</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/root-canal-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/wisdom-tooth-removel-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/jaw-pain-correction-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/dentaldentures-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/dentalcrown-bridge-treatment-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/dental-implants-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/invisalignaligners-clearaligners-treatment-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/clear-aligners-treatment-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/dentalbraces-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/laminate-veneers-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/smile-designing-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/laser-assisted-teeth-cleaning-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/gum-depigmentation-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/laser-teeth-whitening-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/laser-gum-surgeries-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/mouth-ulcers-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/precancerous-lesion-in-mouth-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/laser-crown-lengthening-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/pediatric-dentist-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/paedodontist-doctors-treatments-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/guntur-we-treat</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/dental-hospital-in-arundelpet-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/dental-clinic-in-brodipeta-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/dentist-in-old-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/dentist-in-lakshmipuram-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/equipment-in-vision-multispeciality-dental-hospital-in-guntur</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/blogs</loc>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/contact-us-vision-multispeciality-dental-hospital</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/appointment</loc>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- Blog URLs -->
-    <url>
-        <loc>https://visiondentalguntur.com/fullblog?id=123</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/fullblog?id=122</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-
-    <url>
-        <loc>https://visiondentalguntur.com/fullblog?id=121</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-
-    <!-- Continue the same pattern for all published blogs -->
-
+  <url><loc>https://visiondentalguntur.com/</loc></url>
+  <url><loc>https://visiondentalguntur.com/about-us</loc></url>
+  <url><loc>https://visiondentalguntur.com/we_promise</loc></url>
+  <url><loc>https://visiondentalguntur.com/treatment-in-vision-multispeciality-dental-hospital</loc></url>
+  <url><loc>https://visiondentalguntur.com/equipment-in-vision-multispeciality-dental-hospital-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/blogs</loc></url>
+  <url><loc>https://visiondentalguntur.com/reviews-testimonials</loc></url>
+  <url><loc>https://visiondentalguntur.com/smile-gallery</loc></url>
+  <url><loc>https://visiondentalguntur.com/contact-us-vision-multispeciality-dental-hospital</loc></url>
+  <url><loc>https://visiondentalguntur.com/appointment</loc></url>
+  <url><loc>https://visiondentalguntur.com/terms</loc></url>
+  <url><loc>https://visiondentalguntur.com/privacy</loc></url>
+  <url><loc>https://visiondentalguntur.com/guntur-we-treat</loc></url>
+  <url><loc>https://visiondentalguntur.com/dental-hospital-in-arundelpet-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/dental-clinic-in-brodipeta-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/dentist-in-old-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/dentist-in-lakshmipuram-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/root-canal-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/wisdom-tooth-removel-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/jaw-pain-correction-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/dentaldentures-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/dentalcrown-bridge-treatment-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/dental-implants-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/invisalignaligners-clearaligners-treatment-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/clear-aligners-treatment-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/dentalbraces-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/teeth-alignment-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/laminate-veneers-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/smile-designing-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/smile-makeover-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/laser-assisted-teeth-cleaning-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/gum-depigmentation-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/laser-teeth-whitening-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/laser-gum-surgeries-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/laser-gum-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/mouth-ulcers-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/precancerous-lesion-in-mouth-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/laser-crown-lengthening-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/pediatric-dentist-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/paedodontist-doctors-treatments-in-guntur</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=134</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=133</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=132</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=131</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=130</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=129</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=128</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=127</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=126</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=125</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=124</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=123</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=122</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=121</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=120</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=119</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=118</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=116</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=115</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=114</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=111</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=110</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=109</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=108</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=107</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=106</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=105</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=104</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=103</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=98</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=97</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=94</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=93</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=88</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=86</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=85</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=83</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=82</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=81</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=80</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=79</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=78</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=77</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=76</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=75</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=74</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=73</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=72</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=71</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=70</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=69</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=68</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=67</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=66</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=65</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=64</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=63</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=62</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=61</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=60</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=59</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=58</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=57</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=56</loc></url>
+  <url><loc>https://visiondentalguntur.com/fullblog?id=55</loc></url>
 </urlset>

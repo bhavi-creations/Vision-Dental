@@ -25,14 +25,14 @@ include 'header.php';
             <p class="abP">"Dentures are removable appliances designed to replace missing teeth and surrounding tissues, restoring function and aesthetics for individuals with tooth loss."</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Dentures in Guntur
-            </h2>
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Dentures in Guntur
+            </h1>
             <p class="poetsen_font1">
               Dentures treatments at Vision Dentals, a leading dental hospital in Guntur, offer a reliable and effective solution for replacing missing teeth and restoring your smile. Our comprehensive denture services include complete dentures for cases where all teeth are missing, partial dentures to fill gaps between remaining teeth, and advanced implant-supported dentures for a more secure and natural-feeling fit.
               <br><br>
               Dentures not only enhance your ability to eat and speak comfortably but also improve your overall appearance by providing a natural-looking smile. With custom-fit options and modern materials, our denture treatments are designed to ensure maximum comfort and functionality. At Vision Dentals, we are committed to delivering high-quality denture solutions that cater to your unique needs, helping you regain confidence and enjoy a restored quality of life.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -99,7 +99,6 @@ include 'header.php';
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

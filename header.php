@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/seo_head.php'; ?>
 <?php
 $site_base_url = 'https://visiondentalguntur.com';
 $server_request_uri = $_SERVER['REQUEST_URI'] ?? '/';
@@ -51,18 +52,26 @@ if (isset($canonical_override) && !empty($canonical_override)) {
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title><?= htmlspecialchars($page_title) ?></title>
+  <?php if ($seo_now): ?>
+  <title><?= htmlspecialchars($seo_now['title']) ?></title>
+  <meta name="description" content="<?= htmlspecialchars($seo_now['description']) ?>">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="<?= htmlspecialchars($seo_now['title']) ?>">
+  <meta property="og:description" content="<?= htmlspecialchars($seo_now['description']) ?>">
+  <meta property="og:url" content="<?= htmlspecialchars($seo_url) ?>">
+  <meta property="og:image" content="https://visiondentalguntur.com/logo.png">
+  <?php else: ?>
+  <title><?= htmlspecialchars(seo_clean($page_title, 150)) ?></title>
+  <meta name="description" content="<?= htmlspecialchars(seo_clean($page_description, 150)) ?>">
+  <?php endif; ?>
 
   <meta name="google-site-verification" content="H2SztZ2bMfGjPtPTvWlAPlclCAJWgBeVrfyf3ZXvADM" />
-  <meta name="title" content="<?= htmlspecialchars($page_title) ?>">
-  <meta name="description" content="<?= htmlspecialchars($page_description) ?>">
-  <meta name="keywords" content="<?= htmlspecialchars($page_keywords) ?>">
-  <meta name="robots" content="<?= htmlspecialchars($meta_robots) ?>">
+  <meta name="robots" content="<?= $seo_robots ?>">
   <link rel="canonical" href="<?= htmlspecialchars($canonical_url) ?>" />
 
   <!-- Favicons -->
   <link href="assets/img/vision/fav.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/img/vision/fav.png" rel="apple-touch-icon">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -73,12 +82,6 @@ if (isset($canonical_override) && !empty($canonical_override)) {
 
 
 
-      <!-- Dynamic Title -->
-    <title><?= isset($meta_title) ? $meta_title : "Bhavi Creations"; ?></title>
-
-    <!-- Dynamic Meta Description -->
-    <meta name="description"
-        content="<?= isset($meta_description) ? $meta_description : "Default website description"; ?>">
 
   
 
@@ -131,49 +134,10 @@ if (isset($canonical_override) && !empty($canonical_override)) {
 
 
 
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Dentist",
-      "name": "Vision Multispecialty Dental Hospital",
-      "url": "https://visiondentalguntur.com/",
-      "logo": "https://visiondentalguntur.com/logo.png",
-      "description": "Vision Multispecialty Dental Hospital offers expert dental care with advanced treatments in Guntur, Andhra Pradesh.",
-      "telephone": ["+91 93914 57072"],
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ngo’s Colony Main Road, Corner, 5th Line, opposite Prudhvi Prisitine, Venkata Ramana Colony",
-        "addressLocality": "Guntur",
-        "addressRegion": "Andhra Pradesh",
-        "postalCode": "522004",
-        "addressCountry": "India"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 16.2997,
-        "longitude": 80.4573
-      },
-      "medicalSpecialty": [
-        "Dentistry",
-        "Orthodontics",
-        "Cosmetic Dentistry",
-        "Implant Dentistry"
-      ],
-      "openingHours": [
-        "Monday-Saturday 09:30-21:00",
-        "Sunday 09:30-14:00"
-      ],
-      "priceRange": "₹₹",
-      "sameAs": [
-        "https://www.facebook.com/VisionDentalGuntur",
-        "https://www.instagram.com/VisionDentalGuntur",
-        "https://g.co/kgs/YQpLG4o"
-      ]
-    }
-  </script>
 
 
 
+  <?php if ($seo_key === 'index'): ?>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -261,9 +225,63 @@ if (isset($canonical_override) && !empty($canonical_override)) {
       ]
     }
   </script>
+  <?php endif; ?>
 
 
 
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "@id": "https://visiondentalguntur.com/#clinic",
+    "name": "Vision MultiSpeciality Dental Hospital",
+    "url": "https://visiondentalguntur.com/",
+    "logo": "https://visiondentalguntur.com/logo.png",
+    "image": "https://visiondentalguntur.com/logo.png",
+    "telephone": "+91-93914-57072",
+    "email": "visiondentalguntur@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ngo's Colony Main Road, Venkata Ramana Colony 5th Line Corner, opposite Prudhvi Pristine",
+      "addressLocality": "Guntur",
+      "addressRegion": "Andhra Pradesh",
+      "postalCode": "522004",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 16.301631,
+      "longitude": 80.4115084
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:30",
+        "closes": "21:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "09:30",
+        "closes": "14:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.facebook.com/Visiondentalguntur/",
+      "https://www.instagram.com/visiondentalguntur/",
+      "https://www.youtube.com/@Visiondentalguntur"
+    ]
+  }
+  </script>
 
 </head>
 
@@ -300,13 +318,13 @@ if (isset($canonical_override) && !empty($canonical_override)) {
 
 
                 <li class="unique-dropdown-item">
-                  <a href="about-us.php" class="unique-dropdown-link">About us</i></a>
+                  <a href="/about-us" class="unique-dropdown-link">About us</i></a>
 
                 </li>
 
 
                 <li class="unique-dropdown-item">
-                  <a href="we_promise.php" class="unique-dropdown-link">We promise</i></a>
+                  <a href="/we_promise" class="unique-dropdown-link">We promise</i></a>
 
                 </li>
 
@@ -328,7 +346,7 @@ if (isset($canonical_override) && !empty($canonical_override)) {
 
 
           <li class="unique-nav-item " style="--i: 1.1s">
-            <a href="treatment-in-vision-multispeciality-dental-hospital.php" class="unique-nav-link">Treatments<i class="fas fa-caret-down"></i></a>
+            <a href="/treatment-in-vision-multispeciality-dental-hospital" class="unique-nav-link">Treatments<i class="fas fa-caret-down"></i></a>
             <div class="unique-dropdown">
               <ul class="unique-dropdown-list  new_nav_bg navbar_new_section">
 
@@ -338,13 +356,13 @@ if (isset($canonical_override) && !empty($canonical_override)) {
                   <div class="unique-dropdown second-level  nav_div_mrg nav_div_mrg_one">
                     <ul class="unique-dropdown-list inside_nav_drop_down sub_section1 pain_relieft_sub_service">
                       <li class="unique-dropdown-item">
-                        <a href="root-canal-treatments-in-guntur.php" class="unique-dropdown-link">Root Canal Treatment</a>
+                        <a href="/root-canal-treatments-in-guntur" class="unique-dropdown-link">Root Canal Treatment</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="wisdom-tooth-removel-treatments-in-guntur.php" class="unique-dropdown-link"> Wisdom Tooth Removel</a>
+                        <a href="/wisdom-tooth-removel-treatments-in-guntur" class="unique-dropdown-link"> Wisdom Tooth Removel</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="jaw-pain-correction-treatments-in-guntur.php" class="unique-dropdown-link"> Jaw Pain / Correction</a>
+                        <a href="/jaw-pain-correction-treatments-in-guntur" class="unique-dropdown-link"> Jaw Pain / Correction</a>
                       </li>
 
                       <div class="unique-arrow"></div>
@@ -356,13 +374,13 @@ if (isset($canonical_override) && !empty($canonical_override)) {
                   <div class="unique-dropdown second-level  nav_div_mrg nav_div_mrg_two">
                     <ul class="unique-dropdown-list inside_nav_drop_down sub_section1">
                       <li class="unique-dropdown-item">
-                        <a href="dentaldentures-treatments-in-guntur.php" class="unique-dropdown-link">Dentures</a>
+                        <a href="/dentaldentures-treatments-in-guntur" class="unique-dropdown-link">Dentures</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="dentalcrown-bridge-treatment-in-guntur.php" class="unique-dropdown-link">Crowns & Bridges</a>
+                        <a href="/dentalcrown-bridge-treatment-in-guntur" class="unique-dropdown-link">Crowns & Bridges</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="dental-implants-treatments-in-guntur.php" class="unique-dropdown-link">Dental Implants</a>
+                        <a href="/dental-implants-treatments-in-guntur" class="unique-dropdown-link">Dental Implants</a>
                       </li>
 
                       <div class="unique-arrow"></div>
@@ -375,19 +393,19 @@ if (isset($canonical_override) && !empty($canonical_override)) {
                     <ul class="unique-dropdown-list inside_nav_drop_down  sub_section1">
 
                       <li class="unique-dropdown-item">
-                        <a href="invisalignaligners-clearaligners-treatment-in-guntur.php" class="unique-dropdown-link"> Invisalign</a>
+                        <a href="/invisalignaligners-clearaligners-treatment-in-guntur" class="unique-dropdown-link"> Invisalign</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="clear-aligners-treatment-in-guntur.php" class="unique-dropdown-link"> Clear Aligners</a>
+                        <a href="/clear-aligners-treatment-in-guntur" class="unique-dropdown-link"> Clear Aligners</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="dentalbraces-treatments-in-guntur.php" class="unique-dropdown-link">Braces</a>
+                        <a href="/dentalbraces-treatments-in-guntur" class="unique-dropdown-link">Braces</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="laminate-veneers-treatments-in-guntur.php" class="unique-dropdown-link">Laminate Veneers</a>
+                        <a href="/laminate-veneers-treatments-in-guntur" class="unique-dropdown-link">Laminate Veneers</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="smile-designing-treatments-in-guntur.php" class="unique-dropdown-link"> Smile Designing</a>
+                        <a href="/smile-designing-treatments-in-guntur" class="unique-dropdown-link"> Smile Designing</a>
                       </li>
 
                       <div class="unique-arrow"></div>
@@ -400,25 +418,25 @@ if (isset($canonical_override) && !empty($canonical_override)) {
                   <div class="unique-dropdown second-level  nav_div_mrg nav_div_mrg_four">
                     <ul class="unique-dropdown-list inside_nav_drop_down sub_section1  pain_relieft_sub_service">
                       <li class="unique-dropdown-item">
-                        <a href="laser-assisted-teeth-cleaning-treatments-in-guntur.php" class="unique-dropdown-link"> Laser assisted Teeth Cleaning</a>
+                        <a href="/laser-assisted-teeth-cleaning-treatments-in-guntur" class="unique-dropdown-link"> Laser assisted Teeth Cleaning</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="gum-depigmentation-treatments-in-guntur.php" class="unique-dropdown-link"> Gum Depigmentation</a>
+                        <a href="/gum-depigmentation-treatments-in-guntur" class="unique-dropdown-link"> Gum Depigmentation</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="laser-teeth-whitening-treatments-in-guntur.php" class="unique-dropdown-link"> Laser Teeth Whitening</a>
+                        <a href="/laser-teeth-whitening-treatments-in-guntur" class="unique-dropdown-link"> Laser Teeth Whitening</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="laser-gum-surgeries-treatments-in-guntur.php" class="unique-dropdown-link"> Laser Gum Surgeries</a>
+                        <a href="/laser-gum-surgeries-treatments-in-guntur" class="unique-dropdown-link"> Laser Gum Surgeries</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="mouth-ulcers-treatments-in-guntur.php" class="unique-dropdown-link"> Mouth Ulcers</a>
+                        <a href="/mouth-ulcers-treatments-in-guntur" class="unique-dropdown-link"> Mouth Ulcers</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="precancerous-lesion-in-mouth-treatments-in-guntur.php" class="unique-dropdown-link"> Precancerous Lesion in Mouth</a>
+                        <a href="/precancerous-lesion-in-mouth-treatments-in-guntur" class="unique-dropdown-link"> Precancerous Lesion in Mouth</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="laser-crown-lengthening-treatments-in-guntur.php" class="unique-dropdown-link"> Laser Crown Lengthening</a>
+                        <a href="/laser-crown-lengthening-treatments-in-guntur" class="unique-dropdown-link"> Laser Crown Lengthening</a>
                       </li>
 
 
@@ -433,10 +451,10 @@ if (isset($canonical_override) && !empty($canonical_override)) {
                   <div class="unique-dropdown second-level nav_div_mrg nav_div_mrg_five">
                     <ul class="unique-dropdown-list inside_nav_drop_down sub_section1 pain_relieft_sub_service">
                       <li class="unique-dropdown-item">
-                        <a href="pediatric-dentist-treatments-in-guntur.php" class="unique-dropdown-link">Pediatric Dentist</a>
+                        <a href="/pediatric-dentist-treatments-in-guntur" class="unique-dropdown-link">Pediatric Dentist</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="paedodontist-doctors-treatments-in-guntur.php" class="unique-dropdown-link">Paedodontist Doctors</a>
+                        <a href="/paedodontist-doctors-treatments-in-guntur" class="unique-dropdown-link">Paedodontist Doctors</a>
                       </li>
 
 
@@ -471,21 +489,21 @@ if (isset($canonical_override) && !empty($canonical_override)) {
 
 
   <li class="unique-dropdown-item">
-                        <a href="guntur-we-treat.php" class="unique-dropdown-link">  Guntur We Treat</a>
+                        <a href="/guntur-we-treat" class="unique-dropdown-link">  Guntur We Treat</a>
                       </li>
 
 
                       <li class="unique-dropdown-item">
-                        <a href="dental-hospital-in-arundelpet-guntur.php" class="unique-dropdown-link"> Arundalpet</a>
+                        <a href="/dental-hospital-in-arundelpet-guntur" class="unique-dropdown-link"> Arundalpet</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="dental-clinic-in-brodipeta-guntur.php" class="unique-dropdown-link"> Brodipeta </a>
+                        <a href="/dental-clinic-in-brodipeta-guntur" class="unique-dropdown-link"> Brodipeta </a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="dentist-in-old-guntur.php" class="unique-dropdown-link"> Old Guntur</a>
+                        <a href="/dentist-in-old-guntur" class="unique-dropdown-link"> Old Guntur</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="dentist-in-lakshmipuram-guntur.php" class="unique-dropdown-link"> Lakshmipuram</a>
+                        <a href="/dentist-in-lakshmipuram-guntur" class="unique-dropdown-link"> Lakshmipuram</a>
                       </li>
 
                     
@@ -512,13 +530,13 @@ if (isset($canonical_override) && !empty($canonical_override)) {
           </li>
 
 
-          <li><a class="nav-link scrollto" href="equipment-in-vision-multispeciality-dental-hospital-in-guntur.php">Equipment</a></li>
-          <li><a class="nav-link" href="blogs.php">Blogs</a></li>
-          <li><a class="nav-link scrollto" href="reviews-testimonials.php">Reviews</a></li>
-          <li><a class="nav-link scrollto" href="smile-gallery.php">Smile Gallery</a></li>
+          <li><a class="nav-link scrollto" href="/equipment-in-vision-multispeciality-dental-hospital-in-guntur">Equipment</a></li>
+          <li><a class="nav-link" href="/blogs">Blogs</a></li>
+          <li><a class="nav-link scrollto" href="/reviews-testimonials">Reviews</a></li>
+          <li><a class="nav-link scrollto" href="/smile-gallery">Smile Gallery</a></li>
           <!-- <li><a class="nav-link scrollto d-none -d-lg- d-xl-none" href="contact">Contact us</a></li> -->
-          <li><a class="nav-link scrollto d-block d-lg-none d-xl-block" href="contact-us-vision-multispeciality-dental-hospital.php">Contact us</a></li>
-          <li><a class="nav-link scrollto d-block d-lg-none d-xl-block" href="appointment.php">Appointment</a></li>
+          <li><a class="nav-link scrollto d-block d-lg-none d-xl-block" href="/contact-us-vision-multispeciality-dental-hospital">Contact us</a></li>
+          <li><a class="nav-link scrollto d-block d-lg-none d-xl-block" href="/appointment">Appointment</a></li>
 
 
           <li class="call-nav ">
@@ -561,60 +579,6 @@ if (isset($canonical_override) && !empty($canonical_override)) {
     </div>
 
 
-    <?php
-    // Define hospital details dynamically
-    $hospital_name = "Vision Dental Guntur";
-    $hospital_url = "https://visiondentalguntur.com/";
-    $hospital_address = [
-      "streetAddress" => "Ngo’s Colony Main Road, Corner, 5th Line, opposite Prudhvi Prisitine, Venkata Ramana Colony",
-      "addressLocality" => "Guntur",
-      "addressRegion" => "Andhra Pradesh",
-      "postalCode" => "522004",
-      "addressCountry" => "India"
-    ];
-    $hospital_phone = ["+91 93914 57072"];
-    $hospital_logo = "https://visiondentalguntur.com/logo.png";
-    $hospital_description = "Vision Dental Guntur offers expert dental care with advanced treatments in Guntur, Andhra Pradesh.";
-    $hospital_specialties = ["Dentistry", "Orthodontics", "Cosmetic Dentistry", "Implant Dentistry"];
-    $hospital_opening_hours = [
-      "Monday-Saturday" => "09:30-21:00",
-      "Sunday" => "09:30-14:00"
-    ];
-
-    // Convert opening hours to Schema.org format
-    $opening_hours_array = [];
-    foreach ($hospital_opening_hours as $day => $time) {
-      $opening_hours_array[] = "$day $time";
-    }
-
-    // Generate JSON-LD Schema Markup
-    $schema_data = [
-      "@context" => "https://schema.org",
-      "@type" => "Dentist",
-      "name" => $hospital_name,
-      "url" => $hospital_url,
-      "logo" => $hospital_logo,
-      "description" => $hospital_description,
-      "telephone" => $hospital_phone,
-      "address" => [
-        "@type" => "PostalAddress",
-        "streetAddress" => $hospital_address["streetAddress"],
-        "addressLocality" => $hospital_address["addressLocality"],
-        "addressRegion" => $hospital_address["addressRegion"],
-        "postalCode" => $hospital_address["postalCode"],
-        "addressCountry" => $hospital_address["addressCountry"]
-      ],
-      "medicalSpecialty" => $hospital_specialties,
-      "openingHours" => $opening_hours_array,
-      "sameAs" => [
-        "https://www.facebook.com/VisionDentalGuntur",
-        "https://www.instagram.com/VisionDentalGuntur"
-      ],
-    ];
-    ?>
-    <script type="application/ld+json">
-      <?= json_encode($schema_data, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES); ?>
-    </script>
 
 
 

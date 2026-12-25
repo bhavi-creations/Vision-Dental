@@ -20,12 +20,12 @@ include 'header.php';
             <p class="abP">"Revitalize Your Smile with Custom Laminate Veneers."</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Laminate Veneers in Guntur
-            </h2>
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Laminate Veneers in Guntur
+            </h1>
             <p class="poetsen_font1">
               At Vision Dental Hospital, the best hospital in Guntur for Laminate Veneers in Guntur, we offer top-of-the-line laminate veneers to help you achieve a beautiful, natural smile. Located conveniently near you, our hospital provides advanced dental treatments with a focus on quality and patient care. Laminate veneers are thin, custom-made shells designed to cover the front surface of teeth, perfect for addressing issues such as chipped, stained, or misaligned teeth. Our expert team ensures that these veneers not only look natural but are also durable and long-lasting, giving you a seamless and confident smile makeover. At Vision Dental Hospital, we combine cutting-edge technology with personalized care to provide exceptional dental solutions right here in Guntur.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -92,7 +92,6 @@ include 'header.php';
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

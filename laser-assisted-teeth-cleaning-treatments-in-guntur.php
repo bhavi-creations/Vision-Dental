@@ -21,12 +21,12 @@ include 'header.php';
             <p class="abP">Laser tooth cleaning uses focused laser technology to remove plaque, tartar, and bacteria from teeth and gums for a thorough and precise cleaning.</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Laser Teeth Cleaning in Guntur
-            </h2>
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Laser Teeth Cleaning in Guntur
+            </h1>
             <p class="poetsen_font1">
              Laser Teeth Cleaning in Guntur is a modern, effective approach to maintaining oral health through advanced technology. This procedure uses a laser to remove plaque, tartar, and bacteria from the surfaces of your teeth and below the gumline with precision and minimal discomfort. Unlike traditional cleaning methods, laser tooth cleaning targets and eradicates buildup with a focused light beam, which helps reduce bleeding and promotes faster healing. The laser also stimulates the gums, encouraging the regeneration of healthy tissue and improving overall gum health. This minimally invasive technique is particularly beneficial for patients with sensitive teeth or gum issues, offering a more comfortable experience compared to conventional cleaning methods. By opting for laser tooth cleaning in Guntur, you benefit from cutting-edge technology that ensures a thorough, effective clean while enhancing your oral health and contributing to a more comfortable dental care experience.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -101,7 +101,6 @@ include 'header.php';
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

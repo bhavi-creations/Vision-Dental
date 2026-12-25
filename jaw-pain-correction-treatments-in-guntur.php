@@ -21,12 +21,12 @@ include 'header.php';
             <p class="abP">Jaw corrective treatment addresses misalignments and functional issues of the jaw through orthodontics or surgical procedures to improve bite and overall oral health.</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Jaw Pain Treatment in Guntur
-            </h2>
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Jaw Pain Treatment in Guntur
+            </h1>
             <p class="poetsen_font1">
               Jaw Pain Treatment in Guntur are designed to address a variety of issues related to jaw alignment and function. These treatments are essential for individuals experiencing problems such as misaligned jaws, bite issues, or discomfort due to temporomandibular joint (TMJ) disorders. Our expert team provides a range of corrective options tailored to your specific needs, including orthodontic procedures, surgical interventions, and customized dental appliances. Correcting jaw misalignment not only improves the overall function of your bite but also enhances your facial aesthetics and alleviates discomfort. At Vision Dentals, we utilize advanced diagnostic tools and treatment planning techniques to ensure precise and effective results. By addressing jaw issues with professional care, you can achieve better oral health, improved chewing and speaking abilities, and a more balanced and harmonious smile.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -94,7 +94,6 @@ include 'header.php';
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

@@ -174,7 +174,7 @@
                 <p class="lead mb-4 text-muted">
                     If you are searching for a reliable dental hospital in Arundelpet, Vision Multispeciality Dental Hospital offers modern technology, experienced doctors, and a patient-focused approach.
                 </p>
-                <a href="tel:#" class="arundel_btn_call">
+                <a href="tel:+919391457072" class="arundel_btn_call">
                     <i class="fas fa-phone-alt"></i> Call for Consultation
                 </a>
             </div>
@@ -195,7 +195,7 @@
             </div>
 
             <div class="col-md-4">
-                <a href="dental-implants-treatments-in-guntur.php">
+                <a href="/dental-implants-treatments-in-guntur">
                     <div class="arundel_service_card">
                         <span class="arundel_service_icon"><i class="fas fa-tooth"></i></span>
                         <h5 class="fw-bold">Dental Implants</h5>
@@ -204,7 +204,7 @@
                 </a>
             </div>
             <div class="col-md-4">
-                <a href="root-canal-treatments-in-guntur.php">
+                <a href="/root-canal-treatments-in-guntur">
                     <div class="arundel_service_card">
                         <span class="arundel_service_icon"><i class="fas fa-microscope"></i></span>
                         <h5 class="fw-bold">Root Canal (RCT)</h5>
@@ -213,7 +213,7 @@
                 </a>
             </div>
             <div class="col-md-4">
-                <a href="clear-aligners-treatment-in-guntur.php">
+                <a href="/clear-aligners-treatment-in-guntur">
                     <div class="arundel_service_card">
                         <span class="arundel_service_icon"><i class="fas fa-align-center"></i></span>
                         <h5 class="fw-bold">Braces & Aligners</h5>

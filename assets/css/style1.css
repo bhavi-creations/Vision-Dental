@@ -262,7 +262,7 @@ button.makee {
 
 @media (max-width:768px) {
 
-  h4.abh4 {
+  h4.abh4, h1.abh4 {
     text-align: center;
     font-size: 24px;
     color: #6a2d5f;
@@ -272,7 +272,7 @@ button.makee {
 
 @media (min-width:768px) {
 
-  h4.abh4 {
+  h4.abh4, h1.abh4 {
     text-align: center;
     font-size: 40px;
     color: #6a2d5f;

@@ -175,7 +175,7 @@ $stmt->execute();
 
         $mailPatient->setFrom(
             'Visiondentalguntur@gmail.com',
-            'Srinivasa Multispeciality Dental Hospital'
+            'Vision Multispeciality Dental Hospital'
         );
 
         $mailPatient->addAddress($email);
@@ -196,7 +196,7 @@ $stmt->execute();
             </table>
 
             <p>Thank you for choosing<br>
-            <b>Srinivasa Multispeciality Dental Hospital</b>.</p>
+            <b>Vision Multispeciality Dental Hospital</b>.</p>
         ";
 
         $mailPatient->send();

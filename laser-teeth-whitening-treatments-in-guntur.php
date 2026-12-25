@@ -22,12 +22,12 @@ include 'header.php';
             <p class="abP">Laser teeth whitening is a cosmetic treatment that uses laser technology to accelerate the bleaching process and lighten the color of teeth for a brighter smile.</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Laser Teeth Whitening in Guntur
-            </h2>
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Laser Teeth Whitening in Guntur
+            </h1>
             <p class="poetsen_font1">
              Laser Teeth Whitening in Guntur is a highly effective and advanced cosmetic procedure designed to brighten your smile by removing stains and discoloration from your teeth. This treatment utilizes powerful laser technology to accelerate the whitening process, providing dramatic results in a relatively short amount of time. During the procedure, a whitening gel is applied to the teeth, and a laser is used to activate and enhance the gel’s whitening properties. The laser’s precision targets and breaks down stains and discoloration on the tooth enamel, resulting in a significantly whiter and brighter smile. Laser teeth whitening is particularly beneficial for individuals with stubborn stains from coffee, tea, tobacco, or other sources that are resistant to conventional whitening methods. The procedure is minimally invasive and typically involves minimal discomfort, with patients experiencing immediate and noticeable improvements. By choosing laser teeth whitening in Guntur, you benefit from cutting-edge technology and expert care that delivers fast, effective results, enhancing your smile and boosting your confidence.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -106,7 +106,6 @@ include 'header.php';
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

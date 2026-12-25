@@ -37,6 +37,7 @@ include 'header.php';
 
 
 <main>
+  <h1 class="visually-hidden">Dental Blogs and Treatment Guides</h1>
   <!-- Filter Buttons -->
   <div class="container">
     <div class="filter_buttons redirect_section mt-4">
@@ -76,18 +77,19 @@ include 'header.php';
           if ($result->num_rows > 0) {
             while ($row = $result->fetch_assoc()) {
               $image_path = !empty($row['main_image']) ? "admin/uploads/photos/{$row['main_image']}" : "default_image.png";
+              $img_loading = isset($img_loading) ? " loading='lazy'" : ''; // first photo loads at once
               echo "
                                     <div class='grid-item col-sm-12 col-lg-4 mb-5'>
                                         <div class='post-box card_bg_div_box'>
                                             <figure>
-                                                <a href='fullblog.php?id={$row['id']}'>
-                                                    <img src='{$image_path}' alt='Blog Image' class='img-fluid blog_box_image'>
+                                                <a href='/fullblog?id={$row['id']}'>
+                                                    <img src='{$image_path}' alt='Blog Image' class='img-fluid blog_box_image'{$img_loading}>
                                                 </a>
                                             </figure>
                                             <div class='box-content'>
-                                                <h5 class='box-title'><a  class='box-title' href='fullblog.php?id={$row['id']}'>" . htmlspecialchars($row['title']) . "</a></h5>
+                                                <h5 class='box-title'><a  class='box-title' href='/fullblog?id={$row['id']}'>" . htmlspecialchars($row['title']) . "</a></h5>
                                                 <p class='post-desc  mt-5' style='text-align: justify;'>" . substr(strip_tags($row['main_content']), 0, 90) . "...</p>
-                                                <a href='fullblog.php?id={$row['id']}'><button class='blog_main_btn'>Read More..</button></a>
+                                                <a href='/fullblog?id={$row['id']}'><button class='blog_main_btn'>Read More..</button></a>
                                             </div>
                                         </div>
                                     </div>";
@@ -113,7 +115,6 @@ include 'header.php';
 <script src="assets/vendor/aos/aos.js"></script>
 <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 <script src="assets/vendor/php-email-form/validate.js"></script>
 
 <!-- Template Main JS File -->

@@ -21,12 +21,12 @@ include 'header.php';
             <p class="abP">"Achieve a discreet and effective teeth straightening with our advanced clear aligners treatment."</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Clear Aligners in Guntur
-            </h2>
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Clear Aligners in Guntur
+            </h1>
             <p class="poetsen_font1">
               Experience a discreet smile transformation with our custom-made clear aligners, offering comfort and convenience for your orthodontic journey at Vision Multispecialty Dental Hospital, the best dental hospital in Guntur. If you’re looking for a dental hospital near me with the best braces for teeth alignment treatment, our clear aligners are the ideal choice for achieving your perfect smile.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -95,7 +95,6 @@ include 'header.php';
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>

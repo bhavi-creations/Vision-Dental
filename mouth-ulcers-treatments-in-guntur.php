@@ -21,12 +21,12 @@ include 'header.php';
             <p class="abP">Mouth Ulcer Treatment in Guntur are painful, shallow sores that develop on the mucous membranes inside the mouth, often causing discomfort and difficulty eating or speaking.</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
-            <h2 class="dr_welcome_text1 mt-4 mb-4">Mouth Ulcer Treatment in Guntur
-            </h2>
+            <h1 class="dr_welcome_text1 mt-4 mb-4">Mouth Ulcer Treatment in Guntur
+            </h1>
             <p class="poetsen_font1">
               Mouth ulcers, also known as canker sores, are painful lesions that appear on the soft tissues inside the mouth, such as the inner cheeks, gums, or tongue. At Vision Dentals in Guntur, we understand that these ulcers can cause significant discomfort and affect your ability to eat, speak, and maintain good oral hygiene. Mouth ulcers can be triggered by various factors, including stress, hormonal changes, nutritional deficiencies, certain foods, or underlying medical conditions. Our expert team provides comprehensive care to diagnose the underlying cause of your mouth ulcers and offers effective treatment options to alleviate symptoms and promote healing. Treatment may include topical medications to reduce pain and inflammation, dietary recommendations, and addressing any nutritional deficiencies. By seeking treatment for mouth ulcers at our dental hospital in Guntur, you benefit from personalized care that helps manage discomfort, accelerate healing, and improve your overall oral health and quality of life.
             </p>
-            <a href="appointment.php"> <button class="appont">Book Appointment</button></a>
+            <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
           </div>
 
@@ -101,7 +101,6 @@ include 'header.php';
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>
