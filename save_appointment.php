@@ -129,7 +129,7 @@ $stmt->execute();
         $mailDoctor->Host       = 'smtp.gmail.com';
         $mailDoctor->SMTPAuth   = true;
         $mailDoctor->Username   = 'Visiondentalguntur@gmail.com';
-        $mailDoctor->Password   = 'tyrwfvurugoylwie';
+        // $mailDoctor->Password   = 'tyrwfvurugoylwie';
         $mailDoctor->SMTPSecure = 'tls';
         $mailDoctor->Port       = 587;
 
@@ -169,7 +169,7 @@ $stmt->execute();
         $mailPatient->Host       = 'smtp.gmail.com';
         $mailPatient->SMTPAuth   = true;
         $mailPatient->Username   = 'Visiondentalguntur@gmail.com';
-        $mailPatient->Password   = 'tyrwfvurugoylwie';
+        // $mailPatient->Password   = 'tyrwfvurugoylwie';
         $mailPatient->SMTPSecure = 'tls';
         $mailPatient->Port       = 587;
 
