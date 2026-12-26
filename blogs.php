@@ -83,7 +83,7 @@ include 'header.php';
                                         <div class='post-box card_bg_div_box'>
                                             <figure>
                                                 <a href='/fullblog?id={$row['id']}'>
-                                                    <img src='{$image_path}' alt='Blog Image' class='img-fluid blog_box_image'{$img_loading}>
+                                                    <img src='{$image_path}' alt='" . htmlspecialchars($row['title'], ENT_QUOTES) . "' class='img-fluid blog_box_image'{$img_loading}>
                                                 </a>
                                             </figure>
                                             <div class='box-content'>

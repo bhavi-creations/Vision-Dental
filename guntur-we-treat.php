@@ -131,95 +131,7 @@ if (isset($canonical_override) && !empty($canonical_override)) {
 
 
 
-  <?php if ($seo_key === 'index'): ?>
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [{
-          "@type": "Question",
-          "name": "Who is the best dentist in Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "At Vision Multispeciality Dental Hospital, Dr. Abhilash and Dr. Lathasree are among the most trusted and experienced dentists in Guntur, offering top-quality dental care with a focus on patient comfort and precision."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which is the best dental hospital in Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Vision Dental Guntur is one of the best dental hospitals in Guntur, known for advanced treatments, experienced dentists, and patient-friendly services across all age groups."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What treatments are offered at Vision Dental Hospital?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We provide comprehensive dental care including root canal treatment, clear aligners, pediatric dentistry, braces, implants, teeth whitening, and smile designing."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why should I choose Vision Dental Hospital in Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Patients choose us for our advanced dental technology, skilled dentists, hygienic environment, and commitment to pain-free, affordable treatments."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Vision Dental Guntur open on weekends?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, our dental clinic is open on Saturdays and available for appointments on Sundays with prior booking for emergency and scheduled cases."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the cost of root canal treatment in Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Root canal treatment at our clinic is affordable and varies based on the case. Visit our root canal treatment page for more information or book a consultation."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you offer invisible aligners or braces in Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, we offer both metal braces and clear aligners like Invisalign to help patients achieve a confident smile with modern, discreet solutions."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are there pediatric dental specialists at Vision Dental?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. Our pediatric dentistry team provides gentle, effective dental care tailored for children, ensuring comfort and long-term dental health."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are patients saying about Vision Dental Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Our patients consistently call us the best dental clinic in Guntur for our compassionate staff, painless treatment approach, and excellent results."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I book an appointment at Vision Dental Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can easily book an appointment online or call us directly during clinic hours. Walk-ins are also welcome for general check-ups."
-          }
-        }
-      ]
-    }
-  </script>
-  <?php endif; ?>
+  
 
 
 
@@ -291,7 +203,7 @@ if (isset($canonical_override) && !empty($canonical_override)) {
     <div class="container d-flex align-items-center onlypad  ">
       <div class="logo-text-container d-flex align-items-center" style="z-index: 999;">
         <a href="https://visiondentalguntur.com/">
-          <img src="assets/img/vision/large_icon.png" class="img-fluid nav_logo_image " alt="">
+          <img alt="Vision MultiSpeciality Dental Hospital logo" src="assets/img/vision/large_icon.png" class="img-fluid nav_logo_image ">
         </a>
       </div>
 
@@ -353,7 +265,10 @@ if (isset($canonical_override) && !empty($canonical_override)) {
                         <a href="/root-canal-treatments-in-guntur" class="unique-dropdown-link">Root Canal Treatment</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="/wisdom-tooth-removel-treatments-in-guntur" class="unique-dropdown-link"> Wisdom Tooth Removel</a>
+                        <a href="/teeth-fillings-in-guntur" class="unique-dropdown-link">Teeth Fillings</a>
+                      </li>
+                      <li class="unique-dropdown-item">
+                        <a href="/wisdom-tooth-removel-treatments-in-guntur" class="unique-dropdown-link"> Wisdom Tooth Removal</a>
                       </li>
                       <li class="unique-dropdown-item">
                         <a href="/jaw-pain-correction-treatments-in-guntur" class="unique-dropdown-link"> Jaw Pain / Correction</a>
@@ -488,7 +403,7 @@ if (isset($canonical_override) && !empty($canonical_override)) {
 
 
                       <li class="unique-dropdown-item">
-                        <a href="/dental-hospital-in-arundelpet-guntur" class="unique-dropdown-link"> Arundalpet</a>
+                        <a href="/dental-hospital-in-arundelpet-guntur" class="unique-dropdown-link"> Arundelpet</a>
                       </li>
                       <li class="unique-dropdown-item">
                         <a href="/dental-clinic-in-brodipeta-guntur" class="unique-dropdown-link"> Brodipeta </a>
@@ -701,6 +616,7 @@ if (isset($canonical_override) && !empty($canonical_override)) {
 
 
   </header>
+
 
 
 <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"> -->
@@ -1030,13 +946,13 @@ if (isset($canonical_override) && !empty($canonical_override)) {
       <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-grid-3x3"></i><h3>Full Mouth Rehabilitation</h3><p>Complete restoration of form and function.</p></div></div>
       <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-arrows-collapse"></i><h3>Invisalign & Clear Aligners</h3><p>Straighten teeth without metal braces.</p></div></div>
       <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-stars"></i><h3>Smile Designing</h3><p>Custom smile makeovers, planned digitally.</p></div></div>
-      <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-activity"></i><h3>Root Canal Treatment</h3><p>Pain-free, precise endodontic care.</p></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-activity"></i><h3>Root Canal Treatment</h3><p>Careful care to save your tooth.</p></div></div>
       <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-scissors"></i><h3>Wisdom Tooth Removal</h3><p>Safe, guided extraction procedures.</p></div></div>
       <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-lightning-charge"></i><h3>Laser Dentistry</h3><p>Minimally invasive, faster healing.</p></div></div>
       <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-gem"></i><h3>Cosmetic Dentistry</h3><p>Aesthetic solutions for a confident smile.</p></div></div>
-      <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-shield-check"></i><h3>Dental Veneers</h3><p>Thin shells for a flawless smile line.</p></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-shield-check"></i><h3>Dental Veneers</h3><p>Thin covers for the front teeth.</p></div></div>
       <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-diamond"></i><h3>Zirconia Crowns</h3><p>Strong, tooth-coloured crowns.</p></div></div>
-      <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-brightness-high"></i><h3>Teeth Whitening</h3><p>Safe, visible brightening in one visit.</p></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-brightness-high"></i><h3>Teeth Whitening</h3><p>Lightens stained teeth.</p></div></div>
       <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-emoji-smile"></i><h3>Children's Dentistry</h3><p>Gentle, child-friendly dental care.</p></div></div>
       <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-heart-pulse"></i><h3>Gum Disease Treatment</h3><p>Restoring healthy gums and support.</p></div></div>
       <div class="col-6 col-md-4 col-lg-3"><div class="svc-card"><i class="bi bi-camera"></i><h3>Digital Smile Design</h3><p>Preview your new smile before treatment.</p></div></div>
@@ -1108,7 +1024,7 @@ if (isset($canonical_override) && !empty($canonical_override)) {
   <div class="container">
     <p class="eyebrow" style="color:#a9c6ea;justify-content:center;">Book Your Consultation</p>
     <p class="eyebrow" style="display:none;"></p>
-    <h2 class="mt-2 mb-3">Searching for the best dental hospital in Guntur?</h2>
+    <h2 class="mt-2 mb-3">Looking for a dental hospital in Guntur?</h2>
     <a href="tel:+9193914 57072" class="btn btn-success"><i class="bi bi-telephone-fill me-2"></i>Schedule Your Consultation</a>
     <p class="keyword-line">Dental implants in Guntur · Invisalign treatment · Smile designing · Root canal treatment · Laser dentistry — ethical, evidence-based, patient-centred care for individuals and families across Guntur.</p>
   </div>
@@ -1139,9 +1055,15 @@ if (isset($canonical_override) && !empty($canonical_override)) {
   </div>
 </footer> -->
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<?php include('./footer.php'); ?>
+
+<!-- Vendor JS Files -->
+<script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="assets/vendor/php-email-form/validate.js"></script>
+<script src="assets/js/main.js"></script>
+
 </body>
 </html>
-
-
-

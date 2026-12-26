@@ -76,6 +76,7 @@ foreach ($blog_parts as $part) {
     $$part = preg_replace($empty_h1, '<p><br></p>', (string) $$part);
     $$part = preg_replace('/<(\/?)h1\b/i', '<${1}h2', $$part);
 }
+
 $page_title = !empty($title) ? $title : 'Dental Blog | Vision Dental Hospital';
 $page_description = !empty($main_content) ? $main_content : 'Read this dental care article from Vision Dental Hospital in Guntur.';
 $page_keywords = !empty($service) ? htmlspecialchars($service) . ', dental care, Vision Dental Hospital' : 'dental care article, Vision Dental Hospital, dental treatments';
@@ -227,7 +228,7 @@ include 'header.php';
                                 <div class='custom-card background_sidebar text-center' 
                                     style='width:100%; max-width:400px; height:350px; display:flex; flex-direction:column; justify-content:flex-start; align-items:center; padding:10px; border-radius:8px; box-shadow:0px 2px 10px rgba(0,0,0,0.1);'>
                                     <div style='flex:1; display:flex; align-items:center; justify-content:center; width:100%; overflow:hidden;'>
-                                        <img src='{$sidebar_image_path}' class='img-fluid' style='width:100%; height:100%; object-fit:cover;' alt='Blog Image' loading='lazy'>
+                                        <img src='{$sidebar_image_path}' class='img-fluid' style='width:100%; height:100%; object-fit:cover;' alt='" . htmlspecialchars($row['title'], ENT_QUOTES) . "' loading='lazy'>
                                     </div>
                                     <a href='/fullblog?id={$row['id']}'>
                                         <p class='blog-card-text mt-2'>{$title_short}</p>
@@ -253,6 +254,7 @@ include 'header.php';
         </div>
     </div>
 </main>
+
 <?php include('./footer.php'); ?>
 
 <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
@@ -261,6 +263,7 @@ include 'header.php';
 <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
 <script src="assets/vendor/php-email-form/validate.js"></script>
 <script src="assets/js/main.js"></script>
+
 
 
 <!-- LANGUAGE SWITCH SCRIPT -->

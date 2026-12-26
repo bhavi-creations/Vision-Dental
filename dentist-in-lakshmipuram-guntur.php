@@ -146,96 +146,41 @@
     }
 </style>
 
-<section class="vision_hospital_section">
-    <div class="container">
-        <div class="row align-items-center mb-5">
-            <div class="col-lg-6">
-                <span class="vision_badge"><i class="fas fa-map-marker-alt me-2"></i> Lakshmipuram, Guntur</span>
-                <h1 class="vision_main_title">Trusted <span>Dental Care</span> Nearby You</h1>
-                <p class="lead text-muted mb-4">
-                    Vision Multispeciality Dental Hospital is your local destination for comprehensive dental care. Our experienced professionals provide personalised treatment with modern technology.
-                </p>
-                <div class="d-flex flex-wrap gap-3">
-                    <a href="tel:+919391457072" class="vision_cta_btn"><i class="fas fa-phone-alt me-2"></i> Call Now to Book</a>
-                </div>
-            </div>
-            <div class="col-lg-6 mt-5 mt-lg-0">
-                <div class="vision_img_container text-center">
-                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&q=80" alt="Vision Dental Hospital">
-                    <div class="vision_experience_tag">
-                        Modern Tech <br> & Safety First
-                    </div>
-                </div>
-            </div>
-        </div>
+<section class="vision_hospital_section"><div class="container">
+<div class="row align-items-center mb-5"><div class="col-lg-6"><span class="vision_badge"><i class="fas fa-map-marker-alt me-2"></i> Near Lakshmipuram, Guntur</span>
+<h1 class="vision_main_title">Dental Care for <span>Lakshmipuram Patients</span>, Guntur</h1>
+<p class="lead text-muted mb-4">Are you thinking about braces, aligners or a dental implant? These treatments need more than one visit, so a clinic that is easy to reach helps. Vision MultiSpeciality Dental Hospital is about 3 km by road from Lakshmipuram, in Ngo's Colony.</p>
+<a href="tel:+919391457072" class="vision_cta_btn"><i class="fas fa-phone-alt me-2"></i> Call 93914 57072</a></div>
+<div class="col-lg-6 mt-5 mt-lg-0"><div class="vision_img_container text-center"><img src="/assets/img/vision/dental_x_ray.png" alt="3D scan of the teeth and jaw, used to plan dental treatment"></div></div></div>
+<div class="row g-4 mt-5"><div class="col-12 text-center mb-4"><h2 class="fw-bold">Treatments to Plan Ahead</h2><p class="text-muted">Start with a check-up and choose with your dentist.</p></div>
+<div class="col-md-4"><a href="/clear-aligners-treatment-in-guntur"><div class="vision_service_card"><div class="vision_icon_box"><i class="fas fa-smile"></i></div><h3 class="h4 text-dark">Braces and Clear Aligners</h3><p class="text-muted small">For crooked teeth, gaps or a bite problem in teenagers and adults.</p></div></a></div>
+<div class="col-md-4"><a href="/dental-implants-treatments-in-guntur"><div class="vision_service_card"><div class="vision_icon_box"><i class="fas fa-tooth"></i></div><h3 class="h4 text-dark">Dental Implants</h3><p class="text-muted small">To replace one or more missing teeth, when the gums and jawbone are healthy enough.</p></div></a></div>
+<div class="col-md-4"><a href="/smile-designing-treatments-in-guntur"><div class="vision_service_card"><div class="vision_icon_box"><i class="fas fa-magic"></i></div><h3 class="h4 text-dark">Smile Designing and Veneers</h3><p class="text-muted small">For stained, chipped or uneven front teeth, planned to suit your face.</p></div></a></div></div>
+<div class="vision_why_choose"><div class="row align-items-center"><div class="col-lg-6"><h2 class="mb-4">Your First Visit</h2>
+<div class="vision_list_item"><i class="fas fa-check-circle"></i><span>Tell the dentist what you want to change.</span></div>
+<div class="vision_list_item"><i class="fas fa-check-circle"></i><span>Your teeth and gums are checked, with an X-ray or scan if needed.</span></div>
+<div class="vision_list_item"><i class="fas fa-check-circle"></i><span>You hear which treatments suit you and which do not.</span></div>
+<div class="vision_list_item"><i class="fas fa-check-circle"></i><span>Ask how many visits you will need before you decide.</span></div></div>
+<div class="col-lg-6 mt-4 mt-lg-0"><div class="p-4 border rounded-4"><h2 class="h4">Directions from Lakshmipuram</h2>
+<p class="mb-2"><strong>Start:</strong> Take Lakshmipuram Main Road.</p>
+<p class="mb-2"><strong>Turn:</strong> Turn towards Ngo's Colony. The full trip is about 3 km.</p>
+<p class="mb-2"><strong>Arrive:</strong> The clinic is at Venkata Ramana Colony 5th Line Corner, on Ngo's Colony Main Road, opposite Prudhvi Pristine.</p>
+<a href="https://www.google.com/maps/dir/?api=1&destination=Vision+MultiSpeciality+Dental+Hospital+Guntur&destination_place_id=ChIJOzIu5-h1SjoR3gJSewRSTsI" target="_blank" rel="noopener" class="vision_cta_btn mt-2">Open Google Maps</a></div></div></div></div>
+<div class="row g-4 mt-5"><div class="col-12 text-center mb-4"><h2 class="fw-bold">Common Questions</h2></div>
+<div class="col-md-4"><div class="vision_service_card"><h3 class="h5">How often do I visit for braces or aligners?</h3><p class="text-muted small">Braces are usually checked every few weeks. Aligner checks can be further apart. Your dentist will tell you the timing for your treatment.</p></div></div>
+<div class="col-md-4"><div class="vision_service_card"><h3 class="h5">I lost a tooth years ago. Can I still get an implant?</h3><p class="text-muted small">Often yes, but the jawbone can become thin after a tooth is lost. An X-ray or CBCT scan shows whether there is enough bone.</p></div></div>
+<div class="col-md-4"><div class="vision_service_card"><h3 class="h5">Are you open on Sunday?</h3><p class="text-muted small">Yes, from 9:30 AM to 2:00 PM. From Monday to Saturday we are open from 9:30 AM to 9:30 PM.</p></div></div></div>
+<div class="mt-5 text-center"><iframe title="Map of Vision MultiSpeciality Dental Hospital, Guntur" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3829.416759153765!2d80.40892811086457!3d16.30163613310894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a75e8e72e323b%3A0xc24e52047b5202de!2sVision%20MultiSpeciality%20Dental%20Hospital!5e0!3m2!1sen!2sin!4v1753944933567!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></section>
 
-        <div class="row g-4 mt-5">
-            <div class="col-12 text-center mb-4">
-                <h2 class="fw-bold">Our Dental Services</h2>
-                <div class="mx-auto" style="width: 80px; height: 4px; background: var(--vision-blue); border-radius: 2px;"></div>
-            </div>
+<?php include('./footer.php'); ?>
 
-            <div class="col-md-4">
-                <div class="vision_service_card">
-                    <div class="vision_icon_box"><i class="fas fa-notes-medical"></i></div>
-                    <h4>Routine Checkups</h4>
-                    <p class="text-muted small">Regular exams help detect early signs of decay or gum disease before they become serious.</p>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="vision_service_card">
-                    <div class="vision_icon_box"><i class="fas fa-tooth"></i></div>
-                    <h4>Root Canal (RCT)</h4>
-                    <p class="text-muted small">Gentle root canal treatment to save your natural tooth from persistent pain or sensitivity.</p>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="vision_service_card">
-                    <div class="vision_icon_box"><i class="fas fa-smile"></i></div>
-                    <h4>Dental Implants</h4>
-                    <p class="text-muted small">Designed to restore both function and aesthetics, giving you back your confidence.</p>
-                </div>
-            </div>
-        </div>
+<!-- Vendor JS Files -->
+<script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="assets/vendor/php-email-form/validate.js"></script>
+<script src="assets/js/main.js"></script>
 
-        <div class="vision_why_choose">
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <h2 class="mb-4">Why Lakshmipuram Residents <br><span style="color: #ffffff">Choose Us?</span></h2>
-                    <div class="vision_list_item">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Skilled and friendly dentists with years of experience</span>
-                    </div>
-                    <div class="vision_list_item">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Advanced dental technology and digital diagnostics</span>
-                    </div>
-                    <div class="vision_list_item">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Clear explanations of treatment options and costs</span>
-                    </div>
-                    <div class="vision_list_item">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Clean, safe, and hygienic environment</span>
-                    </div>
-                </div>
-                <div class="col-lg-6 mt-4 mt-lg-0 text-center">
-                    <div class="p-4 border  rounded-4">
-                        <i class="fas fa-clinic-medical fa-3x mb-3 text-warning"></i>
-                        <h4>Easy Access</h4>
-                        <p class="small opacity-75">Close to Lakshmipuram main road. Easy access from major residential areas by car, bike, or auto-rickshaw.</p>
-                        <hr class="border-secondary">
-                        <p class="mb-0 fw-bold">Open for Appointments Today!</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<div class="text-center mt-5">
-    <!-- <p class="mb-0 fw-bold">Is it an emergency? We treat severe pain and urgent issues.</p>
-            <p class="text-muted small">Your healthy smile begins with expert care — Vision Multispeciality Dental Hospital.</p> -->
-    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3829.416759153765!2d80.40892811086457!3d16.30163613310894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a75e8e72e323b%3A0xc24e52047b5202de!2sVision%20MultiSpeciality%20Dental%20Hospital%20Guntur%20%7C%20Best%20Dentist%20in%20Guntur%20%7C%20Best%20Dental%20Hospital%20in%20Guntur!5e0!3m2!1sen!2sin!4v1753944933567!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-
-</div>
+</body>
+</html>

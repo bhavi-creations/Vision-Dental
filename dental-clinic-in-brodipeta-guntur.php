@@ -415,7 +415,6 @@
   }
 </style>
 
-
   <!-- HERO -->
   <section class="hero-section">
     <div class="container position-relative" style="z-index:1">
@@ -451,8 +450,8 @@
             </div>
             <div class="col-6">
               <div class="stat-card">
-                <div class="stat-num">100%</div>
-                <div class="stat-label">Safe & Hygienic</div>
+                <div class="stat-num">5</div>
+                <div class="stat-label">Steps of Sterilization</div>
               </div>
             </div>
           </div>
@@ -474,7 +473,7 @@
           <div class="why-card">
             <div class="why-icon"><i class="bi bi-award-fill"></i></div>
             <h6>Experienced Specialists</h6>
-            <p>Highly qualified dental doctors across all specialities ensuring world-class care for every patient.</p>
+            <p>Highly qualified dental doctors across all specialities for patients of every age.</p>
           </div>
         </div>
         <div class="col-sm-6 col-lg-4">
@@ -501,8 +500,8 @@
         <div class="col-sm-6 col-lg-4">
           <div class="why-card">
             <div class="why-icon"><i class="bi bi-receipt-cutoff"></i></div>
-            <h6>Transparent Pricing</h6>
-            <p>No hidden costs. We explain your complete treatment plan and costs upfront before any procedure begins.</p>
+            <h6>Clear Treatment Plan</h6>
+            <p>We explain your complete treatment plan before any procedure begins.</p>
           </div>
         </div>
         <div class="col-sm-6 col-lg-4">
@@ -541,7 +540,7 @@
               <div class="treatment-num">01</div>
               <div>
                 <h6>Dental Implants</h6>
-                <p>Permanent, natural-looking solutions for missing teeth that restore your smile and confidence.</p>
+                <p>Fixed, natural-looking replacements for missing teeth that restore your smile and confidence.</p>
               </div>
             </div>
           </a>
@@ -552,7 +551,7 @@
               <div class="treatment-num">02</div>
               <div>
                 <h6>Root Canal Treatment</h6>
-                <p>Painless RCT using modern techniques to save your natural tooth and eliminate severe pain.</p>
+                <p>Root canal treatment to remove the infection and save your natural tooth.</p>
               </div>
             </div>
           </a>
@@ -667,9 +666,9 @@
               </div>
             </div>
             <div class="accordion-item">
-              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">Do you offer transparent pricing before treatment?</button></h2>
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">Will you explain the treatment before you start?</button></h2>
               <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#dentalFAQ">
-                <div class="accordion-body">Absolutely. Before starting any procedure, we clearly explain your full treatment plan, estimated cost, duration, and available options — so you can make informed decisions with no surprises.</div>
+                <div class="accordion-body">Absolutely. Before starting any procedure, we clearly explain your treatment plan, the time it takes and your options.</div>
               </div>
             </div>
           </div>
@@ -690,6 +689,16 @@
       <p class="mt-4" style="color:rgba(0, 0, 0, 0.6);font-size:.85rem;">📍 Serving Brodipet, Arundelpet, Old Guntur & surrounding areas</p>
     </div>
   </section>
+
+<?php include('./footer.php'); ?>
+
+<!-- Vendor JS Files -->
+<script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="assets/vendor/php-email-form/validate.js"></script>
+<script src="assets/js/main.js"></script>
 
 </body>
 </html>

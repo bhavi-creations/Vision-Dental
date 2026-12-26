@@ -1,3 +1,4 @@
+<?php include __DIR__ . '/page_faqs.php'; ?>
 <!-- ======= Footer ======= -->
 <footer id="footer" class="bg_color_footer">
     <div class="footer-top">
@@ -445,7 +446,7 @@
 
 <a href="tel:+919391457072" style="color: #fff;" class="call_link " 
     target="_blank" >
-    <img src="./assets/img/phone-call.png" alt="" style="width:50px;  height:50px;" ;>
+    <img alt="Call Vision MultiSpeciality Dental Hospital" src="./assets/img/phone-call.png" style="width:50px;  height:50px;" ;>
 </a>
 
 

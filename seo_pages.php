@@ -69,6 +69,10 @@ return [
         'title' => 'Dentist near Lakshmipuram, Guntur | Vision Dental',
         'description' => 'Dental care for Lakshmipuram patients at Vision MultiSpeciality Dental Hospital, Venkata Ramana Colony, Guntur. Call 93914 57072.',
     ],
+    'teeth-fillings-in-guntur' => [
+        'title' => 'Teeth Fillings in Guntur | Vision Dental',
+        'description' => 'Tooth cavity or sensitivity? Know when a filling is needed, how it is done and how to care for it at Vision Dental, Guntur. Call 93914 57072.',
+    ],
     'root-canal-treatments-in-guntur' => [
         'title' => 'Root Canal Treatment in Guntur | Vision Dental',
         'description' => 'Tooth pain or infection? Learn when a root canal is needed, the steps and aftercare at Vision Dental, Guntur. Call 93914 57072.',

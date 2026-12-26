@@ -62,7 +62,7 @@
   <div class="container first_section">
     <div class="row ">
       <div class="col-md-6 first_banner_col">
-        <img src="assets/img/vision/large_icon.png" class="img-fluid banner_image_logo  d-none d-lg-block" alt="">
+        <img alt="Vision MultiSpeciality Dental Hospital logo" src="assets/img/vision/large_icon.png" class="img-fluid banner_image_logo  d-none d-lg-block">
         <h1 class="banner_head">A smile is a curve <br>
           that sets <br>
           everything straight</h1>
@@ -92,11 +92,11 @@
   <div class="container first_section">
     <div class="row ">
       <div class="col-md-6 first_banner_col">
-        <img src="assets/img/vision/large_icon.png" class="img-fluid banner_image_logo  d-none d-lg-block" alt="">
+        <img alt="Vision MultiSpeciality Dental Hospital logo" src="assets/img/vision/large_icon.png" class="img-fluid banner_image_logo  d-none d-lg-block">
         <h1 class="banner_head">Dental Hospital in Guntur <br>
           Vision Multispeciality <br>
           Dental Hospital</h1>
-        <p class="banner_para">Looking for the best dental clinic in Guntur? Vision Dental provides expert care with advanced technology. We are a leading dental hospital in Guntur specializing in painless root canals, dental implants, and braces. Our specialist team ensures a patient-first approach for all your dental needs. Visit us in Guntur for a healthy, confident smile today.</p>
+        <p class="banner_para">Looking for a dental hospital in Guntur? Vision MultiSpeciality Dental Hospital is in Ngo's Colony and is open every day. We treat children and adults with root canals, dental implants, braces and other dental care. Our specialist team ensures a patient-first approach for all your dental needs. Visit us in Guntur for a healthy, confident smile today.</p>
 
         <div class="d-flex">
           <button class="banner_contact_us"><a href="/contact-us-vision-multispeciality-dental-hospital" style="color:#fff">Contact us</a> </button>
@@ -145,7 +145,7 @@
 
         <text class="teeth_first_para_card" x="50%" y="45%" text-anchor="middle" fill="#333" dy=".3em"><a href="/appointment"> Vision Multispeciality Dental </a> </text>
 
-        <text class="teeth_sub_heading" x="50%" y="60%" text-anchor="middle" fill="#333" dy=".3em"><a href="/appointment"> Make a appointment </a></text>
+        <text class="teeth_sub_heading" x="50%" y="60%" text-anchor="middle" fill="#333" dy=".3em"><a href="/appointment"> Make an appointment </a></text>
 
         <defs>
           <filter id="filter0_d_122_1295" x="0.400002" y="0.982377" width="430.2" height="430.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
@@ -256,7 +256,7 @@
   <div class="container">
     <div class="row">
       <div class="col-md-6 d-flex justify-content-center index_img_section ">
-        <img src="assets/img/about/a11.png" class="img-fluid" alt="" loading="lazy" decoding="async">
+        <img alt="Dr. Abhilash, dentist in Guntur" src="assets/img/about/a11.png" class="img-fluid" loading="lazy" decoding="async">
       </div>
       <!-- <div class="col-md-6 align-items-center">
 
@@ -275,9 +275,9 @@
         </h2>
 
         <p class="doc_para_text">
-          Vision Multispecialty Dental Hospital is the top-rated dental hospital in Guntur. Led by Dr. Abhilash, an expert dentist in Guntur with 8+ years of experience, we specialize in painless dental implants, laser dentistry, and full mouth rehabilitation. For those seeking a "dentist near me in Guntur," we provide advanced level care and the best dental treatments.
+          Vision MultiSpeciality Dental Hospital is led by Dr. Abhilash and Dr. Latha Sree. We offer dental implants, laser dentistry and full mouth rehabilitation. We explain the problem and the choices before treatment starts.
           <!-- <p class="doc_para_text">Welcome to Vision Multispeciality Dental Hospital, Guntur, where Dr. Abhilash, our esteemed founder and chief doctor, leads our dedicated team. With over 8 years of extensive experience in the field of dentistry, </p>-->
-          <a href="https://visionmultispecialtydental.blogspot.com/2025/11/dr-abhilash-vision-multi-speciality.html" target="_blank">Dr. Abhilash</a> is renowned for his expertise in implant surgeries, laser photomedicines, and full mouth rehabilitations.
+          <a href="https://visionmultispecialtydental.blogspot.com/2025/11/dr-abhilash-vision-multi-speciality.html" target="_blank">Dr. Abhilash</a> works mainly in implant surgery, laser photomedicine and full mouth rehabilitation.
         </p>
 
         <button class="read_more_btn_vision">
@@ -348,7 +348,7 @@
                 <p class="custom-description">Restorative procedures to repair cavities and damaged teeth</p>
 
               </div>
-              <a href="/teeth-alignment-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button">Read More </button></a>
+              <a href="/teeth-fillings-in-guntur" class="service_btn_readmore"> <button class="custom-button">Read More </button></a>
             </div>
             <div class="col-6">
               <img src="assets/img/vision/sir_ser.png" alt="" class="img-fluid custom-card-img " loading="lazy" decoding="async">
@@ -584,7 +584,7 @@
               <div class="custom-card-content">
                 <h2 class="custom-name-alignment">Teeth
                   Alignment</h2>
-                <p class="custom-description">Achieve perfect teeth alignment with advanced orthodontic solutions</p>
+                <p class="custom-description">Straighten your teeth with braces or aligners</p>
               </div>
               <a href="/teeth-alignment-treatments-in-guntur" class="service_btn_readmore"> <button class="custom-button"> Read More</button></a>
             </div>
@@ -778,7 +778,7 @@
 <div class="container my-5">
   <div class="row">
     <div class="col-md-4 col-12 d-flex justify-content-center">
-      <img src="./assets/img/vision.png" alt="" class="img-fluid" style="height: 500px;" loading="lazy" decoding="async">
+      <img alt="Our vision" src="./assets/img/vision.png" class="img-fluid" style="height: 500px;" loading="lazy" decoding="async">
     </div>
     <div class="col-md-4 col-12 d-flex justify-content-center">
       <div class="vdh-feature-box">
@@ -802,12 +802,12 @@
 
           <li class="d-flex align-items-center vdh-list-row fs-5">
             <i class="bi bi-caret-right-fill vdh-teal-icon"></i>
-            <span class="vdh-feature-text">Best Sterilization Protocol</span>
+            <span class="vdh-feature-text">5-Step Sterilization</span>
           </li>
 
           <li class="d-flex align-items-center vdh-list-row fs-5">
             <i class="bi bi-caret-right-fill vdh-teal-icon"></i>
-            <span class="vdh-feature-text">Affordable & Transparent Price</span>
+            <span class="vdh-feature-text">Clear Treatment Plan</span>
           </li>
 
         </ul>
@@ -816,7 +816,7 @@
     </div>
 
     <div class="col-md-4 col-12 d-flex justify-content-center">
-      <img src="./assets/img/mission.png" alt="" class="img-fluid" style="height: 500px;" loading="lazy" decoding="async">
+      <img alt="Our mission" src="./assets/img/mission.png" class="img-fluid" style="height: 500px;" loading="lazy" decoding="async">
     </div>
   </div>
 </div>
@@ -835,12 +835,12 @@
         <h2 class="why_choose_head">Why Choose 
           Vision Multi speciality
           Dental</h2>
-        <p class="why_choose_para">"Experience world-class care at Vision Dental, the best dental clinic in Guntur. Led by expert specialists, our dental hospital in Guntur offers everything from painless root canals to cosmetic dentistry and braces. Searching for a trusted dentist in Guntur? Visit us for advanced technology and patient-first treatments tailored to your smile."</p>
+        <p class="why_choose_para">"From root canals to cosmetic dentistry and braces, the whole family can get dental care in one place. The dentist explains each step and helps you choose the right treatment."</p>
         <!-- <p class="why_choose_para">"We provide a full range of dental services—from routine check-ups to advanced treatments—all conveniently available under one roof. At our trusted dental clinic in Guntur, our experienced team is committed to delivering personalized care tailored to your individual needs. Whether you're seeking preventive care, cosmetic improvements, or restorative dentistry, we’re here to support you every step of the way on your journey to better oral health. Visit one of Guntur’s top-rated dentists and experience the quality care you deserve"</p> -->
         <button class="view_all_buttton"><a href="/equipment-in-vision-multispeciality-dental-hospital-in-guntur" style="color: #fff;">View all</a> </button>
       </div>
       <div class="col-md-7">
-        <img src="assets/img/vision/group chair.png" class="img-fluid group_chair_img" alt="" loading="lazy" decoding="async">
+        <img alt="Dental chair and treatment unit" src="assets/img/vision/group chair.png" class="img-fluid group_chair_img" loading="lazy" decoding="async">
       </div>
 
     </div>
@@ -871,7 +871,7 @@
           </div>
           <div class="d-flex profile_card_div_dp">
             <div class="">
-              <img src="assets/img/vision/shesa reddy.png" class="img-fluid dp_image_testmonials" alt="" loading="lazy" decoding="async">
+              <img alt="Sesha Reddy" src="assets/img/vision/shesa reddy.png" class="img-fluid dp_image_testmonials" loading="lazy" decoding="async">
             </div>
             <div class="">
               <h3 class="revier_name">Sesha Reddy</h3>
@@ -890,7 +890,7 @@
           </div>
           <div class="d-flex profile_card_div_dp">
             <div class="">
-              <img src="assets/img/vision/rohit.png" class="img-fluid dp_image_testmonials" alt="" loading="lazy" decoding="async">
+              <img alt="Rohit Pawar" src="assets/img/vision/rohit.png" class="img-fluid dp_image_testmonials" loading="lazy" decoding="async">
             </div>
             <div class="">
               <h3 class="revier_name">Rohit Pawar
@@ -910,7 +910,7 @@
           </div>
           <div class="d-flex profile_card_div_dp">
             <div class="">
-              <img src="assets/img/vision/anand naidu.png" class="img-fluid dp_image_testmonials" alt="" loading="lazy" decoding="async">
+              <img alt="Anand Naidu" src="assets/img/vision/anand naidu.png" class="img-fluid dp_image_testmonials" loading="lazy" decoding="async">
             </div>
             <div class="">
               <h3 class="revier_name">Anand Naidu
@@ -931,7 +931,7 @@
           </div>
           <div class="d-flex profile_card_div_dp">
             <div class="">
-              <img src="assets/img/vision/sangeetha.png" class="img-fluid dp_image_testmonials" alt="" loading="lazy" decoding="async">
+              <img alt="Sangeetha" src="assets/img/vision/sangeetha.png" class="img-fluid dp_image_testmonials" loading="lazy" decoding="async">
             </div>
             <div class="">
               <h3 class="revier_name">Sangeetha</h3>
@@ -993,9 +993,9 @@
         <!-- <h1 class="head_tag_doc_mam">For Best Dentist in Guntur
           and <span class="doc_span_text">Top Dental Care In
             Guntur</span> Solutions, Enroll With Us Now.</h1> -->
-        <h2 class="head_tag_doc_mam">Best Dentist in Guntur at Vision Multispeciality.
-          <span class="doc_span_text"> For Top Dental Care in Guntur,
-          </span>visit our expert dental hospital.
+        <h2 class="head_tag_doc_mam">Visit Vision MultiSpeciality Dental Hospital, Guntur.
+          <span class="doc_span_text"> Open every day
+          </span>for children and adults.
         </h2>
         <p class="call_text_bg_green">Call - +91 9391 457072</p>
 
@@ -1005,7 +1005,7 @@
 
       <div class="col-md-2 d-none d-md-block"></div>
       <div class="col-md-5">
-        <img src="assets/img/vision/lady_doc_img.png" class="img-fluid" alt="" loading="lazy" decoding="async">
+        <img alt="Dr. Latha Sree, dentist in Guntur" src="assets/img/vision/lady_doc_img.png" class="img-fluid" loading="lazy" decoding="async">
       </div>
 
     </div>
@@ -1154,7 +1154,7 @@
           // If no video, display main image
           elseif (!empty($main_image)) {
             $main_image_path = "./admin/uploads/photos/{$main_image}";
-            echo "<img class='card-img-top img-fluid' src='{$main_image_path}' alt='Blog Image' loading='lazy' decoding='async'>";
+            echo "<img class='card-img-top img-fluid' src='{$main_image_path}' alt='" . htmlspecialchars($title, ENT_QUOTES) . "' loading='lazy' decoding='async'>";
           }
           echo "<h5 class='card-title my-3'>" . htmlspecialchars($title) . "</h5>";
           // Display a short portion of the blog content
@@ -1419,13 +1419,13 @@
           <!-- Accordion 1 -->
           <div class="faq_section">
             <div class="accordion-header" onclick="toggleAccordion(this)">
-              <h2 class="faq_heading_section"> Who is the best dentist in Guntur?
+              <h2 class="faq_heading_section"> Who are the dentists at Vision MultiSpeciality Dental Hospital?
               </h2>
               <h2 class="accordion-icon">+</h2>
             </div>
             <div class="accordion-content">
               <p>
-                At Vision Multispeciality Dental Hospital, Dr. Abhilash and Dr. Lathasree are among the most trusted and experienced dentists in Guntur, offering top-quality dental care with a focus on patient comfort and precision.
+                Dr. Abhilash is the founder and chief doctor. Dr. Latha Sree is the co-founder and senior dentist.
             </div>
           </div>
 
@@ -1434,14 +1434,14 @@
           <!-- Accordion 2 -->
           <div class="faq_section">
             <div class="accordion-header" onclick="toggleAccordion(this)">
-              <h2 class="faq_heading_section">Which is the best dental hospital in Guntur?
+              <h2 class="faq_heading_section">Where is Vision MultiSpeciality Dental Hospital?
 
               </h2>
               <h2 class="accordion-icon">+</h2>
             </div>
             <div class="accordion-content">
               <p>
-                Vision Dental Guntur is one of the best dental hospitals in Guntur, known for advanced treatments, experienced dentists, and patient-friendly services across all age groups.
+                It is on Ngo's Colony Main Road, Venkata Ramana Colony 5th Line Corner, opposite Prudhvi Pristine, Guntur 522004.
             </div>
           </div>
 
@@ -1475,7 +1475,7 @@
             </div>
             <div class="accordion-content">
               <p>
-                Patients choose us for our advanced dental technology, skilled dentists, hygienic environment, and commitment to pain-free, affordable treatments.
+                Patients choose us for our advanced dental technology, skilled dentists, hygienic environment, and care to keep patients comfortable.
               </p>
             </div>
           </div>
@@ -1488,7 +1488,7 @@
             </div>
             <div class="accordion-content">
               <p>
-                Yes, our dental clinic is open on Saturdays and available for appointments on Sundays with prior booking for emergency and scheduled cases. </p>
+                Yes. We are open on Saturday from 9:30 AM to 9:30 PM and on Sunday from 9:30 AM to 2:00 PM. </p>
             </div>
           </div>
 
@@ -1505,14 +1505,14 @@
           <div class="faq_section">
 
             <div class="accordion-header" onclick="toggleAccordion(this)">
-              <h2 class="faq_heading_section">What is the cost of root canal treatment in Guntur?
+              <h2 class="faq_heading_section">What should I do in a dental emergency?
 
               </h2>
               <h2 class="accordion-icon">+</h2>
             </div>
             <div class="accordion-content">
               <p>
-                Root canal treatment at our clinic is affordable and varies based on the case. Visit our root canal treatment page for more information or book a consultation.
+                Call 93914 57072. If you have trouble breathing or swallowing, swelling with fever, or bleeding that does not stop, go to a hospital emergency department at once.
             </div>
           </div>
 
@@ -1548,12 +1548,12 @@
           <!-- Accordion 4 -->
           <div class="faq_section">
             <div class="accordion-header" onclick="toggleAccordion(this)">
-              <h2 class="faq_heading_section">What are patients saying about Vision Dental Guntur?</h2>
+              <h2 class="faq_heading_section">What should I bring to my first visit?</h2>
               <h2 class="accordion-icon">+</h2>
             </div>
             <div class="accordion-content">
               <p>
-                Our patients consistently call us the best dental clinic in Guntur for our compassionate staff, painless treatment approach, and excellent results. Check out reviews on Google or visit our clinic to experience it yourself.
+                Bring your medicine list and old X-rays or reports. Tell the dentist about allergies, pregnancy, diabetes, heart problems or blood thinners.
             </div>
           </div>
           <!-- Accordion 5 -->

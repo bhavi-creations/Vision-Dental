@@ -63,6 +63,11 @@ if (isset($canonical_override) && !empty($canonical_override)) {
   <?php else: ?>
   <title><?= htmlspecialchars(seo_clean($page_title, 150)) ?></title>
   <meta name="description" content="<?= htmlspecialchars(seo_clean($page_description, 150)) ?>">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="<?= htmlspecialchars(seo_clean($page_title, 150)) ?>">
+  <meta property="og:description" content="<?= htmlspecialchars(seo_clean($page_description, 150)) ?>">
+  <meta property="og:url" content="<?= htmlspecialchars($canonical_url) ?>">
+  <meta property="og:image" content="https://visiondentalguntur.com/<?= !empty($main_image) ? 'admin/uploads/photos/' . rawurlencode($main_image) : 'logo.png' ?>">
   <?php endif; ?>
 
   <meta name="google-site-verification" content="H2SztZ2bMfGjPtPTvWlAPlclCAJWgBeVrfyf3ZXvADM" />
@@ -139,91 +144,92 @@ if (isset($canonical_override) && !empty($canonical_override)) {
 
   <?php if ($seo_key === 'index'): ?>
   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [{
-          "@type": "Question",
-          "name": "Who is the best dentist in Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "At Vision Multispeciality Dental Hospital, Dr. Abhilash and Dr. Lathasree are among the most trusted and experienced dentists in Guntur, offering top-quality dental care with a focus on patient comfort and precision."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which is the best dental hospital in Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Vision Dental Guntur is one of the best dental hospitals in Guntur, known for advanced treatments, experienced dentists, and patient-friendly services across all age groups."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What treatments are offered at Vision Dental Hospital?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We provide comprehensive dental care including root canal treatment, clear aligners, pediatric dentistry, braces, implants, teeth whitening, and smile designing."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why should I choose Vision Dental Hospital in Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Patients choose us for our advanced dental technology, skilled dentists, hygienic environment, and commitment to pain-free, affordable treatments."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Vision Dental Guntur open on weekends?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, our dental clinic is open on Saturdays and available for appointments on Sundays with prior booking for emergency and scheduled cases."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the cost of root canal treatment in Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Root canal treatment at our clinic is affordable and varies based on the case. Visit our root canal treatment page for more information or book a consultation."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you offer invisible aligners or braces in Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, we offer both metal braces and clear aligners like Invisalign to help patients achieve a confident smile with modern, discreet solutions."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are there pediatric dental specialists at Vision Dental?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. Our pediatric dentistry team provides gentle, effective dental care tailored for children, ensuring comfort and long-term dental health."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are patients saying about Vision Dental Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Our patients consistently call us the best dental clinic in Guntur for our compassionate staff, painless treatment approach, and excellent results."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I book an appointment at Vision Dental Guntur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can easily book an appointment online or call us directly during clinic hours. Walk-ins are also welcome for general check-ups."
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "Who are the dentists at Vision MultiSpeciality Dental Hospital?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dr. Abhilash is the founder and chief doctor. Dr. Latha Sree is the co-founder and senior dentist."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Vision MultiSpeciality Dental Hospital?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is on Ngo's Colony Main Road, Venkata Ramana Colony 5th Line Corner, opposite Prudhvi Pristine, Guntur 522004."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What treatments are offered at Vision Dental Hospital?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We provide comprehensive dental care including root canal treatment, clear aligners, pediatric dentistry, braces, implants, teeth whitening, and smile designing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why should I choose Vision Dental Hospital in Guntur?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Patients choose us for our advanced dental technology, skilled dentists, hygienic environment, and care to keep patients comfortable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Vision Dental Guntur open on weekends?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We are open on Saturday from 9:30 AM to 9:30 PM and on Sunday from 9:30 AM to 2:00 PM."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I do in a dental emergency?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call 93914 57072. If you have trouble breathing or swallowing, swelling with fever, or bleeding that does not stop, go to a hospital emergency department at once."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer invisible aligners or braces in Guntur?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we offer both metal braces and clear aligners like Invisalign to help patients achieve a confident smile with modern, discreet solutions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are there pediatric dental specialists at Vision Dental?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely. Our pediatric dentistry team provides gentle, effective dental care tailored for children, ensuring comfort and long-term dental health."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I bring to my first visit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bring your medicine list and old X-rays or reports. Tell the dentist about allergies, pregnancy, diabetes, heart problems or blood thinners."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I book an appointment at Vision Dental Guntur?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can easily book an appointment here, or call us directly during clinic hours. Walk-ins are also welcome for general check-ups."
+      }
     }
+  ]
+}
   </script>
   <?php endif; ?>
 
@@ -297,7 +303,7 @@ if (isset($canonical_override) && !empty($canonical_override)) {
     <div class="container d-flex align-items-center onlypad  ">
       <div class="logo-text-container d-flex align-items-center" style="z-index: 999;">
         <a href="https://visiondentalguntur.com/">
-          <img src="assets/img/vision/large_icon.png" class="img-fluid nav_logo_image " alt="">
+          <img alt="Vision MultiSpeciality Dental Hospital logo" src="assets/img/vision/large_icon.png" class="img-fluid nav_logo_image ">
         </a>
       </div>
 
@@ -359,7 +365,10 @@ if (isset($canonical_override) && !empty($canonical_override)) {
                         <a href="/root-canal-treatments-in-guntur" class="unique-dropdown-link">Root Canal Treatment</a>
                       </li>
                       <li class="unique-dropdown-item">
-                        <a href="/wisdom-tooth-removel-treatments-in-guntur" class="unique-dropdown-link"> Wisdom Tooth Removel</a>
+                        <a href="/teeth-fillings-in-guntur" class="unique-dropdown-link">Teeth Fillings</a>
+                      </li>
+                      <li class="unique-dropdown-item">
+                        <a href="/wisdom-tooth-removel-treatments-in-guntur" class="unique-dropdown-link"> Wisdom Tooth Removal</a>
                       </li>
                       <li class="unique-dropdown-item">
                         <a href="/jaw-pain-correction-treatments-in-guntur" class="unique-dropdown-link"> Jaw Pain / Correction</a>
@@ -494,7 +503,7 @@ if (isset($canonical_override) && !empty($canonical_override)) {
 
 
                       <li class="unique-dropdown-item">
-                        <a href="/dental-hospital-in-arundelpet-guntur" class="unique-dropdown-link"> Arundalpet</a>
+                        <a href="/dental-hospital-in-arundelpet-guntur" class="unique-dropdown-link"> Arundelpet</a>
                       </li>
                       <li class="unique-dropdown-item">
                         <a href="/dental-clinic-in-brodipeta-guntur" class="unique-dropdown-link"> Brodipeta </a>

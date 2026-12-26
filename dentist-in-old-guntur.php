@@ -124,101 +124,41 @@
     }
 </style>
 
-<section class="oldguntur_section">
-    <div class="container">
-        <div class="oldguntur_hero_card mb-5">
-            <div class="row align-items-center">
-                <div class="col-lg-7">
-                    <span class="oldguntur_badge">Serving Old Guntur Residents</span>
-                    <h1 class="oldguntur_title">Your Trusted Local <span style="color: #6a2b5f;">Dentist in Old Guntur</span></h1>
-                    <p class="text-muted mb-4">
-                        Vision Multispeciality Dental Hospital provides comprehensive dental care with advanced technology and a patient-first approach. We serve families looking for safe, comfortable, and affordable dental treatment.
-                    </p>
-                    <a href="tel:+919391457072" class="oldguntur_btn"><i class="fas fa-calendar-check me-2"></i> Book Your Appointment</a>
-                </div>
-                <div class="col-lg-5 text-center mt-4 mt-lg-0">
-                    <img src="./assets/img/old_guntur.png" alt="Old Guntur Dental Care" class="img-fluid rounded-4">
-                </div>
-            </div>
-        </div>
+<section class="oldguntur_section"><div class="container">
+<div class="oldguntur_hero_card mb-5"><div class="row align-items-center"><div class="col-lg-7"><span class="oldguntur_badge">For Old Guntur Families</span>
+<h1 class="oldguntur_title">Dental Care for <span style="color: #6a2b5f;">Old Guntur Patients</span></h1>
+<p class="text-muted mb-4">Our clinic in Ngo's Colony is about 7 km by road from Old Guntur. Call before you start and tell us the problem, so that we can suggest a suitable time. This can save you an extra trip.</p>
+<a href="tel:+919391457072" class="oldguntur_btn"><i class="fas fa-phone-alt me-2"></i> Call 93914 57072</a></div>
+<div class="col-lg-5 text-center mt-4 mt-lg-0"><img src="/assets/img/old_guntur.png" alt="Vision MultiSpeciality Dental Hospital building in Ngo's Colony, Guntur" class="img-fluid rounded-4"></div></div></div>
+<div class="row g-4 mt-4"><div class="col-12 text-center mb-3"><h2 class="fw-bold">Care for Parents, Children and Grandparents</h2><p class="text-muted">Family members can book their check-ups on the same day.</p></div>
+<div class="col-md-4"><a href="/dentaldentures-treatments-in-guntur"><div class="oldguntur_service_box text-center"><i class="fas fa-teeth fa-2x mb-3"></i><h3 class="h5 fw-bold">Dentures</h3><p class="small text-muted">Full or partial dentures when many teeth are missing and eating is difficult.</p></div></a></div>
+<div class="col-md-4"><a href="/dentalcrown-bridge-treatment-in-guntur"><div class="oldguntur_service_box text-center"><i class="fas fa-crown fa-2x mb-3"></i><h3 class="h5 fw-bold">Crowns and Bridges</h3><p class="small text-muted">A crown covers a weak tooth. A bridge fills the gap left by a missing tooth.</p></div></a></div>
+<div class="col-md-4"><a href="/pediatric-dentist-treatments-in-guntur"><div class="oldguntur_service_box text-center"><i class="fas fa-child fa-2x mb-3"></i><h3 class="h5 fw-bold">Children's Dentistry</h3><p class="small text-muted">Check-ups, fillings and advice on brushing for your child.</p></div></a></div></div>
+<div class="oldguntur_features"><div class="row align-items-center"><div class="col-lg-6"><h2 class="mb-4">Before You Travel</h2><ul class="oldguntur_feature_list">
+<li><i class="fas fa-check-circle"></i><span>Call 93914 57072 and book a time.</span></li>
+<li><i class="fas fa-check-circle"></i><span>Bring your medicine list, old X-rays and reports.</span></li>
+<li><i class="fas fa-check-circle"></i><span>Tell us about diabetes, blood pressure, heart problems or blood thinners. Do not stop any medicine on your own.</span></li>
+<li><i class="fas fa-check-circle"></i><span>Bringing a parent and a child? Ask for times close together.</span></li></ul></div>
+<div class="col-lg-6 mt-4 mt-lg-0"><div class="bg-white p-4 rounded-4 text-dark"><h2 class="h5 fw-bold">Directions from Old Guntur</h2>
+<p class="small mb-2"><strong>Start:</strong> One route is by Grand Trunk Road.</p>
+<p class="small mb-2"><strong>Turn:</strong> Take Narasaraopet Road, then turn towards Ngo's Colony.</p>
+<p class="small mb-2"><strong>Arrive:</strong> The clinic is at Venkata Ramana Colony 5th Line Corner, on Ngo's Colony Main Road, opposite Prudhvi Pristine.</p>
+<a href="https://www.google.com/maps/dir/?api=1&destination=Vision+MultiSpeciality+Dental+Hospital+Guntur&destination_place_id=ChIJOzIu5-h1SjoR3gJSewRSTsI" target="_blank" rel="noopener" class="oldguntur_btn mt-2">Open Google Maps</a></div></div></div></div>
+<div class="row g-4 mt-5"><div class="col-12 text-center mb-3"><h2 class="fw-bold">Common Questions</h2></div>
+<div class="col-md-4"><div class="oldguntur_service_box"><h3 class="h5 fw-bold">Can my treatment be finished in one visit?</h3><p class="small text-muted">A check-up, cleaning or small filling often can. Dentures, crowns and root canals usually need more visits. Ask us when you call.</p></div></div>
+<div class="col-md-4"><div class="oldguntur_service_box"><h3 class="h5 fw-bold">My old dentures are loose. Can you help?</h3><p class="small text-muted">Yes. Bring them with you. The dentist will check your gums and the dentures, and tell you if they can be adjusted or if you need new ones.</p></div></div>
+<div class="col-md-4"><div class="oldguntur_service_box"><h3 class="h5 fw-bold">When should a child first see a dentist?</h3><p class="small text-muted">When the first tooth comes, or by the first birthday. Early visits help the dentist find problems when they are small.</p></div></div></div>
+<div class="text-center mt-5"><iframe title="Map of Vision MultiSpeciality Dental Hospital, Guntur" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3829.416759153765!2d80.40892811086457!3d16.30163613310894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a75e8e72e323b%3A0xc24e52047b5202de!2sVision%20MultiSpeciality%20Dental%20Hospital!5e0!3m2!1sen!2sin!4v1753944933567!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></section>
 
-        <div class="row g-4 mt-4">
-            <div class="col-12 text-center mb-3">
-                <h2 class="fw-bold">Our Multispeciality Treatments</h2>
-                <p class="text-muted">Wide range of treatments under one roof for Old Guntur patients.</p>
-            </div>
+<?php include('./footer.php'); ?>
 
-            <div class="col-md-4">
-                <a href="/dental-implants-treatments-in-guntur">
-                    <div class="oldguntur_service_box text-center">
-                        <!-- <i class="fas fa-tooth oldguntur_icon"></i> -->
-                        <h5 class="fw-bold">Dental Implants</h5>
-                        <p class="small text-muted">Permanent and natural-looking replacement for missing teeth.</p>
-                    </div>
-                </a>
-            </div>
+<!-- Vendor JS Files -->
+<script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="assets/vendor/php-email-form/validate.js"></script>
+<script src="assets/js/main.js"></script>
 
-
-            <!-- [Image of dental implant structure] -->
-
-            <div class="col-md-4">
-                <a href="/root-canal-treatments-in-guntur">
-                    <div class="oldguntur_service_box text-center">
-                        <!-- <i class="fas fa-file-medical-alt oldguntur_icon"></i> -->
-                        <h5 class="fw-bold">Root Canal (RCT)</h5>
-                        <p class="small text-muted">Painless procedures to save your natural tooth from infection.</p>
-                    </div>
-                </a>
-            </div>
-
-
-            <!-- [Image of stages of root canal treatment] -->
-
-            <div class="col-md-4">
-                <a href="/dentalbraces-treatments-in-guntur">
-                    <div class="oldguntur_service_box text-center">
-                        <!-- <i class="fas fa-teeth-smile oldguntur_icon"></i> -->
-                        <h5 class="fw-bold">Braces & Aligners</h5>
-                        <p class="small text-muted">Orthodontic solutions for children and adults from Old Guntur.</p>
-                    </div>
-                </a>
-            </div>
-
-
-            <!-- [Image of types of dental braces and clear aligners] -->
-
-        </div>
-
-        <div class="oldguntur_features">
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <h2 class="mb-4">Why Patients Choose Our Hospital?</h2>
-                    <ul class="oldguntur_feature_list">
-                        <li><i class="fas fa-check-circle"></i> Experienced dental specialists</li>
-                        <li><i class="fas fa-check-circle"></i> Modern equipment & digital diagnostics</li>
-                        <li><i class="fas fa-check-circle"></i> Strict sterilization & hygiene standards</li>
-                        <li><i class="fas fa-check-circle"></i> Transparent and affordable pricing</li>
-                    </ul>
-                </div>
-                <div class="col-lg-6 mt-4 mt-lg-0">
-                    <div class="bg-white p-4 rounded-4 text-dark">
-                        <h5 class="fw-bold"><i class="fas fa-map-marked-alt me-2 " style="color: #6a2b5f;"></i> Easy Access from Old Guntur</h5>
-                        <p class="small text-muted">Our clinic is located within easy reach, making it convenient for residents and easily accessible from main roads. You can use the map given below for directions.</p>
-                        <hr>
-                        <p class="mb-0 small fw-bold " style="color: #6a2b5f;">Short drive • Minimal waiting time • Parking Available</p>
-                        <!-- <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3829.416759153765!2d80.40892811086457!3d16.30163613310894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a75e8e72e323b%3A0xc24e52047b5202de!2sVision%20MultiSpeciality%20Dental%20Hospital%20Guntur%20%7C%20Best%20Dentist%20in%20Guntur%20%7C%20Best%20Dental%20Hospital%20in%20Guntur!5e0!3m2!1sen!2sin!4v1753944933567!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> -->
-
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="text-center mt-5">
-            <!-- <p class="mb-0 fw-bold">Is it an emergency? We treat severe pain and urgent issues.</p>
-            <p class="text-muted small">Your healthy smile begins with expert care — Vision Multispeciality Dental Hospital.</p> -->
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3829.416759153765!2d80.40892811086457!3d16.30163613310894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a75e8e72e323b%3A0xc24e52047b5202de!2sVision%20MultiSpeciality%20Dental%20Hospital%20Guntur%20%7C%20Best%20Dentist%20in%20Guntur%20%7C%20Best%20Dental%20Hospital%20in%20Guntur!5e0!3m2!1sen!2sin!4v1753944933567!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-
-        </div>
-    </div>
-</section>
-
+</body>
+</html>

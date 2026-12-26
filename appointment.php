@@ -36,7 +36,7 @@
 
        <div class="row">
          <div class="col-md-6 d-none d-md-block">
-           <img src="assets/img/vision/appoitment_img.png" class="img-fluid">
+           <img alt="Book a dental appointment" src="assets/img/vision/appoitment_img.png" class="img-fluid">
          </div>
 
 

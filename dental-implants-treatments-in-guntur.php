@@ -20,14 +20,14 @@ include 'header.php';
             <div class="row servSect">
                 <div class="abot mt-5">
                     <h4 class="abh4">Dental Implants Treatments</h4>
-                    <p class="abP"> "Dental implants are artificial tooth roots surgically placed into the jawbone to support replacement teeth, providing a permanent solution for missing teeth.
+                    <p class="abP"> "Dental implants are artificial tooth roots surgically placed into the jawbone to support replacement teeth, giving a fixed, long-lasting way to replace missing teeth.
                     </p>
                 </div>
                 <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
                     <h1 class="dr_welcome_text1 mt-4 mb-4">Dental Implants in Guntur 
                     </h1>
                     <p class="poetsen_font1">
-                        Dental implants are a highly effective solution for replacing missing teeth and restoring both function and aesthetics to your smile. At Vision Dentals, our expertise in dental implants ensures that you receive the highest quality care tailored to your needs. Dental implants offer numerous benefits, including a natural look and feel, as they are designed to blend seamlessly with your existing teeth. The procedure involves placing a titanium post into the jawbone, which acts as a sturdy foundation for a replacement tooth. This approach not only provides a durable and long-lasting solution but also helps preserve bone structure and prevent the shifting of adjacent teeth. Additionally, dental implants offer the advantage of being a permanent solution, unlike removable dentures, which require regular adjustments. With our advanced techniques and personalized care, dental implants at Vision Dentals help restore your confidence and maintain optimal oral health. Whether you're dealing with a single missing tooth or multiple gaps, our team is dedicated to delivering exceptional results and ensuring a comfortable, efficient process.
+                        Dental implants are a highly effective solution for replacing missing teeth and restoring both function and aesthetics to your smile. At Vision MultiSpeciality Dental Hospital, your implant treatment is planned for your mouth and your needs. Dental implants offer numerous benefits, including a natural look and feel, as they are designed to blend seamlessly with your existing teeth. The procedure involves placing a titanium post into the jawbone, which acts as a sturdy foundation for a replacement tooth. This approach not only provides a durable and long-lasting solution but also helps preserve bone structure and prevent the shifting of adjacent teeth. Additionally, dental implants stay fixed in the mouth, unlike removable dentures, which require regular adjustments. With our advanced techniques and personalized care, dental implants at Vision MultiSpeciality Dental Hospital help restore your confidence and maintain optimal oral health. Whether you're dealing with a single missing tooth or multiple gaps, our team explains each step and works to keep you comfortable.
                     </p>
                     <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 
@@ -47,7 +47,7 @@ include 'header.php';
             <div class="row servSect">
 
                 <div class="col-md-12 dr_content_padding  order-1 order-md-1  ">
-                    <h2 class="dr_welcome_text1 mt-4 mb-4"> Dental Implants in Guntur – Vision Multispecialty Dental Hospital
+                    <h2 class="dr_welcome_text1 mt-4 mb-4"> Dental Implants in Guntur – Vision MultiSpeciality Dental Hospital
 
                     </h2>
                     <p class="poetsen_font1">
@@ -55,7 +55,7 @@ include 'header.php';
 
 
 
-                        Dental Implants in Guntur  are the most effective and permanent solution for replacing missing teeth. At Vision Dental, Guntur, we offer advanced implant technology that restores your smile, improves chewing ability, and prevents jawbone loss — all with expert precision and personalized care
+                        Dental Implants in Guntur  are a fixed and long-lasting way to replace missing teeth. At Vision Dental, Guntur, we offer advanced implant technology that restores your smile, improves chewing ability, and prevents jawbone loss — all with expert precision and personalized care
                     </p>
 
 
@@ -130,7 +130,7 @@ include 'header.php';
 
                                 <div class="answer">
                                     <!-- No, with modern anesthesia and techniques, root canal treatments are usually not painful. -->
-                                    No, the procedure is done under local anesthesia and is relatively painless. Mild discomfort after surgery is normal and can be managed with medication
+                                    The area is numbed with local anesthesia, so you should not feel sharp pain. Mild discomfort after surgery is normal and can be managed with medication
                                 </div>
                             </li>
 
@@ -172,7 +172,7 @@ include 'header.php';
                                 <!-- No, with modern anesthesia and techniques, root canal treatments are usually not painful. -->
                                 Natural appearance and feel
 
-                                Permanent tooth replacement
+                                Long-lasting tooth replacement
 
                                 Improved speech and chewing
 
@@ -204,15 +204,24 @@ include 'header.php';
 
                         <li>
                             <div class="question ">
-                                <!-- <p class="list_p_tag"><span class="list_type_style">. </span>Can I drive after a root canal treatment? -->
-                                <h2 class="list_p_tag" style="font-size: 24px;"><span class="list_type_style">. </span>What is the cost of dental implants in Guntur?
+                                <h2 class="list_p_tag" style="font-size: 24px;"><span class="list_type_style">. </span>How long does the full treatment take?
                                     <span class="toggle-icon toggle_padding_icon_four">+</span>
                                 </h2>
                             </div>
 
                             <div class="answer">
-                                <!-- No, with modern anesthesia and techniques, root canal treatments are usually not painful. -->
-                                The cost of dental implants in Guntur varies based on the number of teeth, bone condition, and implant type. At Vision Dental, we offer competitive pricing with EMI options and personalized treatment plans
+                                It often takes three to six months, because the bone needs time to heal. It can take longer if bone has to be added first.
+                            </div>
+                        </li>
+                        <li>
+                            <div class="question ">
+                                <h2 class="list_p_tag" style="font-size: 24px;"><span class="list_type_style">. </span>What if I do not have enough bone?
+                                    <span class="toggle-icon toggle_padding_icon_four">+</span>
+                                </h2>
+                            </div>
+
+                            <div class="answer">
+                                Bone can sometimes be added before or during the implant surgery. If that is not suitable, a bridge or a denture can be an option.
                             </div>
                         </li>
                     </ul>

@@ -23,12 +23,10 @@ include 'header.php';
             <h1 class="dr_welcome_text1 mt-4 mb-4">Root Canal Treatment in Guntur 
             </h1>
             <p class="poetsen_font1">
-              Vision Multi Speciality Dental Hospital in Guntur is renowned for providing high-quality
-              root canal treatments. With a team of experienced dental professionals and state-of-the-art
-              facilities, they offer comprehensive solutions to individuals suffering from dental issues
+              Vision MultiSpeciality Dental Hospital in Guntur provides root canal treatment. With a team of experienced dental professionals and modern
+              facilities, we offer treatment to individuals suffering from dental issues
               that require root canal therapy. <br>
-              <br> This article aims to provide insights into root canal treatments, explain why they are
-              necessary, highlight their benefits, and address common questions related to this procedure.
+              <br> This page explains when a root canal is needed, its benefits and common questions.
             </p>
             <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 

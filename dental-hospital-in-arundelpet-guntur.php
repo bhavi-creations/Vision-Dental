@@ -165,112 +165,41 @@
     }
 </style>
 
-<section class="arundel_page_section">
-    <div class="container">
-        <div class="row align-items-center mb-5">
-            <div class="col-lg-7">
-                <span class="arundel_badge">Arundelpet, Guntur</span>
-                <h1 class="arundel_title">Advanced & Trusted <br><span class="arundel_text_blue_section">Dental Excellence</span></h1>
-                <p class="lead mb-4 text-muted">
-                    If you are searching for a reliable dental hospital in Arundelpet, Vision Multispeciality Dental Hospital offers modern technology, experienced doctors, and a patient-focused approach.
-                </p>
-                <a href="tel:+919391457072" class="arundel_btn_call">
-                    <i class="fas fa-phone-alt"></i> Call for Consultation
-                </a>
-            </div>
-            <div class="col-lg-5 mt-5 mt-lg-0">
-                <div class="position-relative">
-                    <img src="./assets/img/equipment_arundelpet-guntur.png" alt="Dental Hospital" class="img-fluid rounded-4 shadow-lg">
-                    <div style="position: absolute; top: -20px; right: -20px; background: var(--arundel-accent); padding: 20px; border-radius: 15px; font-weight: 800; font-size: 0.9rem; color: white;">
-                        Modern <br> Infrastructure
-                    </div>
-                </div>
-            </div>
-        </div>
+<section class="arundel_page_section"><div class="container">
+<div class="row align-items-center mb-5"><div class="col-lg-7"><span class="arundel_badge">Near Arundelpet, Guntur</span>
+<h1 class="arundel_title">Dental Care for <span class="arundel_text_blue_section">Arundelpet Patients</span>, Guntur</h1>
+<p class="lead mb-4 text-muted">Vision MultiSpeciality Dental Hospital is in Ngo's Colony, about 4 km by road from Arundelpet. Dr. Abhilash and Dr. Latha Sree see adults and children here. We are open until 9:30 PM from Monday to Saturday, so you can come after work or college.</p>
+<a href="tel:+919391457072" class="arundel_btn_call"><i class="fas fa-phone-alt"></i> Call 93914 57072</a></div>
+<div class="col-lg-5 mt-5 mt-lg-0"><img src="/assets/img/equipment_arundelpet-guntur.png" alt="Dental chair and treatment unit" class="img-fluid rounded-4 shadow-lg"></div></div>
+<div class="row g-4 mt-5"><div class="col-12 text-center mb-4"><h2 class="arundel_title">Help for Tooth Pain and Damaged Teeth</h2><p class="text-muted">A check-up shows which of these you need.</p></div>
+<div class="col-md-4"><a href="/root-canal-treatments-in-guntur"><div class="arundel_service_card"><span class="arundel_service_icon"><i class="fas fa-tooth"></i></span><h3 class="h5 fw-bold">Root Canal Treatment</h3><p class="small text-muted">For a deep cavity, an infection or pain that keeps coming back. The aim is to save your natural tooth.</p></div></a></div>
+<div class="col-md-4"><a href="/wisdom-tooth-removel-treatments-in-guntur"><div class="arundel_service_card"><span class="arundel_service_icon"><i class="fas fa-notes-medical"></i></span><h3 class="h5 fw-bold">Tooth and Wisdom Tooth Removal</h3><p class="small text-muted">For a tooth that cannot be saved, or a wisdom tooth that hurts or has no space.</p></div></a></div>
+<div class="col-md-4"><a href="/teeth-fillings-in-guntur"><div class="arundel_service_card"><span class="arundel_service_icon"><i class="fas fa-fill-drip"></i></span><h3 class="h5 fw-bold">Teeth Fillings</h3><p class="small text-muted">For a small cavity, a chipped tooth or an old filling that has broken.</p></div></a></div></div>
+<div class="arundel_features_box"><div class="row"><div class="col-lg-6"><h2 class="text-white mb-4">Tooth Pain? Do This First</h2>
+<div class="arundel_feature_item"><i class="fas fa-check-circle"></i><span>Call us and say where it hurts and since when.</span></div>
+<div class="arundel_feature_item"><i class="fas fa-check-circle"></i><span>Rinse gently with warm salt water. Do not place a tablet on the gum, because it can burn the skin inside your mouth.</span></div>
+<div class="arundel_feature_item"><i class="fas fa-check-circle"></i><span>Bring old X-rays and a list of your medicines.</span></div>
+<div class="arundel_feature_item"><i class="fas fa-check-circle"></i><span>Swelling with fever, or trouble breathing or swallowing, is an emergency. Go to a hospital emergency department at once.</span></div></div>
+<div class="col-lg-6"><div class="arundel_nav_card text-dark h-100"><h2 class="h4 fw-bold mb-4 text-center">Directions from Arundelpet</h2>
+<div class="arundel_nav_step"><strong>Start:</strong> Go towards Ring Road and join Lakshmipuram Main Road.</div>
+<div class="arundel_nav_step"><strong>Turn:</strong> Follow Lakshmipuram Main Road, then turn towards Ngo's Colony.</div>
+<div class="arundel_nav_step"><strong>Arrive:</strong> The clinic is at Venkata Ramana Colony 5th Line Corner, on Ngo's Colony Main Road, opposite Prudhvi Pristine.</div>
+<div class="text-center mt-3"><a href="https://www.google.com/maps/dir/?api=1&destination=Vision+MultiSpeciality+Dental+Hospital+Guntur&destination_place_id=ChIJOzIu5-h1SjoR3gJSewRSTsI" target="_blank" rel="noopener" class="arundel_btn_call">Open Google Maps</a></div></div></div></div></div>
+<div class="row g-4 mt-5"><div class="col-12 text-center mb-4"><h2 class="arundel_title">Common Questions</h2></div>
+<div class="col-md-4"><div class="arundel_service_card text-start"><h3 class="h5 fw-bold">Is the clinic in Arundelpet?</h3><p class="small text-muted">No. It is in Venkata Ramana Colony, on Ngo's Colony Main Road, about 4 km by road from Arundelpet.</p></div></div>
+<div class="col-md-4"><div class="arundel_service_card text-start"><h3 class="h5 fw-bold">Can I come in the evening?</h3><p class="small text-muted">Yes. We are open from 9:30 AM to 9:30 PM, Monday to Saturday, and from 9:30 AM to 2:00 PM on Sunday. Please book first, because evenings can be busy.</p></div></div>
+<div class="col-md-4"><div class="arundel_service_card text-start"><h3 class="h5 fw-bold">Will a painful tooth be removed?</h3><p class="small text-muted">Not always. Many painful teeth can be treated with a filling or a root canal. The dentist decides after checking the tooth and an X-ray.</p></div></div></div>
+<div class="mt-5 text-center"><iframe title="Map of Vision MultiSpeciality Dental Hospital, Guntur" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3829.416759153765!2d80.40892811086457!3d16.30163613310894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a75e8e72e323b%3A0xc24e52047b5202de!2sVision%20MultiSpeciality%20Dental%20Hospital!5e0!3m2!1sen!2sin!4v1753944933567!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></section>
 
-        <div class="row g-4 mt-5">
-            <div class="col-12 text-center mb-4">
-                <h2 class="arundel_title">Comprehensive Treatments</h2>
-                <p class="text-muted">Complete dental solutions for all age groups under one roof.</p>
-            </div>
+<?php include('./footer.php'); ?>
 
-            <div class="col-md-4">
-                <a href="/dental-implants-treatments-in-guntur">
-                    <div class="arundel_service_card">
-                        <span class="arundel_service_icon"><i class="fas fa-tooth"></i></span>
-                        <h5 class="fw-bold">Dental Implants</h5>
-                        <p class="small text-muted">Advanced solutions to restore function and appearance with long-lasting results.</p>
-                    </div>
-                </a>
-            </div>
-            <div class="col-md-4">
-                <a href="/root-canal-treatments-in-guntur">
-                    <div class="arundel_service_card">
-                        <span class="arundel_service_icon"><i class="fas fa-microscope"></i></span>
-                        <h5 class="fw-bold">Root Canal (RCT)</h5>
-                        <p class="small text-muted">Painless procedures using modern rotary systems to save infected teeth.</p>
-                    </div>
-                </a>
-            </div>
-            <div class="col-md-4">
-                <a href="/clear-aligners-treatment-in-guntur">
-                    <div class="arundel_service_card">
-                        <span class="arundel_service_icon"><i class="fas fa-align-center"></i></span>
-                        <h5 class="fw-bold">Braces & Aligners</h5>
-                        <p class="small text-muted">Orthodontic treatment for correcting misaligned teeth in children and adults.</p>
-                    </div>
-                </a>
-            </div>
-        </div>
+<!-- Vendor JS Files -->
+<script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="assets/vendor/php-email-form/validate.js"></script>
+<script src="assets/js/main.js"></script>
 
-
-
-        <div class="arundel_features_box">
-            <div class="row">
-                <div class="col-lg-6">
-                    <h2 class="text-white mb-4">Why Arundelpet Residents <br><span class="arundel_text_blue">Choose Us?</span></h2>
-                    <div class="arundel_feature_item">
-                        <i class="fas fa-user-md"></i>
-                        <span>Experienced and qualified dental specialists</span>
-                    </div>
-                    <div class="arundel_feature_item">
-                        <i class="fas fa-shield-virus"></i>
-                        <span>Strict sterilization and hygiene protocols</span>
-                    </div>
-                    <div class="arundel_feature_item">
-                        <i class="fas fa-hand-holding-usd"></i>
-                        <span>Clear explanation of procedures and costs</span>
-                    </div>
-                    <div class="arundel_feature_item">
-                        <i class="fas fa-users"></i>
-                        <span>Friendly and supportive multispeciality staff</span>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="arundel_nav_card text-dark h-100">
-                        <h4 class="fw-bold mb-4 text-center">Directions from Arundelpet</h4>
-                        <div class="arundel_nav_step">
-                            <strong>The Junction:</strong> Head towards the main junction in Arundelpet.
-                        </div>
-                        <div class="arundel_nav_step">
-                            <strong>The Route:</strong> Follow directions toward Vision Multispeciality Hospital.
-                        </div>
-                        <div class="arundel_nav_step">
-                            <strong>Parking:</strong> Dedicated parking facilities available for our patients.
-                        </div>
-                        <div class="text-center mt-3">
-                            <a href="https://share.google/Ia8aMisICDAK1Qxd9" target="_blank" class="btn btn-outline-primary w-100 rounded-pill fw-bold-section">Open Google Maps</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="mt-5 text-center">
-            <!-- <p class="fw-bold mb-0">Routine check-ups are recommended every 6 months.</p>
-            <p class="text-muted small">Healthy teeth, confident smile — we are proud to serve Guntur.</p> -->
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3829.416759153765!2d80.40892811086457!3d16.30163613310894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a75e8e72e323b%3A0xc24e52047b5202de!2sVision%20MultiSpeciality%20Dental%20Hospital%20Guntur%20%7C%20Best%20Dentist%20in%20Guntur%20%7C%20Best%20Dental%20Hospital%20in%20Guntur!5e0!3m2!1sen!2sin!4v1753944933567!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-
-        </div>
-    </div>
-</section>
+</body>
+</html>

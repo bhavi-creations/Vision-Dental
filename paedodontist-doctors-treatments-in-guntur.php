@@ -15,15 +15,15 @@ include 'header.php';
       </p>
         <div class="row servSect">
           <div class="abot mt-5">
-            <h4 class="abh4">Best Paedodontist Doctors </h4>
+            <h4 class="abh4">Paedodontist Doctors </h4>
             <p class="abP">"Paedodontist in Guntur are dental specialists who focus on the oral health and treatment of infants, children, and adolescents, including those with special needs."</p>
           </div>
           <div class="col-md-6 dr_content_padding  order-1 order-md-1 treater">
             <h1 class="dr_welcome_text1 mt-4 mb-4">Paedodontist in Guntur</h1>
             <!-- <h2 class="dr_welcome_text1 mt-4 mb-4">Best Paedodontist Doctors and Child Dentist In <br>Guntur</h2> -->
             <p class="poetsen_font1">
-              At Vision Dentals, the best dental hospital in Guntur, our paedodontist doctors are dedicated to making dental visits enjoyable and stress-free for your child. As a leading dental hospital in Guntur, we offer specialized care tailored to the unique needs of young patients. Our team employs a gentle approach to ensure each visit is a positive experience, with a focus on preventive care and early orthodontic assessments. Whether you're searching for a dental hospital near me or looking for the best multispeciality dental hospital in Guntur, you can trust us to provide expert care in a welcoming environment. We’re committed to helping your child build a foundation for excellent oral health and a lifetime of confident smiles. <br>
-              <br> At Vision Dentals, recognized as the best multispeciality dental hospital in Guntur, our paedodontist doctors are dedicated to providing exceptional care for children. Located conveniently as a leading dental hospital near me, we offer comprehensive pediatric dental services designed to make every visit a positive and educational experience. Our expertise as the best dental hospital in Guntur ensures that your child receives top-notch care in a supportive and friendly environment. From preventive treatments to specialized care, we are committed to fostering healthy dental habits and creating a comfortable atmosphere that supports your child's oral health journey.
+              At Vision MultiSpeciality Dental Hospital, Guntur, our doctors are dedicated to making dental visits enjoyable and stress-free for your child. We offer specialized care tailored to the unique needs of young patients. Our team employs a gentle approach to ensure each visit is a positive experience, with a focus on preventive care and early orthodontic assessments. Tell us about your child when you book, and we will help you choose the right doctor. We’re committed to helping your child build a foundation for excellent oral health and a lifetime of confident smiles. <br>
+              <br> At Vision MultiSpeciality Dental Hospital, Guntur, our doctors are dedicated to providing exceptional care for children. Our dental services for children help them learn good habits at every visit. Your child is treated with patience in a friendly place. From preventive treatments to specialized care, we are committed to fostering healthy dental habits and creating a comfortable atmosphere that supports your child's oral health journey.
             </p>
             <a href="/appointment"> <button class="appont">Book Appointment</button></a>
 

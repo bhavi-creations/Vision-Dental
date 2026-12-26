@@ -125,7 +125,6 @@
         }
     </style>
 
-
         <section class="advantage-main-section d-block d-md-none d-lg-block">
             <div class="container advantage-list-wrapper">
                 <div class="row">
@@ -136,7 +135,7 @@
                             <div class="index-circle-wrapper">
                                 <div class="item-index-circle bubble-teal">1</div>
                             </div>
-                            <div class="item-content-bubble bubble-teal">Painless Dental Treatments</div>
+                            <div class="item-content-bubble bubble-teal">Comfortable Dental Treatments</div>
                         </div>
 
                         <div class="advantage-item-row">
@@ -151,14 +150,14 @@
                             <div class="index-circle-wrapper">
                                 <div class="item-index-circle bubble-teal">3</div>
                             </div>
-                            <div class="item-content-bubble bubble-teal">Highest Treatment Quality</div>
+                            <div class="item-content-bubble bubble-teal">Careful Treatment</div>
                         </div>
 
                         <div class="advantage-item-row">
                             <div class="index-circle-wrapper">
                                 <div class="item-index-circle bubble-purple">4</div>
                             </div>
-                            <div class="item-content-bubble bubble-purple">Near-Zero Waiting Time</div>
+                            <div class="item-content-bubble bubble-purple">Respect for Your Time</div>
                         </div>
 
                         <div class="advantage-item-row">
@@ -169,10 +168,10 @@
                         </div>
                     </div>
                     <!-- <div class="col-lg-4 d-flex justify-content-center align-item-center d-block d-md-none d-lg-block">
-                        <img src="./assets/img/logo_we_promise.png" alt="" class="img-fluid">
+                        <img alt="Vision MultiSpeciality Dental Hospital logo" src="./assets/img/logo_we_promise.png" class="img-fluid">
                     </div> -->
                     <div class="col-lg-4 d-flex justify-content-center align-items-center" >
-                        <img src=" ./assets/img/logo_we_promise.png" alt="Logo" class="img-fluid">
+                        <img alt="Vision MultiSpeciality Dental Hospital logo" src=" ./assets/img/logo_we_promise.png" class="img-fluid">
                     </div>
 
                     <div class="col-md-6 col-lg-4">
@@ -209,7 +208,7 @@
                             <div class="index-circle-wrapper">
                                 <div class="item-index-circle bubble-purple">10</div>
                             </div>
-                            <div class="item-content-bubble bubble-purple">Unforgettable Dental Visit Experience</div>
+                            <div class="item-content-bubble bubble-purple">Friendly Dental Visits</div>
                         </div>
                     </div>
                   
@@ -236,7 +235,7 @@
                             <div class="index-circle-wrapper">
                                 <div class="item-index-circle bubble-teal">1</div>
                             </div>
-                            <div class="item-content-bubble bubble-teal">Painless Dental Treatments</div>
+                            <div class="item-content-bubble bubble-teal">Comfortable Dental Treatments</div>
                         </div>
 
                         <div class="advantage-item-row">
@@ -251,14 +250,14 @@
                             <div class="index-circle-wrapper">
                                 <div class="item-index-circle bubble-teal">3</div>
                             </div>
-                            <div class="item-content-bubble bubble-teal">Highest Treatment Quality</div>
+                            <div class="item-content-bubble bubble-teal">Careful Treatment</div>
                         </div>
 
                         <div class="advantage-item-row">
                             <div class="index-circle-wrapper">
                                 <div class="item-index-circle bubble-purple">4</div>
                             </div>
-                            <div class="item-content-bubble bubble-purple">Near-Zero Waiting Time</div>
+                            <div class="item-content-bubble bubble-purple">Respect for Your Time</div>
                         </div>
 
                         <div class="advantage-item-row">
@@ -305,12 +304,12 @@
                             <div class="index-circle-wrapper">
                                 <div class="item-index-circle bubble-purple">10</div>
                             </div>
-                            <div class="item-content-bubble bubble-purple">Unforgettable Dental Visit Experience</div>
+                            <div class="item-content-bubble bubble-purple">Friendly Dental Visits</div>
                         </div>
                     </div>
                     <div class=" d-flex justify-content-center align-items-center ">
-                        <img src="./assets/img/logo_we_promise.png" alt="" class="img-fluid d-lg-none" loading="lazy">
-                        <!-- <img src="assets/img/about/a11.png" class="img-fluid dr_img_padding abouter" alt="" style="border-radius: 4px;"> -->
+                        <img alt="Vision MultiSpeciality Dental Hospital logo" src="./assets/img/logo_we_promise.png" class="img-fluid d-lg-none" loading="lazy">
+                        <!-- <img alt="Dr. Abhilash, dentist in Guntur" src="assets/img/about/a11.png" class="img-fluid dr_img_padding abouter" style="border-radius: 4px;"> -->
                     </div>
                 </div>
 
@@ -322,6 +321,7 @@
 
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
+    
 
 
 

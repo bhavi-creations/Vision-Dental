@@ -8,7 +8,7 @@
     <div class="container">
       <div class="abot mt-5">
         <h1 class="abh4">Our Dental equipment</h1>
-        <p class="abP">"With the latest dental technology and advanced equipment, we provide precise, effective, and comfortable care for every patient."</p>
+        <p class="abP">"With modern dental equipment, we provide precise, effective, and comfortable care for every patient."</p>
       </div>
       <div class="row">
         <div class="col-md-6">
@@ -16,10 +16,10 @@
           <h2 class="dr_welcome_text1 mt-4 mb-4">CBCT Machine
           </h2>
           <p class="poetsen_font1">
-            we take pride in providing world-class diagnostic precision through our advanced imaging systems — the CBCT (Cone Beam Computed Tomography) and OPG (Orthopantomogram) machines. These technologies allow our doctors to deliver accurate diagnoses, safer procedures, and better treatment outcomes for every patient.
+            We have two imaging systems — the CBCT (Cone Beam Computed Tomography) and OPG (Orthopantomogram) machines. These technologies allow our doctors to deliver accurate diagnoses, safer procedures, and better treatment outcomes for every patient.
           </p>
           <p class="poetsen_font1">
-            Our CBCT machine, the only one of its kind available in a dental clinic in Guntur, produces detailed 3D images of teeth, bone, and soft tissues. This enables our specialists to plan complex treatments such as implants, root canals, orthodontics, and jaw surgeries with unmatched precision and confidence.
+            Our CBCT machine produces detailed 3D images of teeth, bone, and soft tissues. This enables our specialists to plan complex treatments such as implants, root canals, orthodontics, and jaw surgeries carefully.
           </p>
 
           <p class="poetsen_font1">
@@ -31,7 +31,7 @@
 
 
           <p class="poetsen_font1">
-            With state-of-the-art imaging technology and a team led by Dr. Abhilash and Dr. Lathasree, Vision Multispeciality Dental Hospital sets a new benchmark for accurate, comfortable, and patient-focused dental diagnostics in Guntur.
+            With modern imaging technology and a team led by Dr. Abhilash and Dr. Latha Sree, Vision Multispeciality Dental Hospital sets a new benchmark for accurate, comfortable, and patient-focused dental diagnostics in Guntur.
             <br>
             Experience advanced dentistry where technology meets trust, and your smile is our top priority.
           </p>
@@ -39,8 +39,8 @@
 
         </div>
         <div class="col-md-6">
-          <img src="assets/img/vision/cbct.png" alt="" class="equipment-img img-fluid">
-          <img src="assets/img/vision/dental_x_ray.png" alt="" class="equipment-img img-fluid" loading="lazy">
+          <img alt="CBCT machine for 3D dental scans" src="assets/img/vision/cbct.png" class="equipment-img img-fluid">
+          <img alt="3D scan of the teeth and jaw" src="assets/img/vision/dental_x_ray.png" class="equipment-img img-fluid" loading="lazy">
 
 
         </div>
@@ -60,17 +60,17 @@
       <div class="row">
 
       <div class="col-md-6 d-flex justify-content-center align-items-center">
-          <img src="assets/img/vision/laser.png" alt="" class="chair_image img-fluid" loading="lazy">
+          <img alt="Dental laser machine" src="assets/img/vision/laser.png" class="chair_image img-fluid" loading="lazy">
         </div>
         <div class="col-md-6">
 
           </h2>
 
           <h2 class="dr_welcome_text1 mt-4 mb-4">
-            World Class Laser Technology
+            Laser Technology
           </h2>
           <p class="poetsen_font1">
-            At Vision Multispeciality Dental Hospital, Guntur, we are redefining dental care with world-class laser technology that ensures precision, comfort, and faster recovery. Our advanced dental lasers allow for minimally invasive, painless, and bloodless treatments, making every procedure smoother and more comfortable for our patients.
+            At Vision Multispeciality Dental Hospital, Guntur, we use laser technology for selected treatments. In suitable cases, a dental laser can mean less bleeding and a more comfortable treatment.
           </p>
 
 
@@ -86,9 +86,9 @@
           </p>
 
           <p class="poetsen_font1">
-            Led by Dr. Abhilash, an expert in laser photomedicine and advanced implantology, and Dr. Lathasree, our dedicated senior dentist, Vision Multispeciality Dental Hospital combines innovation, experience, and compassionate care to offer Guntur residents the very best in modern dentistry.
+            Led by Dr. Abhilash, an expert in laser photomedicine and advanced implantology, and Dr. Latha Sree, our dedicated senior dentist, Vision Multispeciality Dental Hospital combines innovation, experience, and compassionate care for patients in Guntur.
             <br>
-            Experience painless, precise, and advanced dental care — because your smile deserves cutting-edge excellence.
+            Ask the dentist if laser treatment is right for you.
           </p>
         </div>
        
@@ -102,14 +102,14 @@
       <div class="row">
         <div class="col-md-6">
 
-          <h2 class="dr_welcome_text1 mt-4 mb-4">Highest Standarad Sterilization protocols
+          <h2 class="dr_welcome_text1 mt-4 mb-4">Sterilization Protocols
           </h2>
 
 
           <p class="poetsen_font1">
             At Vision Multispeciality Dental Hospital, Guntur, your safety is our highest priority. We adhere to internationally approved sterilization and infection-control standards to provide a clean, hygienic, and safe environment for every patient </p>
           <p class="poetsen_font1">
-            Our facility is equipped with a Class B Autoclave, one of the most advanced sterilization systems available in modern dentistry. This technology uses vacuum-assisted high-pressure steam to sterilize even the most complex and hollow instruments, ensuring complete elimination of bacteria, viruses, and spores. <br>To maintain the highest level of clinical hygiene, we strictly follow a 5-step sterilization protocol: </p>
+            Our facility is equipped with a Class B Autoclave, one of the most advanced sterilization systems available in modern dentistry. This technology uses vacuum-assisted high-pressure steam to sterilize even the most complex and hollow instruments, and is used to kill bacteria, viruses and spores. <br>To maintain the highest level of clinical hygiene, we strictly follow a 5-step sterilization protocol: </p>
           <ul>
             <li> Pre-Cleaning: Manual cleaning to remove visible debris and contamination.</li>
             <li> Ultrasonic Cleaning: Deep cleaning using high-frequency ultrasonic waves to eliminate microscopic residues.</li>
@@ -118,7 +118,7 @@
             <li>Storage: Sterilized instruments are stored in a dedicated sterile zone until used for treatment.</li>
           </ul>
           <p>
-            At Vision Dental, we go beyond routine hygiene — we practice precision sterilization to ensure absolute patient safety and confidence in every procedure.
+            At Vision Dental, we go beyond routine hygiene — we practice precision sterilization to keep every procedure safe and clean.
           </p>
           <p>
             Experience dental care that meets global safety standards, where your health and trust come first.
@@ -127,7 +127,7 @@
         </div>
         <div class="col-md-6 d-flex justify-content-center align-items-center">
 
-          <img src="assets/img/vision/sterlization.png" alt="" class="equipment-img img-fluid" loading="lazy">
+          <img alt="Sterilization machine for dental instruments" src="assets/img/vision/sterlization.png" class="equipment-img img-fluid" loading="lazy">
 
         </div>
       </div>
@@ -141,7 +141,7 @@
 
       <div class="col-md-6">
 
-          <img src="assets/img/vision/3d intra.png" alt="" class="equipment-img img-fluid" loading="lazy">
+          <img alt="3D intraoral scanner with screen" src="assets/img/vision/3d intra.png" class="equipment-img img-fluid" loading="lazy">
 
         </div>
         <div class="col-md-6">
@@ -151,7 +151,7 @@
 
 
           <p class="poetsen_font1">
-            we believe in making dentistry smarter, faster, and more comfortable through the use of cutting-edge digital technology. Our advanced 3D Intraoral Scanner allows us to capture high-resolution digital impressions of your teeth with exceptional precision and accuracy — no messy traditional molds required.
+            we believe in making dentistry smarter, faster, and more comfortable through the use of modern digital technology. Our advanced 3D Intraoral Scanner allows us to capture high-resolution digital impressions of your teeth with exceptional precision and accuracy — no messy traditional molds required.
           </p>
 
 
