@@ -69,6 +69,13 @@ $conn->close();
 ?>
 
 <?php
+$blog_parts = ['main_content', 'full_content',
+    'telugu_main_content', 'telugu_full_content'];
+foreach ($blog_parts as $part) {
+    $empty_h1 = '/<h1[^>]*>(\s|&nbsp;|<br\s*\/?>)*<\/h1>/i';
+    $$part = preg_replace($empty_h1, '<p><br></p>', (string) $$part);
+    $$part = preg_replace('/<(\/?)h1\b/i', '<${1}h2', $$part);
+}
 $page_title = !empty($title) ? $title : 'Dental Blog | Vision Dental Hospital';
 $page_description = !empty($main_content) ? $main_content : 'Read this dental care article from Vision Dental Hospital in Guntur.';
 $page_keywords = !empty($service) ? htmlspecialchars($service) . ', dental care, Vision Dental Hospital' : 'dental care article, Vision Dental Hospital, dental treatments';
@@ -246,6 +253,14 @@ include 'header.php';
         </div>
     </div>
 </main>
+<?php include('./footer.php'); ?>
+
+<script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="assets/vendor/php-email-form/validate.js"></script>
+<script src="assets/js/main.js"></script>
 
 
 <!-- LANGUAGE SWITCH SCRIPT -->
