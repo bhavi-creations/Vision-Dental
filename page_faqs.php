@@ -256,15 +256,14 @@ if ($faq_items):
         <div class="row mt-5">
             <div class="col-12">
                 <div class="faq">
-                    <ul class="faq-list">
+                    <ul class="faq-list row px-0">
                         <?php foreach ($faq_items as $item): ?>
-                        <li>
-                            <div class="question" role="button" tabindex="0" aria-expanded="false">
+                        <li class="col-12 col-lg-6 d-flex flex-column">
+                            <div class="question active-bg" style="cursor: default;">
                                 <h3 class="list_p_tag" style="font-size: 24px;"><span class="list_type_style">. </span><?= htmlspecialchars($item[0]) ?>
-                                    <span class="toggle-icon toggle_padding_icon_two">+</span>
                                 </h3>
                             </div>
-                            <div class="answer"><?= htmlspecialchars($item[1]) ?></div>
+                            <div class="answer active-bg flex-grow-1" style="display: block;"><?= htmlspecialchars($item[1]) ?></div>
                         </li>
                         <?php endforeach; ?>
                     </ul>
@@ -273,25 +272,6 @@ if ($faq_items):
         </div>
     </div>
 </section>
-<script>
-    document.querySelectorAll('.page_faqs .question').forEach(function (question) {
-        function toggle() {
-            var answer = question.nextElementSibling;
-            var open = question.classList.toggle('active-bg');
-            answer.classList.toggle('active-bg', open);
-            answer.style.display = open ? 'block' : 'none';
-            question.querySelector('.toggle-icon').textContent = open ? '-' : '+';
-            question.setAttribute('aria-expanded', open);
-        }
-        question.addEventListener('click', toggle);
-        question.addEventListener('keydown', function (event) {
-            if (event.key === 'Enter' || event.key === ' ') {
-                event.preventDefault();
-                toggle();
-            }
-        });
-    });
-</script>
 <script type="application/ld+json">
 <?= json_encode($faq_schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) ?>
 

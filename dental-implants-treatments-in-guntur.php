@@ -102,33 +102,31 @@ include 'header.php';
 
 
                     <div class="faq">
-                        <ul class="faq-list">
-                            <li class="padding_in_list">
-                                <div class="question ">
+                        <ul class="faq-list row px-0">
+                            <li class="col-12 col-lg-6 d-flex flex-column">
+                                <div class="question active-bg" style="cursor: default;">
                                     <!-- <p class="list_p_tag"><span class="list_type_style">. </span>Is a root canal treatment painful? -->
                                     <h2 class="list_p_tag" style="font-size: 24px;"><span class="list_type_style   implant_section">. </span>What is a dental implant?
 
-                                        <span class="toggle-icon toggle_padding_icon_one">+</span>
                                     </h2>
                                 </div>
 
-                                <div class="answer">
+                                <div class="answer active-bg flex-grow-1" style="display: block;">
                                     <!-- No, with modern anesthesia and techniques, root canal treatments are usually not painful. -->
                                     A dental implant is a titanium post that is surgically placed into the jawbone to replace a missing tooth root. It supports a crown, bridge, or denture for a natural-looking and long-lasting tooth replacement
                                 </div>
                             </li>
                             <!-- <hr class="hr_line"> -->
-                            <li>
-                                <div class="question ">
+                            <li class="col-12 col-lg-6 d-flex flex-column">
+                                <div class="question active-bg" style="cursor: default;">
                                     <!-- <p class="list_p_tag"><span class="list_type_style">. </span> How long does a root canal treatment take? -->
                                     <h2 class="list_p_tag_section" style="font-size: 24px;"><span class="list_type_style">. </span>Is the dental implant procedure painful?
 
 
-                                        <span class="toggle-icon toggle_padding_icon_two">+</span>
                                     </h2>
                                 </div>
 
-                                <div class="answer">
+                                <div class="answer active-bg flex-grow-1" style="display: block;">
                                     <!-- No, with modern anesthesia and techniques, root canal treatments are usually not painful. -->
                                     The area is numbed with local anesthesia, so you should not feel sharp pain. Mild discomfort after surgery is normal and can be managed with medication
                                 </div>
@@ -141,18 +139,17 @@ include 'header.php';
 
 
                 <div class="faq">
-                    <ul class="faq-list">
+                    <ul class="faq-list row px-0">
 
 
-                        <li>
-                            <div class="question ">
+                        <li class="col-12 col-lg-6 d-flex flex-column">
+                            <div class="question active-bg" style="cursor: default;">
                                 <!-- <p class="list_p_tag"><span class="list_type_style">. </span> Are root canal treatments expensive? -->
                                 <h2 class="list_p_tag" style="font-size: 24px;"><span class="list_type_style">. </span>How long do dental implants last?
-                                    <span class="toggle-icon toggle_padding_icon_three">+</span>
                                 </h2>
                             </div>
 
-                            <div class="answer">
+                            <div class="answer active-bg flex-grow-1" style="display: block;">
                                 <!-- No, with modern anesthesia and techniques, root canal treatments are usually not painful. -->
 
                                 With proper oral hygiene and regular check-ups, dental implants can last 15 to 25 years or even a lifetime
@@ -160,15 +157,14 @@ include 'header.php';
                         </li>
                         <!-- <hr class="hr_line"> -->
 
-                        <li>
-                            <div class="question ">
+                        <li class="col-12 col-lg-6 d-flex flex-column">
+                            <div class="question active-bg" style="cursor: default;">
                                 <!-- <p class="list_p_tag"><span class="list_type_style">. </span>Can I drive after a root canal treatment? -->
                                 <h2 class="list_p_tag" style="font-size: 24px;"><span class="list_type_style">. </span>What are the advantages of dental implants?
-                                    <span class="toggle-icon toggle_padding_icon_four">+</span>
                                 </h2>
                             </div>
 
-                            <div class="answer">
+                            <div class="answer active-bg flex-grow-1" style="display: block;">
                                 <!-- No, with modern anesthesia and techniques, root canal treatments are usually not painful. -->
                                 Natural appearance and feel
 
@@ -202,25 +198,23 @@ include 'header.php';
 
 
 
-                        <li>
-                            <div class="question ">
+                        <li class="col-12 col-lg-6 d-flex flex-column">
+                            <div class="question active-bg" style="cursor: default;">
                                 <h2 class="list_p_tag" style="font-size: 24px;"><span class="list_type_style">. </span>How long does the full treatment take?
-                                    <span class="toggle-icon toggle_padding_icon_four">+</span>
                                 </h2>
                             </div>
 
-                            <div class="answer">
+                            <div class="answer active-bg flex-grow-1" style="display: block;">
                                 It often takes three to six months, because the bone needs time to heal. It can take longer if bone has to be added first.
                             </div>
                         </li>
-                        <li>
-                            <div class="question ">
+                        <li class="col-12 col-lg-6 d-flex flex-column">
+                            <div class="question active-bg" style="cursor: default;">
                                 <h2 class="list_p_tag" style="font-size: 24px;"><span class="list_type_style">. </span>What if I do not have enough bone?
-                                    <span class="toggle-icon toggle_padding_icon_four">+</span>
                                 </h2>
                             </div>
 
-                            <div class="answer">
+                            <div class="answer active-bg flex-grow-1" style="display: block;">
                                 Bone can sometimes be added before or during the implant surgery. If that is not suitable, a bridge or a denture can be an option.
                             </div>
                         </li>
@@ -234,24 +228,6 @@ include 'header.php';
 
         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 
-        <script>
-            $(document).ready(function() {
-                $('.question').click(function() {
-                    var $answer = $(this).next('.answer');
-                    var $icon = $(this).find('.toggle-icon');
-
-                    // Toggle the answer visibility
-                    $answer.slideToggle();
-
-                    // Change icon text
-                    $icon.text($icon.text() === '+' ? '-' : '+');
-
-                    // Toggle background color by adding/removing the active-bg class
-                    $(this).toggleClass('active-bg');
-                    $answer.toggleClass('active-bg');
-                });
-            });
-        </script>
 
 
     </section>
