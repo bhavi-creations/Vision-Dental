@@ -207,7 +207,7 @@ include 'header.php';
                             die("Connection failed: " . $conn->connect_error);
                         }
 
-                        $sql = "SELECT id, title, main_image FROM blogs ORDER BY created_at DESC";
+                        $sql = "SELECT id, title, main_image FROM blogs ORDER BY created_at DESC LIMIT 10";
                         $result = $conn->query($sql);
 
                         if ($result->num_rows > 0) {

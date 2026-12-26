@@ -414,9 +414,7 @@
     animation-delay: .22s;
   }
 </style>
-</head>
 
-<body>
 
   <!-- HERO -->
   <section class="hero-section">
@@ -694,3 +692,4 @@
   </section>
 
 </body>
+</html>

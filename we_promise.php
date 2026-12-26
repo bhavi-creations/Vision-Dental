@@ -124,9 +124,7 @@
             }
         }
     </style>
-    </head>
 
-    <body>
 
         <section class="advantage-main-section d-block d-md-none d-lg-block">
             <div class="container advantage-list-wrapper">
@@ -324,7 +322,6 @@
 
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
-    </body>
 
 
 

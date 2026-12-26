@@ -145,16 +145,16 @@
                     <div class="foot_head mb-2">Clinic Hours</div>
                     <ul>
                         <li class="foot_para">
-                            <a href="" style="color: #fff">Monday To Saturday</a>
+                            <span style="color: #fff">Monday To Saturday</span>
                         </li>
                         <li class="foot_para" style="list-style-type: none">
-                            <a href="" style="color: #fff">9:30 AM to 9:30 PM</a>
+                            <span style="color: #fff">9:30 AM to 9:30 PM</span>
                         </li>
                         <li class="foot_para">
-                            <a href="" style="color: #fff">Sunday</a>
+                            <span style="color: #fff">Sunday</span>
                         </li>
                         <li class="foot_para" style="list-style-type: none">
-                            <a href="" style="color: #fff">9:30 AM to 2:00 PM</a>
+                            <span style="color: #fff">9:30 AM to 2:00 PM</span>
                         </li>
 
                         <div class="d-flex social_meadia">
